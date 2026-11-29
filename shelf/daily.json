@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-28T11:54:47.665Z",
+ "updated": "2026-11-29T12:04:01.660Z",
  "media": {
   "ui": [
+   {
+    "title": "Arc's Portfolio",
+    "url": "https://www.awwwards.com/sites/arcs-portfolio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3773cb81cf188519767.jpg",
+    "note": "An experimental VHS themed portfolio for a multi-disciplinary designer with over 7 years of experience crafting digital products for agencies, studios and startups.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Yalqen Browser",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "note": "An open-source Arc alternative built for developers",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+    "by": "★ 1,219 today",
+    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Where Opportunity Takes Root",
     "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "RetainIQ",
-    "url": "https://www.producthunt.com/products/retainiq-2",
-    "note": "Know which customers need attention, why & what to do next",
+    "title": "Pulldog",
+    "url": "https://www.producthunt.com/products/pulldog",
+    "note": "All your PRs. In your pocket.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "elementalsouls/Claude-BugHunter",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,372 today",
-    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+    "by": "★ 825 today",
+    "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Tano",
-    "url": "https://www.producthunt.com/products/tano",
-    "note": "Korean vocabulary app that skips the words you know",
+    "title": "Nextcloud Office Desktop",
+    "url": "https://www.producthunt.com/products/nextcloud",
+    "note": "Europe's open-source alternative to Microsoft Office",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 809 today",
-    "note": "An agentic skills framework & software development methodology that works.",
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+    "by": "★ 617 today",
+    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,33 +83,9 @@
     "kind": "award"
    },
    {
-    "title": "ro",
-    "url": "https://www.producthunt.com/products/ro",
-    "note": "I won't bother you",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 561 today",
-    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Polpharma Biologics",
-    "url": "https://www.awwwards.com/sites/polpharma-biologics",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3955504e91069999337.jpg",
-    "note": "Biosimilars are not identical to their reference — only equivalent within defined tolerances. That rule became the design system: controlled variation, never off-system.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Superrelay",
-    "url": "https://www.producthunt.com/products/superrelay",
-    "note": "One inbox for every app you ship, never priced per ticket",
+    "title": "Voice Cursor",
+    "url": "https://www.producthunt.com/products/voice-cursor",
+    "note": "Speak to your computer. It handles the rest",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -93,7 +93,7 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 391 today",
+    "by": "★ 355 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -101,10 +101,10 @@
   ],
   "landing": [
    {
-    "title": "Where Opportunity Takes Root",
-    "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac456ad8beeb834609980.png",
-    "note": "For many Americans, opportunity feels hidden behind barriers. Gladeye turned Gallup's Where Opportunity Takes Root research into an experience that reveals its insights piece by piece.",
+    "title": "Arc's Portfolio",
+    "url": "https://www.awwwards.com/sites/arcs-portfolio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3773cb81cf188519767.jpg",
+    "note": "An experimental VHS themed portfolio for a multi-disciplinary designer with over 7 years of experience crafting digital products for agencies, studios and startups.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -117,17 +117,17 @@
     "kind": "gallery"
    },
    {
-    "title": "RetainIQ",
-    "url": "https://www.producthunt.com/products/retainiq-2",
-    "note": "Know which customers need attention, why & what to do next",
+    "title": "Yalqen Browser",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "note": "An open-source Arc alternative built for developers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Prägen Hätlen",
-    "url": "https://www.awwwards.com/sites/pragen-hatlen",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3b787ab684100820740.jpg",
-    "note": "Prägen Hätlen is a Swiss watchmaking brand operating at the intersection of fine horology and Web3 Technology.",
+    "title": "Where Opportunity Takes Root",
+    "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac456ad8beeb834609980.png",
+    "note": "For many Americans, opportunity feels hidden behind barriers. Gladeye turned Gallup's Where Opportunity Takes Root research into an experience that reveals its insights piece by piece.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -140,17 +140,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Tano",
-    "url": "https://www.producthunt.com/products/tano",
-    "note": "Korean vocabulary app that skips the words you know",
+    "title": "Pulldog",
+    "url": "https://www.producthunt.com/products/pulldog",
+    "note": "All your PRs. In your pocket.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Huxley Saga",
-    "url": "https://www.awwwards.com/sites/huxley-saga",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac4239351de3833681170.png",
-    "note": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro.",
+    "title": "Prägen Hätlen",
+    "url": "https://www.awwwards.com/sites/pragen-hatlen",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3b787ab684100820740.jpg",
+    "note": "Prägen Hätlen is a Swiss watchmaking brand operating at the intersection of fine horology and Web3 Technology.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -163,17 +163,17 @@
     "kind": "gallery"
    },
    {
-    "title": "ro",
-    "url": "https://www.producthunt.com/products/ro",
-    "note": "I won't bother you",
+    "title": "Nextcloud Office Desktop",
+    "url": "https://www.producthunt.com/products/nextcloud",
+    "note": "Europe's open-source alternative to Microsoft Office",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Polpharma Biologics",
-    "url": "https://www.awwwards.com/sites/polpharma-biologics",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac3955504e91069999337.jpg",
-    "note": "Biosimilars are not identical to their reference — only equivalent within defined tolerances. That rule became the design system: controlled variation, never off-system.",
+    "title": "Huxley Saga",
+    "url": "https://www.awwwards.com/sites/huxley-saga",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac4239351de3833681170.png",
+    "note": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -186,18 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Superrelay",
-    "url": "https://www.producthunt.com/products/superrelay",
-    "note": "One inbox for every app you ship, never priced per ticket",
+    "title": "Voice Cursor",
+    "url": "https://www.producthunt.com/products/voice-cursor",
+    "note": "Speak to your computer. It handles the rest",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "RetainIQ",
-    "url": "https://www.producthunt.com/products/retainiq-2",
-    "note": "Know which customers need attention, why & what to do next",
+    "title": "Yalqen Browser",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "note": "An open-source Arc alternative built for developers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +205,15 @@
     "title": "elementalsouls/Claude-BugHunter",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,372 today",
+    "by": "★ 1,219 today",
     "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Tano",
-    "url": "https://www.producthunt.com/products/tano",
-    "note": "Korean vocabulary app that skips the words you know",
+    "title": "Pulldog",
+    "url": "https://www.producthunt.com/products/pulldog",
+    "note": "All your PRs. In your pocket.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +221,15 @@
     "title": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 809 today",
+    "by": "★ 825 today",
     "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "ro",
-    "url": "https://www.producthunt.com/products/ro",
-    "note": "I won't bother you",
+    "title": "Nextcloud Office Desktop",
+    "url": "https://www.producthunt.com/products/nextcloud",
+    "note": "Europe's open-source alternative to Microsoft Office",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,15 +237,15 @@
     "title": "HKUDS/CLI-Anything",
     "url": "https://github.com/HKUDS/CLI-Anything",
     "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 561 today",
+    "by": "★ 617 today",
     "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Superrelay",
-    "url": "https://www.producthunt.com/products/superrelay",
-    "note": "One inbox for every app you ship, never priced per ticket",
+    "title": "Voice Cursor",
+    "url": "https://www.producthunt.com/products/voice-cursor",
+    "note": "Speak to your computer. It handles the rest",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,15 +253,15 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 391 today",
+    "by": "★ 355 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "DearDarling",
-    "url": "https://www.producthunt.com/products/deardarling",
-    "note": "A couples messenger with a mutual friend, Pip",
+    "title": "PostMount",
+    "url": "https://www.producthunt.com/products/postmount",
+    "note": "IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +269,15 @@
     "title": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "image": "https://opengraph.githubassets.com/1/cursor/plugins",
-    "by": "★ 214 today",
+    "by": "★ 177 today",
     "note": "Cursor plugin specification and official plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Bento",
-    "url": "https://www.producthunt.com/products/bento-11",
-    "note": "Runnable lessons and interactive maps of GitHub repos",
+    "title": "Rudimate",
+    "url": "https://www.producthunt.com/products/rudimate",
+    "note": "Generate drum grooves, read the notes, and play along",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +285,7 @@
     "title": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 717 today",
+    "by": "★ 657 today",
     "note": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -302,10 +302,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
-    "url": "https://vimeo.com/channels/staffpicks/1247685305",
-    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
-    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
+    "title": "When the Sea Was Calm",
+    "url": "https://vimeo.com/channels/staffpicks/1244824326",
+    "image": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_960?region=us",
+    "note": "When the Sea Was Calm was made using traditional puppet stop-motion and cut-out animation. Every character, miniature building, prop and set was handcrafted to recreate&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -326,10 +326,10 @@
     "kind": "performance"
    },
    {
-    "title": "Ramón Who Speaks to Ghosts",
-    "url": "https://vimeo.com/channels/staffpicks/1249436870",
-    "image": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
-    "note": "After a volcanic eruption, Ram&oacute;n walks the island of La Palma with his microphone, looking for ghosts.  Exclusive director's commentary available in&hellip;",
+    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
+    "url": "https://vimeo.com/channels/staffpicks/1247685305",
+    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
+    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -342,18 +342,18 @@
     "kind": "gallery"
    },
    {
-    "title": "New MacBook Pro with PROLED XDR Display and Touch: The world’s best laptop display",
-    "url": "https://www.youtube.com/watch?v=WzuIZLoHqqA",
-    "image": "https://i.ytimg.com/vi/WzuIZLoHqqA/hqdefault.jpg",
-    "by": "1.3M views",
+    "title": "Apple Pay: The fast, easy, and secure way to pay.",
+    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
+    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
+    "by": "312K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "I Got My Brother",
-    "url": "https://vimeo.com/channels/staffpicks/1248815965",
-    "image": "https://i.vimeocdn.com/video/2229044852-9e946cb8a06281c44fdd83028bac506e05d7c851101f53db05f3415d176896c9-d_960?region=us",
-    "note": "Two brothers reflect on their candid and often humorous memories of surviving the foster care system and prison, realizing along the way that their path to healing&hellip;",
+    "title": "Ramón Who Speaks to Ghosts",
+    "url": "https://vimeo.com/channels/staffpicks/1249436870",
+    "image": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
+    "note": "After a volcanic eruption, Ram&oacute;n walks the island of La Palma with his microphone, looking for ghosts.  Exclusive director's commentary available in&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -366,18 +366,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "311K views",
+    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
+    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
+    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
+    "by": "280K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "SAUNA SICKNESS",
-    "url": "https://vimeo.com/channels/staffpicks/1249479904",
-    "image": "https://i.vimeocdn.com/video/2229864348-aeafa0e6f69fc3d905c559c96f4a2282def270213c96d078d32655aa53ebb1cc-d_960?region=us",
-    "note": "FOR YOUR CONSIDERATION - BEST LIVE ACTION SHORT FILM   Struggling to maintain the peace she mistakes for love, Cleo's steamy New Year's Eve plans fissure&hellip;",
+    "title": "I Got My Brother",
+    "url": "https://vimeo.com/channels/staffpicks/1248815965",
+    "image": "https://i.vimeocdn.com/video/2229044852-9e946cb8a06281c44fdd83028bac506e05d7c851101f53db05f3415d176896c9-d_960?region=us",
+    "note": "Two brothers reflect on their candid and often humorous memories of surviving the foster care system and prison, realizing along the way that their path to healing&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -498,10 +498,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
-    "url": "https://vimeo.com/channels/staffpicks/1247685305",
-    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
-    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
+    "title": "When the Sea Was Calm",
+    "url": "https://vimeo.com/channels/staffpicks/1244824326",
+    "image": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_960?region=us",
+    "note": "When the Sea Was Calm was made using traditional puppet stop-motion and cut-out animation. Every character, miniature building, prop and set was handcrafted to recreate&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -530,10 +530,10 @@
     "kind": "performance"
    },
    {
-    "title": "Ramón Who Speaks to Ghosts",
-    "url": "https://vimeo.com/channels/staffpicks/1249436870",
-    "image": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
-    "note": "After a volcanic eruption, Ram&oacute;n walks the island of La Palma with his microphone, looking for ghosts.  Exclusive director's commentary available in&hellip;",
+    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
+    "url": "https://vimeo.com/channels/staffpicks/1247685305",
+    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
+    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -557,15 +557,15 @@
     "title": "This Is What a Godlike Civilization Would Look Like",
     "url": "https://www.youtube.com/watch?v=QW_jlUn4gA8",
     "image": "https://i.ytimg.com/vi/QW_jlUn4gA8/hqdefault.jpg",
-    "by": "9.7M views",
+    "by": "9.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "I Got My Brother",
-    "url": "https://vimeo.com/channels/staffpicks/1248815965",
-    "image": "https://i.vimeocdn.com/video/2229044852-9e946cb8a06281c44fdd83028bac506e05d7c851101f53db05f3415d176896c9-d_960?region=us",
-    "note": "Two brothers reflect on their candid and often humorous memories of surviving the foster care system and prison, realizing along the way that their path to healing&hellip;",
+    "title": "Ramón Who Speaks to Ghosts",
+    "url": "https://vimeo.com/channels/staffpicks/1249436870",
+    "image": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
+    "note": "After a volcanic eruption, Ram&oacute;n walks the island of La Palma with his microphone, looking for ghosts.  Exclusive director's commentary available in&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -591,15 +591,7 @@
     "title": "One Step At A Time 😮‍💨",
     "url": "https://www.youtube.com/watch?v=4A4bQSm5BFY",
     "image": "https://i.ytimg.com/vi/4A4bQSm5BFY/hqdefault.jpg",
-    "by": "3.7M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
-    "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
-    "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
-    "by": "3M views",
+    "by": "4.5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -607,7 +599,15 @@
     "title": "Pay Attention To The Wheel 👀",
     "url": "https://www.youtube.com/watch?v=50p59uulAsc",
     "image": "https://i.ytimg.com/vi/50p59uulAsc/hqdefault.jpg",
-    "by": "2.8M views",
+    "by": "3.1M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
+    "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
+    "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
+    "by": "3.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -620,6 +620,14 @@
     "kind": "performance"
    },
    {
+    "title": "Different Ways to Catch Flights 👀",
+    "url": "https://www.youtube.com/watch?v=Fs4e7S9s9YY",
+    "image": "https://i.ytimg.com/vi/Fs4e7S9s9YY/hqdefault.jpg",
+    "by": "1.7M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "POV: 55ft MTB Freefall 🎬 Antoni Villoni #GoPro",
     "url": "https://www.youtube.com/watch?v=tAIjGmGVa1g",
     "image": "https://i.ytimg.com/vi/tAIjGmGVa1g/hqdefault.jpg",
@@ -628,10 +636,10 @@
     "kind": "performance"
    },
    {
-    "title": "Different Ways to Catch Flights 👀",
-    "url": "https://www.youtube.com/watch?v=Fs4e7S9s9YY",
-    "image": "https://i.ytimg.com/vi/Fs4e7S9s9YY/hqdefault.jpg",
-    "by": "1.1M views",
+    "title": "Imagine Seeing This 😳",
+    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
+    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
+    "by": "1.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -639,7 +647,7 @@
     "title": "btw i taught them how to say “iced tea” 🎨: @brerbo",
     "url": "https://www.youtube.com/watch?v=UR5f69vkOJ0",
     "image": "https://i.ytimg.com/vi/UR5f69vkOJ0/hqdefault.jpg",
-    "by": "1M views",
+    "by": "1.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -647,7 +655,7 @@
     "title": "she meant “seis siete”",
     "url": "https://www.youtube.com/watch?v=L8L24fksmlk",
     "image": "https://i.ytimg.com/vi/L8L24fksmlk/hqdefault.jpg",
-    "by": "805K views",
+    "by": "980K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -655,7 +663,7 @@
     "title": "Nido de Villanas: Ep. 1 Don Cristóbal’s inheritance",
     "url": "https://www.youtube.com/watch?v=wG_LaKvlcqM",
     "image": "https://i.ytimg.com/vi/wG_LaKvlcqM/hqdefault.jpg",
-    "by": "561K views",
+    "by": "562K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -663,7 +671,7 @@
     "title": "No Room For Error 😬",
     "url": "https://www.youtube.com/watch?v=5267FsbsFEc",
     "image": "https://i.ytimg.com/vi/5267FsbsFEc/hqdefault.jpg",
-    "by": "494K views",
+    "by": "541K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -671,93 +679,12 @@
     "title": "just gift me super for no reason, that’s the basic minimum",
     "url": "https://www.youtube.com/watch?v=CrLI5ImyTUo",
     "image": "https://i.ytimg.com/vi/CrLI5ImyTUo/hqdefault.jpg",
-    "by": "425K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "s/o to all the miraculers who learned french because of this show 🐞 #duolingo #miraculousladybug",
-    "url": "https://www.youtube.com/watch?v=QnAJTD_xUOI",
-    "image": "https://i.ytimg.com/vi/QnAJTD_xUOI/hqdefault.jpg",
-    "by": "397K views",
+    "by": "456K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
   ],
-  "post": [
-   {
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "url": "https://unkernel.dev",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Michael Nielsen took down his book on neural nets",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "I'm Scared of AI",
-    "url": "https://thesoapbox.email/archive/3",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "False computer-checked proofs",
-    "url": "https://cr.yp.to/proofs/falseccp.html",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "url": "https://bouncemarket.minhanhday.com/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "US Air Force's cloud computing platform hacked",
-    "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-    "url": "https://eprint.iacr.org/2026/3020.pdf",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Claude sabotaging ML research tasks?",
-    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   }
-  ],
+  "post": [],
   "ad": [
    {
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
@@ -792,10 +719,10 @@
     "kind": "gallery"
    },
    {
-    "title": "New MacBook Pro with PROLED XDR Display and Touch: The world’s best laptop display",
-    "url": "https://www.youtube.com/watch?v=WzuIZLoHqqA",
-    "image": "https://i.ytimg.com/vi/WzuIZLoHqqA/hqdefault.jpg",
-    "by": "1.3M views",
+    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
+    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
+    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
+    "by": "623K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -811,7 +738,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "541K views",
+    "by": "548K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -824,10 +751,10 @@
     "kind": "gallery"
    },
    {
-    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
-    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
-    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
-    "by": "413K views",
+    "title": "Apple Pay: The fast, easy, and secure way to pay.",
+    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
+    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
+    "by": "312K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -840,18 +767,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "311K views",
+    "title": "Caitlin 1 | Behind the Design | Nike",
+    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
+    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
+    "by": "310K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Caitlin 1 | Behind the Design | Nike",
-    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
-    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
-    "by": "309K views",
+    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
+    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
+    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
+    "by": "280K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
