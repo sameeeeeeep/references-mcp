@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-29T12:04:01.660Z",
+ "updated": "2026-11-30T13:52:20.542Z",
  "media": {
   "ui": [
+   {
+    "title": "Chande Bootcamp 2026",
+    "url": "https://www.awwwards.com/sites/chande-bootcamp-2026",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad09c2c7a290336913388.png",
+    "note": "A three-day gathering of Vietnam’s design community — a return to nature, and a space to understand one another, share what we feel, and leave a little closer than we came.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Episode",
+    "url": "https://www.producthunt.com/products/episode-2",
+    "note": "Import Claude or Figma pages and A/B test them live",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+    "by": "★ 1,514 today",
+    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Arc's Portfolio",
     "url": "https://www.awwwards.com/sites/arcs-portfolio",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Yalqen Browser",
-    "url": "https://www.producthunt.com/products/yalqen-browser",
-    "note": "An open-source Arc alternative built for developers",
+    "title": "MAI Cyber 2 Flash",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
+    "note": "Microsoft’s low-cost security AI with a 1M-token context",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "elementalsouls/Claude-BugHunter",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,219 today",
-    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+    "by": "★ 910 today",
+    "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Pulldog",
-    "url": "https://www.producthunt.com/products/pulldog",
-    "note": "All your PRs. In your pocket.",
+    "title": "fastn",
+    "url": "https://www.producthunt.com/products/fastn-ai",
+    "note": "AI agents build integrations your customers can customize",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 825 today",
-    "note": "An agentic skills framework & software development methodology that works.",
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+    "by": "★ 724 today",
+    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,33 +83,9 @@
     "kind": "award"
    },
    {
-    "title": "Nextcloud Office Desktop",
-    "url": "https://www.producthunt.com/products/nextcloud",
-    "note": "Europe's open-source alternative to Microsoft Office",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 617 today",
-    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Huxley Saga",
-    "url": "https://www.awwwards.com/sites/huxley-saga",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac4239351de3833681170.png",
-    "note": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Voice Cursor",
-    "url": "https://www.producthunt.com/products/voice-cursor",
-    "note": "Speak to your computer. It handles the rest",
+    "title": "Parallel AI for Google Ads",
+    "url": "https://www.producthunt.com/products/parallel-4",
+    "note": "Stop burning ad spend. Audit, build & run campaigns safely",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -93,13 +93,36 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 355 today",
+    "by": "★ 683 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Chande Bootcamp 2026",
+    "url": "https://www.awwwards.com/sites/chande-bootcamp-2026",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad09c2c7a290336913388.png",
+    "note": "A three-day gathering of Vietnam’s design community — a return to nature, and a space to understand one another, share what we feel, and leave a little closer than we came.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Pre-stealth",
+    "url": "https://onepagelove.com/pre-stealth",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-pre-stealth-1796036906911-desktop.jpg",
+    "note": "“Spot the founder”. Pre-stealth, coined by Specter, identifies potential founders by analyzing career data before they announce their startups publicly. Hand-coded: plain HTML, CSS position sticky, va",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Episode",
+    "url": "https://www.producthunt.com/products/episode-2",
+    "note": "Import Claude or Figma pages and A/B test them live",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Arc's Portfolio",
     "url": "https://www.awwwards.com/sites/arcs-portfolio",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Yalqen Browser",
-    "url": "https://www.producthunt.com/products/yalqen-browser",
-    "note": "An open-source Arc alternative built for developers",
+    "title": "MAI Cyber 2 Flash",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
+    "note": "Microsoft’s low-cost security AI with a 1M-token context",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Pulldog",
-    "url": "https://www.producthunt.com/products/pulldog",
-    "note": "All your PRs. In your pocket.",
+    "title": "fastn",
+    "url": "https://www.producthunt.com/products/fastn-ai",
+    "note": "AI agents build integrations your customers can customize",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Nextcloud Office Desktop",
-    "url": "https://www.producthunt.com/products/nextcloud",
-    "note": "Europe's open-source alternative to Microsoft Office",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Huxley Saga",
-    "url": "https://www.awwwards.com/sites/huxley-saga",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac4239351de3833681170.png",
-    "note": "The HUXLEY® saga is an original sci-fi universe created by renowned concept artist Ben Mauro.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Rinat Seif",
-    "url": "https://onepagelove.com/rinat-seif",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-rinat-seif-1795432812701-desktop.jpg",
-    "note": "Rinat Seif is a brand art director who creates typography, illustration systems, campaigns and AI production for tech companies. Everything is hand-coded and the portfolio resembles an official markin",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Voice Cursor",
-    "url": "https://www.producthunt.com/products/voice-cursor",
-    "note": "Speak to your computer. It handles the rest",
+    "title": "Parallel AI for Google Ads",
+    "url": "https://www.producthunt.com/products/parallel-4",
+    "note": "Stop burning ad spend. Audit, build & run campaigns safely",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Yalqen Browser",
-    "url": "https://www.producthunt.com/products/yalqen-browser",
-    "note": "An open-source Arc alternative built for developers",
+    "title": "Episode",
+    "url": "https://www.producthunt.com/products/episode-2",
+    "note": "Import Claude or Figma pages and A/B test them live",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +205,15 @@
     "title": "elementalsouls/Claude-BugHunter",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,219 today",
+    "by": "★ 1,514 today",
     "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Pulldog",
-    "url": "https://www.producthunt.com/products/pulldog",
-    "note": "All your PRs. In your pocket.",
+    "title": "MAI Cyber 2 Flash",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
+    "note": "Microsoft’s low-cost security AI with a 1M-token context",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +221,15 @@
     "title": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 825 today",
+    "by": "★ 910 today",
     "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Nextcloud Office Desktop",
-    "url": "https://www.producthunt.com/products/nextcloud",
-    "note": "Europe's open-source alternative to Microsoft Office",
+    "title": "fastn",
+    "url": "https://www.producthunt.com/products/fastn-ai",
+    "note": "AI agents build integrations your customers can customize",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,15 +237,15 @@
     "title": "HKUDS/CLI-Anything",
     "url": "https://github.com/HKUDS/CLI-Anything",
     "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 617 today",
+    "by": "★ 724 today",
     "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Voice Cursor",
-    "url": "https://www.producthunt.com/products/voice-cursor",
-    "note": "Speak to your computer. It handles the rest",
+    "title": "Parallel AI for Google Ads",
+    "url": "https://www.producthunt.com/products/parallel-4",
+    "note": "Stop burning ad spend. Audit, build & run campaigns safely",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,15 +253,15 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 355 today",
+    "by": "★ 683 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "PostMount",
-    "url": "https://www.producthunt.com/products/postmount",
-    "note": "IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365",
+    "title": "AdCtrl",
+    "url": "https://www.producthunt.com/products/adctrl",
+    "note": "The ad agency inside your AI.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +269,15 @@
     "title": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "image": "https://opengraph.githubassets.com/1/cursor/plugins",
-    "by": "★ 177 today",
+    "by": "★ 249 today",
     "note": "Cursor plugin specification and official plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Rudimate",
-    "url": "https://www.producthunt.com/products/rudimate",
-    "note": "Generate drum grooves, read the notes, and play along",
+    "title": "Trophy 2.0",
+    "url": "https://www.producthunt.com/products/trophy-1-0",
+    "note": "AI lifecycle marketing agents for consumer apps",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +285,7 @@
     "title": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 657 today",
+    "by": "★ 796 today",
     "note": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -297,7 +297,31 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.4M views",
+    "by": "5.5M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Dpat - Coda",
+    "url": "https://vimeo.com/channels/staffpicks/1235251718",
+    "image": "https://i.vimeocdn.com/video/2211693414-d4f6a51491e0ae33f88bfba729e138f6568c279e0f933a727def91249d9f7ac7-d_960?region=us",
+    "note": "Dpat - coda [Official Music Video]   Shot on location in Huaros, Canta &amp; Lima, Peru  Starring: Harris Shane Lowe &amp; Mora Arenillas  Director: Adrian Villagomez  Executive&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Styleframe & V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot",
+    "url": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Mercedes-Club-Black-Eau-de-Parfum-spec-ad-by-Styleframe-V3-Visuals-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Frankfurt CG studio Styleframe teams with V3 Visuals in Istanbul for a dramatic spec spot merging the muscle of the Mercedes-AMG ONE hypercar with the sophistication of the marque's Club Black Eau de ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Created live on Mac: “Surrender” by Labrinth",
+    "url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
+    "image": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
+    "by": "3.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -318,10 +342,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Created live on Mac: “Surrender” by Labrinth",
-    "url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
-    "image": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
-    "by": "3.1M views",
+    "title": "Apple Pay: The fast, easy, and secure way to pay.",
+    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
+    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
+    "by": "314K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -342,10 +366,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "312K views",
+    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
+    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
+    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
+    "by": "298K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -364,30 +388,6 @@
     "note": "Our recent BREAKING THROUGH panel at OFFF Montreal generated far more audience questions than we could answer in the session, so we asked our panelists to answer the most-asked queries here. Part 1 of",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
-    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
-    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "280K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "I Got My Brother",
-    "url": "https://vimeo.com/channels/staffpicks/1248815965",
-    "image": "https://i.vimeocdn.com/video/2229044852-9e946cb8a06281c44fdd83028bac506e05d7c851101f53db05f3415d176896c9-d_960?region=us",
-    "note": "Two brothers reflect on their candid and often humorous memories of surviving the foster care system and prison, realizing along the way that their path to healing&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Foldable Fun: FOREAL Launches Samsung Galaxy Z Fold8",
-    "url": "https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Samsung-Galaxy-ZFold8-global-campaign-film-by-Foreal-STASH-MAGAZINE.jpg",
-    "note": "With a playful poke at Apple's better-late-than-never iPhone Duo, the team at FOREAL make the case for Samsung's seven-year head start in the bendable phone category in this global launch film for the",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "motion": [
@@ -400,10 +400,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Jungler Keeps it Hands-On for Action Against Hunger",
-    "url": "https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Action-Against-Hunger-Hunger-has-a-cure-ad-by-Junglar-and-La-Chose-STASH-MAGAZINE2-1920x1080.jpg",
-    "note": "Director Margherita Premuroso, Paris prodco Jungler, and agency La Chose pull no punches in this raw and chilling hand-animated film for the pioneering French NGO, Action Against Hunger. [Watch]\nThe p",
+    "title": "Styleframe & V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot",
+    "url": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Mercedes-Club-Black-Eau-de-Parfum-spec-ad-by-Styleframe-V3-Visuals-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Frankfurt CG studio Styleframe teams with V3 Visuals in Istanbul for a dramatic spec spot merging the muscle of the Mercedes-AMG ONE hypercar with the sophistication of the marque's Club Black Eau de ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -424,10 +424,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The Art of Impact: Trizz Builds TaylorMade’s Beautiful Machine",
-    "url": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/TaylorMade-Beautiful-Machine-ad-by-Trizz-STASH-MAGAZINE-1920x1080.jpg",
-    "note": "Working with LA prodco The Ebeling Group and agency Zambezi, CD Oriol Puig and his CG motion team at Trizz in Barcelona transform the physics of ball and club into visual intrigue for US golf brand Ta",
+    "title": "Jungler Keeps it Hands-On for Action Against Hunger",
+    "url": "https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Action-Against-Hunger-Hunger-has-a-cure-ad-by-Junglar-and-La-Chose-STASH-MAGAZINE2-1920x1080.jpg",
+    "note": "Director Margherita Premuroso, Paris prodco Jungler, and agency La Chose pull no punches in this raw and chilling hand-animated film for the pioneering French NGO, Action Against Hunger. [Watch]\nThe p",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -448,10 +448,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2",
-    "url": "https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Stash-Panel-BREAKING-THROUGH-at-OFFF-Montreal-2026-STASH-MAGAZINE.jpg",
-    "note": "Our recent BREAKING THROUGH panel at OFFF Montreal generated far more audience questions than we could answer in the session, so we asked our panelists to answer the most-asked queries here. Part 1 of",
+    "title": "The Art of Impact: Trizz Builds TaylorMade’s Beautiful Machine",
+    "url": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/TaylorMade-Beautiful-Machine-ad-by-Trizz-STASH-MAGAZINE-1920x1080.jpg",
+    "note": "Working with LA prodco The Ebeling Group and agency Zambezi, CD Oriol Puig and his CG motion team at Trizz in Barcelona transform the physics of ball and club into visual intrigue for US golf brand Ta",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -472,10 +472,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Foldable Fun: FOREAL Launches Samsung Galaxy Z Fold8",
-    "url": "https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Samsung-Galaxy-ZFold8-global-campaign-film-by-Foreal-STASH-MAGAZINE.jpg",
-    "note": "With a playful poke at Apple's better-late-than-never iPhone Duo, the team at FOREAL make the case for Samsung's seven-year head start in the bendable phone category in this global launch film for the",
+    "title": "The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2",
+    "url": "https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Stash-Panel-BREAKING-THROUGH-at-OFFF-Montreal-2026-STASH-MAGAZINE.jpg",
+    "note": "Our recent BREAKING THROUGH panel at OFFF Montreal generated far more audience questions than we could answer in the session, so we asked our panelists to answer the most-asked queries here. Part 1 of",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -498,10 +498,10 @@
     "kind": "performance"
    },
    {
-    "title": "When the Sea Was Calm",
-    "url": "https://vimeo.com/channels/staffpicks/1244824326",
-    "image": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_960?region=us",
-    "note": "When the Sea Was Calm was made using traditional puppet stop-motion and cut-out animation. Every character, miniature building, prop and set was handcrafted to recreate&hellip;",
+    "title": "Dpat - Coda",
+    "url": "https://vimeo.com/channels/staffpicks/1235251718",
+    "image": "https://i.vimeocdn.com/video/2211693414-d4f6a51491e0ae33f88bfba729e138f6568c279e0f933a727def91249d9f7ac7-d_960?region=us",
+    "note": "Dpat - coda [Official Music Video]   Shot on location in Huaros, Canta &amp; Lima, Peru  Starring: Harris Shane Lowe &amp; Mora Arenillas  Director: Adrian Villagomez  Executive&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -514,10 +514,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Jungler Keeps it Hands-On for Action Against Hunger",
-    "url": "https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Action-Against-Hunger-Hunger-has-a-cure-ad-by-Junglar-and-La-Chose-STASH-MAGAZINE2-1920x1080.jpg",
-    "note": "Director Margherita Premuroso, Paris prodco Jungler, and agency La Chose pull no punches in this raw and chilling hand-animated film for the pioneering French NGO, Action Against Hunger. [Watch]\nThe p",
+    "title": "Styleframe & V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot",
+    "url": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Mercedes-Club-Black-Eau-de-Parfum-spec-ad-by-Styleframe-V3-Visuals-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Frankfurt CG studio Styleframe teams with V3 Visuals in Istanbul for a dramatic spec spot merging the muscle of the Mercedes-AMG ONE hypercar with the sophistication of the marque's Club Black Eau de ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -530,10 +530,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
-    "url": "https://vimeo.com/channels/staffpicks/1247685305",
-    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
-    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
+    "title": "When the Sea Was Calm",
+    "url": "https://vimeo.com/channels/staffpicks/1244824326",
+    "image": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_960?region=us",
+    "note": "When the Sea Was Calm was made using traditional puppet stop-motion and cut-out animation. Every character, miniature building, prop and set was handcrafted to recreate&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -546,10 +546,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The Art of Impact: Trizz Builds TaylorMade’s Beautiful Machine",
-    "url": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/TaylorMade-Beautiful-Machine-ad-by-Trizz-STASH-MAGAZINE-1920x1080.jpg",
-    "note": "Working with LA prodco The Ebeling Group and agency Zambezi, CD Oriol Puig and his CG motion team at Trizz in Barcelona transform the physics of ball and club into visual intrigue for US golf brand Ta",
+    "title": "Jungler Keeps it Hands-On for Action Against Hunger",
+    "url": "https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Action-Against-Hunger-Hunger-has-a-cure-ad-by-Junglar-and-La-Chose-STASH-MAGAZINE2-1920x1080.jpg",
+    "note": "Director Margherita Premuroso, Paris prodco Jungler, and agency La Chose pull no punches in this raw and chilling hand-animated film for the pioneering French NGO, Action Against Hunger. [Watch]\nThe p",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -562,10 +562,10 @@
     "kind": "performance"
    },
    {
-    "title": "Ramón Who Speaks to Ghosts",
-    "url": "https://vimeo.com/channels/staffpicks/1249436870",
-    "image": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
-    "note": "After a volcanic eruption, Ram&oacute;n walks the island of La Palma with his microphone, looking for ghosts.  Exclusive director's commentary available in&hellip;",
+    "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
+    "url": "https://vimeo.com/channels/staffpicks/1247685305",
+    "image": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_960?region=us",
+    "note": "The story tells of the disappearances, torture, and humiliation that took place in Argentina during the last military dictatorship, within a sinister circus of big&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -578,10 +578,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2",
-    "url": "https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Stash-Panel-BREAKING-THROUGH-at-OFFF-Montreal-2026-STASH-MAGAZINE.jpg",
-    "note": "Our recent BREAKING THROUGH panel at OFFF Montreal generated far more audience questions than we could answer in the session, so we asked our panelists to answer the most-asked queries here. Part 1 of",
+    "title": "The Art of Impact: Trizz Builds TaylorMade’s Beautiful Machine",
+    "url": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/TaylorMade-Beautiful-Machine-ad-by-Trizz-STASH-MAGAZINE-1920x1080.jpg",
+    "note": "Working with LA prodco The Ebeling Group and agency Zambezi, CD Oriol Puig and his CG motion team at Trizz in Barcelona transform the physics of ball and club into visual intrigue for US golf brand Ta",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -591,7 +591,7 @@
     "title": "One Step At A Time 😮‍💨",
     "url": "https://www.youtube.com/watch?v=4A4bQSm5BFY",
     "image": "https://i.ytimg.com/vi/4A4bQSm5BFY/hqdefault.jpg",
-    "by": "4.5M views",
+    "by": "5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -599,7 +599,7 @@
     "title": "Pay Attention To The Wheel 👀",
     "url": "https://www.youtube.com/watch?v=50p59uulAsc",
     "image": "https://i.ytimg.com/vi/50p59uulAsc/hqdefault.jpg",
-    "by": "3.1M views",
+    "by": "3.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -607,7 +607,7 @@
     "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
     "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
     "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
-    "by": "3.1M views",
+    "by": "3.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -615,7 +615,7 @@
     "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
     "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
     "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
-    "by": "2.6M views",
+    "by": "2.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -623,6 +623,14 @@
     "title": "Different Ways to Catch Flights 👀",
     "url": "https://www.youtube.com/watch?v=Fs4e7S9s9YY",
     "image": "https://i.ytimg.com/vi/Fs4e7S9s9YY/hqdefault.jpg",
+    "by": "2M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Imagine Seeing This 😳",
+    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
+    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
     "by": "1.7M views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -631,15 +639,7 @@
     "title": "POV: 55ft MTB Freefall 🎬 Antoni Villoni #GoPro",
     "url": "https://www.youtube.com/watch?v=tAIjGmGVa1g",
     "image": "https://i.ytimg.com/vi/tAIjGmGVa1g/hqdefault.jpg",
-    "by": "1.6M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Imagine Seeing This 😳",
-    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
-    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
-    "by": "1.3M views",
+    "by": "1.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -647,7 +647,7 @@
     "title": "btw i taught them how to say “iced tea” 🎨: @brerbo",
     "url": "https://www.youtube.com/watch?v=UR5f69vkOJ0",
     "image": "https://i.ytimg.com/vi/UR5f69vkOJ0/hqdefault.jpg",
-    "by": "1.1M views",
+    "by": "1.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -655,7 +655,15 @@
     "title": "she meant “seis siete”",
     "url": "https://www.youtube.com/watch?v=L8L24fksmlk",
     "image": "https://i.ytimg.com/vi/L8L24fksmlk/hqdefault.jpg",
-    "by": "980K views",
+    "by": "1.1M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "The Ultimate Ridge Line 😳",
+    "url": "https://www.youtube.com/watch?v=zm4G7ALCev8",
+    "image": "https://i.ytimg.com/vi/zm4G7ALCev8/hqdefault.jpg",
+    "by": "791K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -668,29 +676,94 @@
     "kind": "performance"
    },
    {
-    "title": "No Room For Error 😬",
-    "url": "https://www.youtube.com/watch?v=5267FsbsFEc",
-    "image": "https://i.ytimg.com/vi/5267FsbsFEc/hqdefault.jpg",
-    "by": "541K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
     "title": "just gift me super for no reason, that’s the basic minimum",
     "url": "https://www.youtube.com/watch?v=CrLI5ImyTUo",
     "image": "https://i.ytimg.com/vi/CrLI5ImyTUo/hqdefault.jpg",
-    "by": "456K views",
+    "by": "482K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
   ],
-  "post": [],
+  "post": [
+   {
+    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+    "url": "https://news.ycombinator.com/item?id=50697631",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Sudoku's Hidden Rule",
+    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "url": "https://health.clevelandclinic.org/ozempic-babies",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Post-quantum encryption adoption",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   }
+  ],
   "ad": [
    {
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.4M views",
+    "by": "5.5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -722,7 +795,7 @@
     "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
     "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
     "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
-    "by": "623K views",
+    "by": "837K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -738,7 +811,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "548K views",
+    "by": "553K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -754,7 +827,7 @@
     "title": "Apple Pay: The fast, easy, and secure way to pay.",
     "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
     "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "312K views",
+    "by": "314K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -778,7 +851,7 @@
     "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
     "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
     "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "280K views",
+    "by": "298K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
