@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T21:19:36.624Z",
+ "updated": "2026-12-03T02:30:11.536Z",
  "media": {
   "ui": [
+   {
+    "title": "Casa Momo",
+    "url": "https://www.awwwards.com/sites/casa-momo",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ace4642b9cc7142819411.png",
+    "note": "An immersive site for Casa Momo's designer apartments, beautifully capturing their warm, quiet minimalist aesthetic.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "GWork",
+    "url": "https://www.producthunt.com/products/gptbots-ai",
+    "note": "A safe way to bring AI to employees where they already work",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+    "by": "★ 1,595 today",
+    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Daddy Yankee",
     "url": "https://www.awwwards.com/sites/daddy-yankee",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Obvious",
-    "url": "https://www.producthunt.com/products/obvious",
-    "note": "Build your dream software factory",
+    "title": "Ritemark",
+    "url": "https://www.producthunt.com/products/ritemark",
+    "note": "Your AI, extended from one chat box to all your documents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "elementalsouls/Claude-BugHunter",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,590 today",
-    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+    "by": "★ 973 today",
+    "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "VideoGen ChatGPT Plugin",
-    "url": "https://www.producthunt.com/products/videogen",
-    "note": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+    "title": "Tethered",
+    "url": "https://www.producthunt.com/products/tethered",
+    "note": "Power Management and Automation for Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 1,020 today",
-    "note": "An agentic skills framework & software development methodology that works.",
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+    "by": "★ 577 today",
+    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,33 +83,9 @@
     "kind": "award"
    },
    {
-    "title": "PromptFix 2.1",
-    "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
-    "note": "Better AI answers in one click, now on iPhone",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 617 today",
-    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Where Opportunity Takes Root",
-    "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac456ad8beeb834609980.png",
-    "note": "For many Americans, opportunity feels hidden behind barriers. Gladeye turned Gallup's Where Opportunity Takes Root research into an experience that reveals its insights piece by piece.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Responsly AI",
-    "url": "https://www.producthunt.com/products/responsly-ai",
-    "note": "AI that replies to your Google reviews for you",
+    "title": "MacRelay",
+    "url": "https://www.producthunt.com/products/macrelay",
+    "note": "Notifications you can finish, not just read",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -93,13 +93,36 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 696 today",
+    "by": "★ 557 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Casa Momo",
+    "url": "https://www.awwwards.com/sites/casa-momo",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ace4642b9cc7142819411.png",
+    "note": "An immersive site for Casa Momo's designer apartments, beautifully capturing their warm, quiet minimalist aesthetic.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Once Again",
+    "url": "https://onepagelove.com/once-again",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/Once-Again-landing-page-preview.png",
+    "note": "Once Again is an Australian furniture project developing modular seating from post-consumer clothing, plastic bottles, bottle caps and industrial waste. Its website pairs raw architectural photography",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "GWork",
+    "url": "https://www.producthunt.com/products/gptbots-ai",
+    "note": "A safe way to bring AI to employees where they already work",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Daddy Yankee",
     "url": "https://www.awwwards.com/sites/daddy-yankee",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Obvious",
-    "url": "https://www.producthunt.com/products/obvious",
-    "note": "Build your dream software factory",
+    "title": "Ritemark",
+    "url": "https://www.producthunt.com/products/ritemark",
+    "note": "Your AI, extended from one chat box to all your documents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "VideoGen ChatGPT Plugin",
-    "url": "https://www.producthunt.com/products/videogen",
-    "note": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+    "title": "Tethered",
+    "url": "https://www.producthunt.com/products/tethered",
+    "note": "Power Management and Automation for Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "PromptFix 2.1",
-    "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
-    "note": "Better AI answers in one click, now on iPhone",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Where Opportunity Takes Root",
-    "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac456ad8beeb834609980.png",
-    "note": "For many Americans, opportunity feels hidden behind barriers. Gladeye turned Gallup's Where Opportunity Takes Root research into an experience that reveals its insights piece by piece.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Muesli",
-    "url": "https://onepagelove.com/muesli",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-muesli-talk-1795522557194-desktop.jpg",
-    "note": "Muesli is an AI-assisted reading app that helps users discuss books and articles, capture insights, listen to content, and turn notes into practical actions. The landing page uses abundant white space",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Responsly AI",
-    "url": "https://www.producthunt.com/products/responsly-ai",
-    "note": "AI that replies to your Google reviews for you",
+    "title": "MacRelay",
+    "url": "https://www.producthunt.com/products/macrelay",
+    "note": "Notifications you can finish, not just read",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Obvious",
-    "url": "https://www.producthunt.com/products/obvious",
-    "note": "Build your dream software factory",
+    "title": "GWork",
+    "url": "https://www.producthunt.com/products/gptbots-ai",
+    "note": "A safe way to bring AI to employees where they already work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +205,15 @@
     "title": "elementalsouls/Claude-BugHunter",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,590 today",
+    "by": "★ 1,595 today",
     "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "VideoGen ChatGPT Plugin",
-    "url": "https://www.producthunt.com/products/videogen",
-    "note": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+    "title": "Ritemark",
+    "url": "https://www.producthunt.com/products/ritemark",
+    "note": "Your AI, extended from one chat box to all your documents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +221,15 @@
     "title": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 1,020 today",
+    "by": "★ 973 today",
     "note": "An agentic skills framework & software development methodology that works.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "PromptFix 2.1",
-    "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
-    "note": "Better AI answers in one click, now on iPhone",
+    "title": "Tethered",
+    "url": "https://www.producthunt.com/products/tethered",
+    "note": "Power Management and Automation for Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,15 +237,15 @@
     "title": "HKUDS/CLI-Anything",
     "url": "https://github.com/HKUDS/CLI-Anything",
     "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 617 today",
+    "by": "★ 577 today",
     "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Responsly AI",
-    "url": "https://www.producthunt.com/products/responsly-ai",
-    "note": "AI that replies to your Google reviews for you",
+    "title": "MacRelay",
+    "url": "https://www.producthunt.com/products/macrelay",
+    "note": "Notifications you can finish, not just read",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,15 +253,15 @@
     "title": "jingyaogong/minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 696 today",
+    "by": "★ 557 today",
     "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Twinpane",
-    "url": "https://www.producthunt.com/products/deskbeam",
-    "note": "Your Mac and PC on iPhone and iPad, nothing to install",
+    "title": "Atelier by Drippy",
+    "url": "https://www.producthunt.com/products/drippy-beta",
+    "note": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +269,15 @@
     "title": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "image": "https://opengraph.githubassets.com/1/cursor/plugins",
-    "by": "★ 231 today",
+    "by": "★ 232 today",
     "note": "Cursor plugin specification and official plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Human+",
-    "url": "https://www.producthunt.com/products/human-6",
-    "note": "AI roleplay for sales, management & difficult conversations.",
+    "title": "Localhero.ai",
+    "url": "https://www.producthunt.com/products/localhero-ai",
+    "note": "Make your app multilingual",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +285,7 @@
     "title": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 814 today",
+    "by": "★ 839 today",
     "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -302,18 +302,18 @@
     "kind": "performance"
    },
    {
-    "title": "Mon Taxi",
-    "url": "https://vimeo.com/channels/staffpicks/1251542905",
-    "image": "https://i.vimeocdn.com/video/2232441036-12d8b9864c1c18b99b49a3f9ef3f3f3980d12a33a0e35ce7fa1666996de51041-d_960?region=us",
-    "note": "When the person you call every day disappears, where does your voice go? For years, calling her father was the daily ritual for Moroccan filmmaker Meriem Sakrouhi.&hellip;",
+    "title": "Dream Creep",
+    "url": "https://vimeo.com/channels/staffpicks/1250129678",
+    "image": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_960?region=us",
+    "note": "Exclusive director's commentary available in audio settings  A couple awakens in the night to sounds emanating from an unlikely orifice.   From writer/director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "FutureDeluxe Helps Lovable Shape the World",
-    "url": "https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-STASH-MAGAZINE5-1920x1080.jpg",
-    "note": "ECD Will Mercer and the motion crew at FutureDeluxe explore the boundaries of full optical abstraction for the visuals of this hypnotic and philosophical brand film for Swedish AI vibe coding company ",
+    "title": "BUCK Helps Spark Stop Scammers (Mini and Otherwise)",
+    "url": "https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spark-NZ-Prove-Better-commercial-by-BUCK-STASH-MAGAZINE5.jpg",
+    "note": "ECD Gareth O'Brien and the animation crew at BUCK in Sydney, channel the spirit of the studio's two Love, Death + Robots \"Mini\" segments (watch here and here) in this hoot for New Zealand telecom prov",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -326,6 +326,53 @@
     "kind": "performance"
    },
    {
+    "title": "FOLLOWING",
+    "url": "https://vimeo.com/channels/staffpicks/1248048594",
+    "image": "https://i.vimeocdn.com/video/2231897327-0e9d787914d68bf6f9519e6bfa98b98e76e4bed43462f8f2603105724ec75c20-d_960?region=us",
+    "note": "A social outcast&rsquo;s life is forever changed when he discovers Melissa Joan Hart is &ldquo;following&rdquo; him.  Credits: Starring: @jduvee @melissajoanhart&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Get Lost in Danil Krivoruchko’s New “Organic Growth: Borrowed Matter” Project",
+    "url": "https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/22Organic-Growth-Borrowed-Matter22-Short-Film-by-Danil-Krivoruchko-STASH-MAGAZINE5-1920x1080.jpg",
+    "note": "Emmy-nominated veteran digital artist Danil Krivoruchko, best-known for his mastery of procedural CG, just dropped us his latest passion project, a fascinating and impossibly intricate travel-based 3D",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Introducing Notion Notetaker",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "by": "399K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Mon Taxi",
+    "url": "https://vimeo.com/channels/staffpicks/1251542905",
+    "image": "https://i.vimeocdn.com/video/2232441036-12d8b9864c1c18b99b49a3f9ef3f3f3980d12a33a0e35ce7fa1666996de51041-d_960?region=us",
+    "note": "When the person you call every day disappears, where does your voice go? For years, calling her father was the daily ritual for Moroccan filmmaker Meriem Sakrouhi.&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Caviar Signs Director Jared Clayton for US Representation",
+    "url": "https://www.stashmedia.tv/caviar-signs-director-jared-clayton-for-us-representation/",
+    "note": "From the release: Independent film studio Caviar today welcomes director Jared Clayton to its roster of talent in the United States. [Watch]\nThe post Caviar Signs Director Jared Clayton for US Represe",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Accessibility: Features to make parenting more accessible.",
+    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
+    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
+    "by": "377K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "We Were Here",
     "url": "https://vimeo.com/channels/staffpicks/1245566075",
     "image": "https://i.vimeocdn.com/video/2224726418-2a38e5327f00fcf1bcc7988b555b41c57c34602da08181b00224985e2c7527d2-d_960?region=us",
@@ -334,56 +381,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Reclaim Pictopia: Register Now for Pictoplasma Berlin 2027",
-    "url": "https://www.stashmedia.tv/reclaim-pictopia-register-now-for-pictoplasma-berlin-2027/",
-    "note": "The 23rd edition of Pictoplasma Berlin, aka the center of the character universe, returns April 29 - May 2, 2027 for four colorful days of character-centered design and motion across creative genres a",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
-    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
-    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "317K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Todos los futuros",
-    "url": "https://vimeo.com/channels/staffpicks/1250654901",
-    "image": "https://i.vimeocdn.com/video/2232176232-f9b0c93dac160749ddff43a3f781b2cec09dc377069a868333c377548a50626f-d_960?region=us",
-    "note": "Directed by B&aacute;rbara Cerro, produced by Autour de Minuit &amp; Oniro Cine, 2024.",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Noma Bar & Ale Pixel Cultivate the UPSIDE of Chicken",
-    "url": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/UPSIDE-Foods-Cultivated-Chicken-Brand-Film-by-Noma-Bar-STASH-MAGAZINE7-1920x1080.jpg",
-    "note": "New motion work from designer/illustrator/artist Noma Bar is too rare for my taste, so it was fabulous to uncover this film for UPSIDE Foods, produced thru Dutch Uncle and animated by frequent collabo",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "316K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Dpat - Coda",
-    "url": "https://vimeo.com/channels/staffpicks/1235251718",
-    "image": "https://i.vimeocdn.com/video/2211693414-d4f6a51491e0ae33f88bfba729e138f6568c279e0f933a727def91249d9f7ac7-d_960?region=us",
-    "note": "Dpat - coda [Official Music Video]   Shot on location in Huaros, Canta &amp; Lima, Peru  Starring: Harris Shane Lowe &amp; Mora Arenillas  Director: Adrian Villagomez  Executive&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Stop-Motion Director Daniel Hope joins NOMINT",
-    "url": "https://www.stashmedia.tv/stop-motion-director-daniel-hope-joins-nomint/",
-    "note": "From the release: Our love affair with stop motion at NOMINT is only getting stronger! We’re making more of it, spending even more time in handmade craft and bringing more brilliant character-led work",
+    "title": "Suddenly, the iPhone 17 Pro Feels Impossibly Cool",
+    "url": "https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/iPhone-17-Pro-spec-spot-by-Visual-Tense-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Seoul-based 3D artist Kiseong Jeong (aka Visual Tense) teams with Paris-based sound designer/composer Gaspard Caens (aka Solter) for a personal R&D project that looks and sounds as good as any commiss",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -398,10 +399,10 @@
     "kind": "gallery"
    },
    {
-    "title": "FutureDeluxe Helps Lovable Shape the World",
-    "url": "https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-STASH-MAGAZINE5-1920x1080.jpg",
-    "note": "ECD Will Mercer and the motion crew at FutureDeluxe explore the boundaries of full optical abstraction for the visuals of this hypnotic and philosophical brand film for Swedish AI vibe coding company ",
+    "title": "BUCK Helps Spark Stop Scammers (Mini and Otherwise)",
+    "url": "https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spark-NZ-Prove-Better-commercial-by-BUCK-STASH-MAGAZINE5.jpg",
+    "note": "ECD Gareth O'Brien and the animation crew at BUCK in Sydney, channel the spirit of the studio's two Love, Death + Robots \"Mini\" segments (watch here and here) in this hoot for New Zealand telecom prov",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -421,9 +422,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Reclaim Pictopia: Register Now for Pictoplasma Berlin 2027",
-    "url": "https://www.stashmedia.tv/reclaim-pictopia-register-now-for-pictoplasma-berlin-2027/",
-    "note": "The 23rd edition of Pictoplasma Berlin, aka the center of the character universe, returns April 29 - May 2, 2027 for four colorful days of character-centered design and motion across creative genres a",
+    "title": "Get Lost in Danil Krivoruchko’s New “Organic Growth: Borrowed Matter” Project",
+    "url": "https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/22Organic-Growth-Borrowed-Matter22-Short-Film-by-Danil-Krivoruchko-STASH-MAGAZINE5-1920x1080.jpg",
+    "note": "Emmy-nominated veteran digital artist Danil Krivoruchko, best-known for his mastery of procedural CG, just dropped us his latest passion project, a fascinating and impossibly intricate travel-based 3D",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -444,10 +446,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Noma Bar & Ale Pixel Cultivate the UPSIDE of Chicken",
-    "url": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/UPSIDE-Foods-Cultivated-Chicken-Brand-Film-by-Noma-Bar-STASH-MAGAZINE7-1920x1080.jpg",
-    "note": "New motion work from designer/illustrator/artist Noma Bar is too rare for my taste, so it was fabulous to uncover this film for UPSIDE Foods, produced thru Dutch Uncle and animated by frequent collabo",
+    "title": "Caviar Signs Director Jared Clayton for US Representation",
+    "url": "https://www.stashmedia.tv/caviar-signs-director-jared-clayton-for-us-representation/",
+    "note": "From the release: Independent film studio Caviar today welcomes director Jared Clayton to its roster of talent in the United States. [Watch]\nThe post Caviar Signs Director Jared Clayton for US Represe",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -468,9 +469,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Stop-Motion Director Daniel Hope joins NOMINT",
-    "url": "https://www.stashmedia.tv/stop-motion-director-daniel-hope-joins-nomint/",
-    "note": "From the release: Our love affair with stop motion at NOMINT is only getting stronger! We’re making more of it, spending even more time in handmade craft and bringing more brilliant character-led work",
+    "title": "Suddenly, the iPhone 17 Pro Feels Impossibly Cool",
+    "url": "https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/iPhone-17-Pro-spec-spot-by-Visual-Tense-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Seoul-based 3D artist Kiseong Jeong (aka Visual Tense) teams with Paris-based sound designer/composer Gaspard Caens (aka Solter) for a personal R&D project that looks and sounds as good as any commiss",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -493,10 +495,10 @@
     "kind": "performance"
    },
    {
-    "title": "Mon Taxi",
-    "url": "https://vimeo.com/channels/staffpicks/1251542905",
-    "image": "https://i.vimeocdn.com/video/2232441036-12d8b9864c1c18b99b49a3f9ef3f3f3980d12a33a0e35ce7fa1666996de51041-d_960?region=us",
-    "note": "When the person you call every day disappears, where does your voice go? For years, calling her father was the daily ritual for Moroccan filmmaker Meriem Sakrouhi.&hellip;",
+    "title": "Dream Creep",
+    "url": "https://vimeo.com/channels/staffpicks/1250129678",
+    "image": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_960?region=us",
+    "note": "Exclusive director's commentary available in audio settings  A couple awakens in the night to sounds emanating from an unlikely orifice.   From writer/director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -509,10 +511,10 @@
     "kind": "gallery"
    },
    {
-    "title": "FutureDeluxe Helps Lovable Shape the World",
-    "url": "https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-STASH-MAGAZINE5-1920x1080.jpg",
-    "note": "ECD Will Mercer and the motion crew at FutureDeluxe explore the boundaries of full optical abstraction for the visuals of this hypnotic and philosophical brand film for Swedish AI vibe coding company ",
+    "title": "BUCK Helps Spark Stop Scammers (Mini and Otherwise)",
+    "url": "https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spark-NZ-Prove-Better-commercial-by-BUCK-STASH-MAGAZINE5.jpg",
+    "note": "ECD Gareth O'Brien and the animation crew at BUCK in Sydney, channel the spirit of the studio's two Love, Death + Robots \"Mini\" segments (watch here and here) in this hoot for New Zealand telecom prov",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -525,10 +527,10 @@
     "kind": "performance"
    },
    {
-    "title": "We Were Here",
-    "url": "https://vimeo.com/channels/staffpicks/1245566075",
-    "image": "https://i.vimeocdn.com/video/2224726418-2a38e5327f00fcf1bcc7988b555b41c57c34602da08181b00224985e2c7527d2-d_960?region=us",
-    "note": "In India, a group of uncles plans to subvert the A.I. that is replacing them, in a mockumentary that celebrates the weirdness of regular intelligence.",
+    "title": "FOLLOWING",
+    "url": "https://vimeo.com/channels/staffpicks/1248048594",
+    "image": "https://i.vimeocdn.com/video/2231897327-0e9d787914d68bf6f9519e6bfa98b98e76e4bed43462f8f2603105724ec75c20-d_960?region=us",
+    "note": "A social outcast&rsquo;s life is forever changed when he discovers Melissa Joan Hart is &ldquo;following&rdquo; him.  Credits: Starring: @jduvee @melissajoanhart&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -540,9 +542,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Reclaim Pictopia: Register Now for Pictoplasma Berlin 2027",
-    "url": "https://www.stashmedia.tv/reclaim-pictopia-register-now-for-pictoplasma-berlin-2027/",
-    "note": "The 23rd edition of Pictoplasma Berlin, aka the center of the character universe, returns April 29 - May 2, 2027 for four colorful days of character-centered design and motion across creative genres a",
+    "title": "Get Lost in Danil Krivoruchko’s New “Organic Growth: Borrowed Matter” Project",
+    "url": "https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/22Organic-Growth-Borrowed-Matter22-Short-Film-by-Danil-Krivoruchko-STASH-MAGAZINE5-1920x1080.jpg",
+    "note": "Emmy-nominated veteran digital artist Danil Krivoruchko, best-known for his mastery of procedural CG, just dropped us his latest passion project, a fascinating and impossibly intricate travel-based 3D",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -555,10 +558,10 @@
     "kind": "performance"
    },
    {
-    "title": "Todos los futuros",
-    "url": "https://vimeo.com/channels/staffpicks/1250654901",
-    "image": "https://i.vimeocdn.com/video/2232176232-f9b0c93dac160749ddff43a3f781b2cec09dc377069a868333c377548a50626f-d_960?region=us",
-    "note": "Directed by B&aacute;rbara Cerro, produced by Autour de Minuit &amp; Oniro Cine, 2024.",
+    "title": "Mon Taxi",
+    "url": "https://vimeo.com/channels/staffpicks/1251542905",
+    "image": "https://i.vimeocdn.com/video/2232441036-12d8b9864c1c18b99b49a3f9ef3f3f3980d12a33a0e35ce7fa1666996de51041-d_960?region=us",
+    "note": "When the person you call every day disappears, where does your voice go? For years, calling her father was the daily ritual for Moroccan filmmaker Meriem Sakrouhi.&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -571,10 +574,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Noma Bar & Ale Pixel Cultivate the UPSIDE of Chicken",
-    "url": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/UPSIDE-Foods-Cultivated-Chicken-Brand-Film-by-Noma-Bar-STASH-MAGAZINE7-1920x1080.jpg",
-    "note": "New motion work from designer/illustrator/artist Noma Bar is too rare for my taste, so it was fabulous to uncover this film for UPSIDE Foods, produced thru Dutch Uncle and animated by frequent collabo",
+    "title": "Caviar Signs Director Jared Clayton for US Representation",
+    "url": "https://www.stashmedia.tv/caviar-signs-director-jared-clayton-for-us-representation/",
+    "note": "From the release: Independent film studio Caviar today welcomes director Jared Clayton to its roster of talent in the United States. [Watch]\nThe post Caviar Signs Director Jared Clayton for US Represe",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -584,39 +586,7 @@
     "title": "One Step At A Time 😮‍💨",
     "url": "https://www.youtube.com/watch?v=4A4bQSm5BFY",
     "image": "https://i.ytimg.com/vi/4A4bQSm5BFY/hqdefault.jpg",
-    "by": "5.8M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
-    "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
-    "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
-    "by": "3.2M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
-    "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
-    "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
-    "by": "2.7M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Different Ways to Catch Flights 👀",
-    "url": "https://www.youtube.com/watch?v=Fs4e7S9s9YY",
-    "image": "https://i.ytimg.com/vi/Fs4e7S9s9YY/hqdefault.jpg",
-    "by": "2.3M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Imagine Seeing This 😳",
-    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
-    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
-    "by": "2.1M views",
+    "by": "6.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -624,7 +594,31 @@
     "title": "This Was Too Smooth 😮‍💨",
     "url": "https://www.youtube.com/watch?v=lhKYkBj2kg4",
     "image": "https://i.ytimg.com/vi/lhKYkBj2kg4/hqdefault.jpg",
-    "by": "1.8M views",
+    "by": "5.7M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
+    "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
+    "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
+    "by": "3.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
+    "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
+    "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
+    "by": "2.8M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Imagine Seeing This 😳",
+    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
+    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
+    "by": "2.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -645,18 +639,18 @@
     "kind": "performance"
    },
    {
-    "title": "she meant “seis siete”",
-    "url": "https://www.youtube.com/watch?v=L8L24fksmlk",
-    "image": "https://i.ytimg.com/vi/L8L24fksmlk/hqdefault.jpg",
-    "by": "1.2M views",
+    "title": "The Ultimate Ridge Line 😳",
+    "url": "https://www.youtube.com/watch?v=zm4G7ALCev8",
+    "image": "https://i.ytimg.com/vi/zm4G7ALCev8/hqdefault.jpg",
+    "by": "996K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Ultimate Ridge Line 😳",
-    "url": "https://www.youtube.com/watch?v=zm4G7ALCev8",
-    "image": "https://i.ytimg.com/vi/zm4G7ALCev8/hqdefault.jpg",
-    "by": "921K views",
+    "title": "“procrastinate” actually means do ur lesson rn  ib: @rog_art                    🎨:@lleahistired",
+    "url": "https://www.youtube.com/watch?v=xNXGmhQRwXU",
+    "image": "https://i.ytimg.com/vi/xNXGmhQRwXU/hqdefault.jpg",
+    "by": "597K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -672,81 +666,89 @@
     "title": "s/o to all the miraculers who learned french because of this show 🐞 #duolingo #miraculousladybug",
     "url": "https://www.youtube.com/watch?v=QnAJTD_xUOI",
     "image": "https://i.ytimg.com/vi/QnAJTD_xUOI/hqdefault.jpg",
-    "by": "478K views",
+    "by": "505K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Get sorted for college with Roxie from the Apple Store.",
+    "url": "https://www.youtube.com/watch?v=P5GxUjU4uBI",
+    "image": "https://i.ytimg.com/vi/P5GxUjU4uBI/hqdefault.jpg",
+    "by": "375K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic suspended us in the busiest week of the year",
-    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cryptopocalypse",
-    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Advent of Code 2026",
-    "url": "https://adventofcode.com/2026",
+    "title": "The end of freelance web development",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Hetzner Inference API",
-    "url": "https://www.hetzner.com/ai/inference-api/",
+    "title": "Objections to \"AI\"",
+    "url": "https://eugenrochko.com/robots",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Bob's Company",
-    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "title": "Don't Trust People Who Talk Like This",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-    "url": "https://adventofpuzzles.io/",
+    "title": "The bitter lesson ate your AI factory",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Best Buy putting 4k UHD discs back on store shelves",
-    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-    "url": "https://cirg.org/statements/1/",
+    "title": "OpenMono: The open-source mono font",
+    "url": "https://openmono.com/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Writing a paper is no longer a signal",
-    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Usb2shell: Root on Linux from a USB Plug-In",
-    "url": "https://usb2shell.com/",
+    "title": "Warren Buffett has died",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -761,10 +763,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Wrong Address",
-    "url": "https://www.adsoftheworld.com/campaigns/the-wrong-address",
-    "image": "https://image.adsoftheworld.com/069w1ksg150pdh9cj5vrijyfoh03",
-    "by": "Tesco",
+    "title": "Alone in the Hospital",
+    "url": "https://www.adsoftheworld.com/campaigns/alone-in-the-hospital",
+    "image": "https://image.adsoftheworld.com/hyuimyzvdon2jom70remiv1ilryz",
+    "by": "MAMÁS EN ACCIÓN",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -777,10 +779,10 @@
     "kind": "performance"
    },
    {
-    "title": "Lick to Review",
-    "url": "https://www.adsoftheworld.com/campaigns/lick-to-review",
-    "image": "https://image.adsoftheworld.com/p060uhz710pyjuuo7feprjs744da",
-    "by": "Milk-Bone",
+    "title": "The Wrong Address",
+    "url": "https://www.adsoftheworld.com/campaigns/the-wrong-address",
+    "image": "https://image.adsoftheworld.com/069w1ksg150pdh9cj5vrijyfoh03",
+    "by": "Tesco",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -793,6 +795,22 @@
     "kind": "performance"
    },
    {
+    "title": "Lick to Review",
+    "url": "https://www.adsoftheworld.com/campaigns/lick-to-review",
+    "image": "https://image.adsoftheworld.com/p060uhz710pyjuuo7feprjs744da",
+    "by": "Milk-Bone",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "566K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Are You Watching This?",
     "url": "https://www.adsoftheworld.com/campaigns/are-you-watching-this",
     "image": "https://image.adsoftheworld.com/ylw5hydc1eh1t89f9fy9y1tur57h",
@@ -801,10 +819,10 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "560K views",
+    "title": "Apple Accessibility: Features to make parenting more accessible.",
+    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
+    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
+    "by": "377K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -820,31 +838,15 @@
     "title": "#2話【再会】 竹内涼真、ついにサッカー仲間3人と再会。あの頃にタイムスリップ。",
     "url": "https://www.youtube.com/watch?v=lhnSvjFEWQ4",
     "image": "https://i.ytimg.com/vi/lhnSvjFEWQ4/hqdefault.jpg",
-    "by": "341K views",
+    "by": "356K views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "The Baby Panthers' Nocturnal Journey",
-    "url": "https://www.adsoftheworld.com/campaigns/the-baby-panthers-nocturnal-journey-c474437f-e5bb-434b-a331-e3cfb3837b4f",
-    "image": "https://image.adsoftheworld.com/aploegyllywr26fb3qmpfz28obfg",
-    "by": "Cartier",
-    "source": "Ads of the World",
-    "kind": "gallery"
    },
    {
     "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
     "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
     "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "317K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "316K views",
+    "by": "329K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
