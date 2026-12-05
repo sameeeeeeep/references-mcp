@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-04T04:27:05.113Z",
+ "updated": "2026-12-05T12:06:18.019Z",
  "media": {
   "ui": [
+   {
+    "title": "PDA Architecture",
+    "url": "https://www.awwwards.com/sites/pda-architecture",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
+    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Notion Notetaker",
+    "url": "https://www.producthunt.com/products/notion",
+    "note": "Meeting memory for you, your team and your AI agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
+    "by": "★ 513 today",
+    "note": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Garcy Studio",
+    "url": "https://www.awwwards.com/sites/garcy-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac9fc7e45563621023063.png",
+    "note": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio. A digital expression of our belief: joy through design.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Hannes Free Music Tools",
+    "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+    "note": "8 instant Rust-WASM browser music tools",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "image": "https://opengraph.githubassets.com/1/jundot/omlx",
+    "by": "★ 75 today",
+    "note": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Kiss Branding",
     "url": "https://www.awwwards.com/sites/kiss-branding",
@@ -11,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "BiteBye",
-    "url": "https://www.producthunt.com/products/bitebye",
-    "note": "Catch nail biting in real time with your webcam",
+    "title": "AsoX",
+    "url": "https://www.producthunt.com/products/asox",
+    "note": "ASO with Apple Ads data for indie iOS & Android developers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "elementalsouls/Claude-BugHunter",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,422 today",
-    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+    "by": "★ 175 today",
+    "note": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,71 +83,69 @@
     "kind": "award"
    },
    {
-    "title": "Faraday for iPhone",
-    "url": "https://www.producthunt.com/products/faraday-4",
-    "note": "The quickest, most organised inbox for you. Web, Mac, iOS",
+    "title": "SHOTCOUNT",
+    "url": "https://www.producthunt.com/products/shotcount",
+    "note": "AI that counts every basketball shot, live, from your phone",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 904 today",
-    "note": "An agentic skills framework & software development methodology that works.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Daddy Yankee",
-    "url": "https://www.awwwards.com/sites/daddy-yankee",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac8e952835ae914692007.png",
-    "note": "Official website for Daddy Yankee, built to launch his next chapter. A bold experience honoring his story and legacy ahead of his new album, La Postal, blending music and visuals.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Wiro AI",
-    "url": "https://www.producthunt.com/products/wiro-ai",
-    "note": "AI agents with their own computer do the work you outsource",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 585 today",
-    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Chande Bootcamp 2026",
-    "url": "https://www.awwwards.com/sites/chande-bootcamp-2026",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad09c2c7a290336913388.png",
-    "note": "A three-day gathering of Vietnam’s design community — a return to nature, and a space to understand one another, share what we feel, and leave a little closer than we came.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "hiCreator",
-    "url": "https://www.producthunt.com/products/hicreator",
-    "note": "Turn a product link into a signed influencer campaign",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "jingyaogong/minimind",
-    "url": "https://github.com/jingyaogong/minimind",
-    "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
-    "by": "★ 513 today",
-    "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,117 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "PDA Architecture",
+    "url": "https://www.awwwards.com/sites/pda-architecture",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
+    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Afterglow",
+    "url": "https://onepagelove.com/afterglow",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-afterglow-1796230816657-desktop.jpg",
+    "note": "Afterglow is a personal art project that transforms travel photos into light and color fields inspired by Rothko and Turrell.  The site uses full-screen atmospheric gradients, tiny peripheral typograp",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Notion Notetaker",
+    "url": "https://www.producthunt.com/products/notion",
+    "note": "Meeting memory for you, your team and your AI agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Garcy Studio",
+    "url": "https://www.awwwards.com/sites/garcy-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac9fc7e45563621023063.png",
+    "note": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio. A digital expression of our belief: joy through design.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Gaspard Courrier",
+    "url": "https://onepagelove.com/gaspard-courrier",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-gaspard-courrier-1796133913650-desktop.jpg",
+    "note": "Gaspard Courrier is a motion designer who creates 2D and 3D animations. The portfolio homepage uses a rigid six-panel grid, vivid color blocking, chunky custom made typography and animated project sec",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Hannes Free Music Tools",
+    "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+    "note": "8 instant Rust-WASM browser music tools",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Kiss Branding",
     "url": "https://www.awwwards.com/sites/kiss-branding",
@@ -117,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "BiteBye",
-    "url": "https://www.producthunt.com/products/bitebye",
-    "note": "Catch nail biting in real time with your webcam",
+    "title": "AsoX",
+    "url": "https://www.producthunt.com/products/asox",
+    "note": "ASO with Apple Ads data for indie iOS & Android developers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,153 +186,107 @@
     "kind": "gallery"
    },
    {
-    "title": "Faraday for iPhone",
-    "url": "https://www.producthunt.com/products/faraday-4",
-    "note": "The quickest, most organised inbox for you. Web, Mac, iOS",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Daddy Yankee",
-    "url": "https://www.awwwards.com/sites/daddy-yankee",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac8e952835ae914692007.png",
-    "note": "Official website for Daddy Yankee, built to launch his next chapter. A bold experience honoring his story and legacy ahead of his new album, La Postal, blending music and visuals.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Daniel In",
-    "url": "https://onepagelove.com/daniel-in",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-daniel-c2b7-1796049749099-desktop.jpg",
-    "note": "Explore Daniel In’s portfolio through Seoul, Seattle, Austin and New York. The site resembles a polished isometric game, combining detailed 3D environments, interactive project markers, sound effects ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Wiro AI",
-    "url": "https://www.producthunt.com/products/wiro-ai",
-    "note": "AI agents with their own computer do the work you outsource",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Chande Bootcamp 2026",
-    "url": "https://www.awwwards.com/sites/chande-bootcamp-2026",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad09c2c7a290336913388.png",
-    "note": "A three-day gathering of Vietnam’s design community — a return to nature, and a space to understand one another, share what we feel, and leave a little closer than we came.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Pre-stealth",
-    "url": "https://onepagelove.com/pre-stealth",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-pre-stealth-1796036906911-desktop.jpg",
-    "note": "“Spot the founder”. Pre-stealth, coined by Specter, identifies potential founders by analyzing career data before they announce their startups publicly. Hand-coded: plain HTML, CSS position sticky, va",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "hiCreator",
-    "url": "https://www.producthunt.com/products/hicreator",
-    "note": "Turn a product link into a signed influencer campaign",
+    "title": "SHOTCOUNT",
+    "url": "https://www.producthunt.com/products/shotcount",
+    "note": "AI that counts every basketball shot, live, from your phone",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "BiteBye",
-    "url": "https://www.producthunt.com/products/bitebye",
-    "note": "Catch nail biting in real time with your webcam",
+    "title": "Notion Notetaker",
+    "url": "https://www.producthunt.com/products/notion",
+    "note": "Meeting memory for you, your team and your AI agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "elementalsouls/Claude-BugHunter",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
-    "by": "★ 1,422 today",
-    "note": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Faraday for iPhone",
-    "url": "https://www.producthunt.com/products/faraday-4",
-    "note": "The quickest, most organised inbox for you. Web, Mac, iOS",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 904 today",
-    "note": "An agentic skills framework & software development methodology that works.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Wiro AI",
-    "url": "https://www.producthunt.com/products/wiro-ai",
-    "note": "AI agents with their own computer do the work you outsource",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
-    "by": "★ 585 today",
-    "note": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "hiCreator",
-    "url": "https://www.producthunt.com/products/hicreator",
-    "note": "Turn a product link into a signed influencer campaign",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "jingyaogong/minimind",
-    "url": "https://github.com/jingyaogong/minimind",
-    "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+    "title": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
     "by": "★ 513 today",
-    "note": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "note": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "SPHEREx Space",
-    "url": "https://www.producthunt.com/products/spherex-space",
-    "note": "Hunt for Planet Nine in NASA's infrared sky",
+    "title": "Hannes Free Music Tools",
+    "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+    "note": "8 instant Rust-WASM browser music tools",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "cursor/plugins",
-    "url": "https://github.com/cursor/plugins",
-    "image": "https://opengraph.githubassets.com/1/cursor/plugins",
-    "by": "★ 290 today",
-    "note": "Cursor plugin specification and official plugins",
+    "title": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "image": "https://opengraph.githubassets.com/1/jundot/omlx",
+    "by": "★ 75 today",
+    "note": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "MAI Realtime 1",
-    "url": "https://www.producthunt.com/products/mai-image-2-3",
-    "note": "Microsoft's first speech-to-speech model, from $0.01/min",
+    "title": "AsoX",
+    "url": "https://www.producthunt.com/products/asox",
+    "note": "ASO with Apple Ads data for indie iOS & Android developers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 966 today",
-    "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+    "by": "★ 175 today",
+    "note": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "SHOTCOUNT",
+    "url": "https://www.producthunt.com/products/shotcount",
+    "note": "AI that counts every basketball shot, live, from your phone",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,117 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Burrow for Mac",
+    "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+    "note": "Finder meets Notion, on your own files",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+    "by": "★ 309 today",
+    "note": "Bitcoin Core integration/staging tree",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "posy",
+    "url": "https://www.producthunt.com/products/posy-3",
+    "note": "Say how you feel, and posy grows the flowers that say it",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "image": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+    "by": "★ 787 today",
+    "note": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -302,18 +302,18 @@
     "kind": "performance"
    },
    {
-    "title": "À toi les oreilles (2024)",
-    "url": "https://vimeo.com/channels/staffpicks/1251696046",
-    "image": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_960?region=us",
-    "note": "Un film de / A film by Alexandre Isabelle. Fiction, Canada, 2024, 13min20 Production : Sil&egrave;ne Films | Distribution : SPIRA  &mdash; SYNOPSIS &mdash; EN :&hellip;",
+    "title": "Callback",
+    "url": "https://vimeo.com/channels/staffpicks/1251159804",
+    "image": "https://i.vimeocdn.com/video/2231957309-3927170661109190f5871293585e25056a85db9b0b03920d7387d500c1030c47-d_960?region=us",
+    "note": "Max arrives home to find that his boyfriend has booked a callback. All hell breaks loose.  Executive Producers Chris Columbus Elliot Page  Written &amp; Directed&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -326,10 +326,34 @@
     "kind": "performance"
    },
    {
-    "title": "BLONDI",
-    "url": "https://vimeo.com/channels/staffpicks/1251419611",
-    "image": "https://i.vimeocdn.com/video/2232283717-217dd7959696ad948935894f6c19d3c604537e8443441fbc6296b6913884c68c-d_960?region=us",
-    "note": "Blondi (2025). Directed by Jack Salvadori. Written by Peter Greenaway and Jack Salvadori.  A dog is a man's best friend, even if that man is the F&uuml;hrer? Blondi&hellip;",
+    "title": "Living with a Visionary - 2026 Sundance Winner",
+    "url": "https://vimeo.com/channels/staffpicks/1251935598",
+    "image": "https://i.vimeocdn.com/video/2233739686-c849610cfb7b711ce99b03326234984cae2db9c5b890bc7f158012e3e5aebdf8-d_960?region=us",
+    "note": "After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations. A true story.  Narrated by James Cromwell Written&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
+    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
+    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Accessibility: Features to make parenting more accessible.",
+    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
+    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
+    "by": "2.8M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "À toi les oreilles (2024)",
+    "url": "https://vimeo.com/channels/staffpicks/1251696046",
+    "image": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_960?region=us",
+    "note": "Un film de / A film by Alexandre Isabelle. Fiction, Canada, 2024, 13min20 Production : Sil&egrave;ne Films | Distribution : SPIRA  &mdash; SYNOPSIS &mdash; EN :&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -341,18 +365,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Accessibility: Features to make parenting more accessible.",
-    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
-    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "1.8M views",
+    "title": "Introducing Notion Notetaker",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "by": "1.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Dream Creep",
-    "url": "https://vimeo.com/channels/staffpicks/1250129678",
-    "image": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_960?region=us",
-    "note": "Exclusive director's commentary available in audio settings  A couple awakens in the night to sounds emanating from an unlikely orifice.   From writer/director&hellip;",
+    "title": "BLONDI",
+    "url": "https://vimeo.com/channels/staffpicks/1251419611",
+    "image": "https://i.vimeocdn.com/video/2232283717-217dd7959696ad948935894f6c19d3c604537e8443441fbc6296b6913884c68c-d_960?region=us",
+    "note": "Blondi (2025). Directed by Jack Salvadori. Written by Peter Greenaway and Jack Salvadori.  A dog is a man's best friend, even if that man is the F&uuml;hrer? Blondi&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -363,46 +387,22 @@
     "note": "Toronto animation studio Polyester launched their retail shop Weekend Characters in 2023 with a manic mix  of live action and animation, and just dropped this cute follow-up for the Kensington Market ",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "Introducing Notion Notetaker",
-    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
-    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "761K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "FOLLOWING",
-    "url": "https://vimeo.com/channels/staffpicks/1248048594",
-    "image": "https://i.vimeocdn.com/video/2231897327-0e9d787914d68bf6f9519e6bfa98b98e76e4bed43462f8f2603105724ec75c20-d_960?region=us",
-    "note": "A social outcast&rsquo;s life is forever changed when he discovers Melissa Joan Hart is &ldquo;following&rdquo; him.  Credits: Starring: @jduvee @melissajoanhart&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "BUCK Helps Spark Stop Scammers (Mini and Otherwise)",
-    "url": "https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Spark-NZ-Prove-Better-commercial-by-BUCK-STASH-MAGAZINE5.jpg",
-    "note": "ECD Gareth O'Brien and the animation crew at BUCK in Sydney channel the spirit of the studio's two Love, Death + Robots \"Mini\" segments (watch here and here) in this hoot for New Zealand telecom provi",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "motion": [
    {
-    "title": "Somebody Still Has to Say “Cut!”",
-    "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg",
-    "note": "Guillermo del Toro and the director of Critterz sound like opposites on AI. In his second Motionographer column, Pickbrain founder Federico Masini argues they are defending the same thing: a person wh",
+    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
+    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
+    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -415,16 +415,18 @@
     "kind": "gallery"
    },
    {
-    "title": "BUCK | NodeFest Opening Titles: Handmade Edition",
-    "url": "https://motionographer.com/quickie/buck-nodefest-opening-titles-handmade-edition-2/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/nodefest-handmade-hero.jpg",
+    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
+    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
+    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "1stAveMachine Signs French Director Mister Nitch",
-    "url": "https://www.stashmedia.tv/1stavemachine-signs-french-director-mister-nitch/",
-    "note": "From the release: 1stAveMachine, the director-driven production company has welcomed French director, art director and visual artist Mister Nitch to its roster, further expanding its creative capabili",
+    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
+    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
+    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -437,18 +439,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Vendredi Society Opens VS/Goods, a Shop for Motion Templates and Mockups",
-    "url": "https://motionographer.com/news/vendredi-society-vs-goods-motion-templates-mockups/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/vs-goods-homepage.jpg",
-    "note": "The French design studio’s shop brings together animated mockups, presentation templates and interactive web components.",
+    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
+    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
+    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Retail Personality: Polyester’s Weekend Characters",
-    "url": "https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Promo-for-22Weekend-Characters22-retail-store-by-Polyester-Studio-STASH-MAGAZINE5-1920x1080.jpg",
-    "note": "Toronto animation studio Polyester launched their retail shop Weekend Characters in 2023 with a manic mix  of live action and animation, and just dropped this cute follow-up for the Kensington Market ",
+    "title": "1stAveMachine Signs French Director Mister Nitch",
+    "url": "https://www.stashmedia.tv/1stavemachine-signs-french-director-mister-nitch/",
+    "note": "From the release: 1stAveMachine, the director-driven production company has welcomed French director, art director and visual artist Mister Nitch to its roster, further expanding its creative capabili",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -461,18 +462,18 @@
     "kind": "gallery"
    },
    {
-    "title": "World War Seven Adds Starburns Industries to Its Director Roster",
-    "url": "https://motionographer.com/news/world-war-seven-adds-starburns-industries-to-its-director-roster/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/starburns-industries-team.png",
-    "note": "The studio behind Anomalisa joins World War Seven as a partner for stop-motion and animation.",
+    "title": "Zehao (Tara) Hou | The 70 Deadly Sins of the 21st Century",
+    "url": "https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/the-70-deadly-sins-of-the-21st-century-06.jpg",
+    "note": "Zehao (Tara) Hou catalogs seven new sins, from Scrolling to Malblooming, in a hand-drawn animated field guide to contemporary behavior.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "BUCK Helps Spark Stop Scammers (Mini and Otherwise)",
-    "url": "https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Spark-NZ-Prove-Better-commercial-by-BUCK-STASH-MAGAZINE5.jpg",
-    "note": "ECD Gareth O'Brien and the animation crew at BUCK in Sydney channel the spirit of the studio's two Love, Death + Robots \"Mini\" segments (watch here and here) in this hoot for New Zealand telecom provi",
+    "title": "Retail Personality: Polyester’s Weekend Characters",
+    "url": "https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Promo-for-22Weekend-Characters22-retail-store-by-Polyester-Studio-STASH-MAGAZINE5-1920x1080.jpg",
+    "note": "Toronto animation studio Polyester launched their retail shop Weekend Characters in 2023 with a manic mix  of live action and animation, and just dropped this cute follow-up for the Kensington Market ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -495,26 +496,26 @@
     "kind": "performance"
    },
    {
-    "title": "À toi les oreilles (2024)",
-    "url": "https://vimeo.com/channels/staffpicks/1251696046",
-    "image": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_960?region=us",
-    "note": "Un film de / A film by Alexandre Isabelle. Fiction, Canada, 2024, 13min20 Production : Sil&egrave;ne Films | Distribution : SPIRA  &mdash; SYNOPSIS &mdash; EN :&hellip;",
+    "title": "Callback",
+    "url": "https://vimeo.com/channels/staffpicks/1251159804",
+    "image": "https://i.vimeocdn.com/video/2231957309-3927170661109190f5871293585e25056a85db9b0b03920d7387d500c1030c47-d_960?region=us",
+    "note": "Max arrives home to find that his boyfriend has booked a callback. All hell breaks loose.  Executive Producers Chris Columbus Elliot Page  Written &amp; Directed&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "Somebody Still Has to Say “Cut!”",
-    "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg",
-    "note": "Guillermo del Toro and the director of Critterz sound like opposites on AI. In his second Motionographer column, Pickbrain founder Federico Masini argues they are defending the same thing: a person wh",
+    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
+    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
+    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -527,17 +528,50 @@
     "kind": "performance"
    },
    {
-    "title": "BLONDI",
-    "url": "https://vimeo.com/channels/staffpicks/1251419611",
-    "image": "https://i.vimeocdn.com/video/2232283717-217dd7959696ad948935894f6c19d3c604537e8443441fbc6296b6913884c68c-d_960?region=us",
-    "note": "Blondi (2025). Directed by Jack Salvadori. Written by Peter Greenaway and Jack Salvadori.  A dog is a man's best friend, even if that man is the F&uuml;hrer? Blondi&hellip;",
+    "title": "Living with a Visionary - 2026 Sundance Winner",
+    "url": "https://vimeo.com/channels/staffpicks/1251935598",
+    "image": "https://i.vimeocdn.com/video/2233739686-c849610cfb7b711ce99b03326234984cae2db9c5b890bc7f158012e3e5aebdf8-d_960?region=us",
+    "note": "After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations. A true story.  Narrated by James Cromwell Written&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "BUCK | NodeFest Opening Titles: Handmade Edition",
-    "url": "https://motionographer.com/quickie/buck-nodefest-opening-titles-handmade-edition-2/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/nodefest-handmade-hero.jpg",
+    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
+    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
+    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
+    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
+    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Dying Is Complicated",
+    "url": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
+    "image": "https://i.ytimg.com/vi/fEjvSbI_PT4/hqdefault.jpg",
+    "by": "7M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "À toi les oreilles (2024)",
+    "url": "https://vimeo.com/channels/staffpicks/1251696046",
+    "image": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_960?region=us",
+    "note": "Un film de / A film by Alexandre Isabelle. Fiction, Canada, 2024, 13min20 Production : Sil&egrave;ne Films | Distribution : SPIRA  &mdash; SYNOPSIS &mdash; EN :&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
+    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
+    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
     "source": "Motionographer",
     "kind": "gallery"
    },
@@ -547,38 +581,6 @@
     "note": "From the release: 1stAveMachine, the director-driven production company has welcomed French director, art director and visual artist Mister Nitch to its roster, further expanding its creative capabili",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "Dying Is Complicated",
-    "url": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
-    "image": "https://i.ytimg.com/vi/fEjvSbI_PT4/hqdefault.jpg",
-    "by": "6.9M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Dream Creep",
-    "url": "https://vimeo.com/channels/staffpicks/1250129678",
-    "image": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_960?region=us",
-    "note": "Exclusive director's commentary available in audio settings  A couple awakens in the night to sounds emanating from an unlikely orifice.   From writer/director&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Vendredi Society Opens VS/Goods, a Shop for Motion Templates and Mockups",
-    "url": "https://motionographer.com/news/vendredi-society-vs-goods-motion-templates-mockups/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/vs-goods-homepage.jpg",
-    "note": "The French design studio’s shop brings together animated mockups, presentation templates and interactive web components.",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Retail Personality: Polyester’s Weekend Characters",
-    "url": "https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Promo-for-22Weekend-Characters22-retail-store-by-Polyester-Studio-STASH-MAGAZINE5-1920x1080.jpg",
-    "note": "Toronto animation studio Polyester launched their retail shop Weekend Characters in 2023 with a manic mix  of live action and animation, and just dropped this cute follow-up for the Kensington Market ",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "social": [
@@ -586,7 +588,7 @@
     "title": "This Was Too Smooth 😮‍💨",
     "url": "https://www.youtube.com/watch?v=lhKYkBj2kg4",
     "image": "https://i.ytimg.com/vi/lhKYkBj2kg4/hqdefault.jpg",
-    "by": "7.8M views",
+    "by": "10M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -594,7 +596,7 @@
     "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
     "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
     "image": "https://i.ytimg.com/vi/QS0QEqKGGIw/hqdefault.jpg",
-    "by": "3.3M views",
+    "by": "3.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -602,23 +604,15 @@
     "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
     "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
     "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
-    "by": "2.8M views",
+    "by": "2.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Imagine Seeing This 😳",
-    "url": "https://www.youtube.com/watch?v=S7frydBmqFI",
-    "image": "https://i.ytimg.com/vi/S7frydBmqFI/hqdefault.jpg",
-    "by": "2.4M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "The Ultimate Ridge Line 😳",
-    "url": "https://www.youtube.com/watch?v=zm4G7ALCev8",
-    "image": "https://i.ytimg.com/vi/zm4G7ALCev8/hqdefault.jpg",
-    "by": "1M views",
+    "title": "BREAKING: Don Toliver thinks he’s his own top artist. And he’s owning it.",
+    "url": "https://www.youtube.com/watch?v=gXu0Ot-_Iis",
+    "image": "https://i.ytimg.com/vi/gXu0Ot-_Iis/hqdefault.jpg",
+    "by": "1.5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -626,7 +620,31 @@
     "title": "“procrastinate” actually means do ur lesson rn  ib: @rog_art                    🎨:@lleahistired",
     "url": "https://www.youtube.com/watch?v=xNXGmhQRwXU",
     "image": "https://i.ytimg.com/vi/xNXGmhQRwXU/hqdefault.jpg",
-    "by": "712K views",
+    "by": "1.2M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Making A World Record Look CASUAL 👏",
+    "url": "https://www.youtube.com/watch?v=_6RztRh2YP8",
+    "image": "https://i.ytimg.com/vi/_6RztRh2YP8/hqdefault.jpg",
+    "by": "918K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "chuss chuss chuss",
+    "url": "https://www.youtube.com/watch?v=4JAs1ws2DCA",
+    "image": "https://i.ytimg.com/vi/4JAs1ws2DCA/hqdefault.jpg",
+    "by": "816K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "in da classroom monday thru tsundere 🎨: @lleahistired",
+    "url": "https://www.youtube.com/watch?v=0kxN4iVCC7c",
+    "image": "https://i.ytimg.com/vi/0kxN4iVCC7c/hqdefault.jpg",
+    "by": "744K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -642,7 +660,7 @@
     "title": "Get sorted for college with Roxie from the Apple Store.",
     "url": "https://www.youtube.com/watch?v=P5GxUjU4uBI",
     "image": "https://i.ytimg.com/vi/P5GxUjU4uBI/hqdefault.jpg",
-    "by": "375K views",
+    "by": "376K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -650,23 +668,7 @@
     "title": "Show off your work with Desk View. Tip from Kylie at the Apple Store.",
     "url": "https://www.youtube.com/watch?v=BTyWlJJUX2I",
     "image": "https://i.ytimg.com/vi/BTyWlJJUX2I/hqdefault.jpg",
-    "by": "338K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "no need to fear, oniichan is here! 🙈 @duolingochess",
-    "url": "https://www.youtube.com/watch?v=V9Du0F8HpLg",
-    "image": "https://i.ytimg.com/vi/V9Du0F8HpLg/hqdefault.jpg",
-    "by": "306K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Making A World Record Look CASUAL 👏",
-    "url": "https://www.youtube.com/watch?v=_6RztRh2YP8",
-    "image": "https://i.ytimg.com/vi/_6RztRh2YP8/hqdefault.jpg",
-    "by": "287K views",
+    "by": "339K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -674,81 +676,81 @@
     "title": "expectations too high 👎 #ryanair",
     "url": "https://www.youtube.com/watch?v=pPV1JG5QwkM",
     "image": "https://i.ytimg.com/vi/pPV1JG5QwkM/hqdefault.jpg",
-    "by": "227K views",
+    "by": "238K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "NixOS 26.11",
-    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Post-quantum key exchange in Tailscale v1.106",
-    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Prelude 9B open European model",
-    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Rex is now available to everyone",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Laravel for COBOL",
-    "url": "https://github.com/pihedy/laravel-cobol",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "How far behind are open-weight models?",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "title": "Richest 0.01% of Americans now hold more than in 1929",
+    "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-    "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-    "url": "https://www.grilled.media/feed-a-bee/",
+    "title": "Why aren't we working less?",
+    "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Workers' share of economic pie has slid to less than 50%",
-    "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+    "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "I wish we’d stop talking about how we’re going to cure cancer",
-    "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "title": "Avoiding embarrassment is getting expensive",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -763,10 +765,10 @@
     "kind": "performance"
    },
    {
-    "title": "How 15% Saved Christmas",
-    "url": "https://www.adsoftheworld.com/campaigns/how-15-saved-christmas",
-    "image": "https://image.adsoftheworld.com/s1mm5gmfin2x4pb2hyfxls1e295u",
-    "by": "Geico Insurance",
+    "title": "Before the Toast",
+    "url": "https://www.adsoftheworld.com/campaigns/before-the-toast",
+    "image": "https://image.adsoftheworld.com/sk1kd38ufgxwk6vpcwotvhaor124",
+    "by": "Welch’s Sparkling",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -779,6 +781,22 @@
     "kind": "performance"
    },
    {
+    "title": "How 15% Saved Christmas",
+    "url": "https://www.adsoftheworld.com/campaigns/how-15-saved-christmas",
+    "image": "https://image.adsoftheworld.com/s1mm5gmfin2x4pb2hyfxls1e295u",
+    "by": "Geico Insurance",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Accessibility: Features to make parenting more accessible.",
+    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
+    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
+    "by": "2.8M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Alone in the Hospital",
     "url": "https://www.adsoftheworld.com/campaigns/alone-in-the-hospital",
     "image": "https://image.adsoftheworld.com/hyuimyzvdon2jom70remiv1ilryz",
@@ -787,10 +805,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Accessibility: Features to make parenting more accessible.",
-    "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
-    "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "1.8M views",
+    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
+    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
+    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
+    "by": "1.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -803,10 +821,10 @@
     "kind": "gallery"
    },
    {
-    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
-    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
-    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
-    "by": "1.1M views",
+    "title": "2026 Wrapped: Breaking News | UK & Ireland",
+    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
+    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
+    "by": "994K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -822,31 +840,15 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "572K views",
+    "by": "584K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Are You Watching This?",
-    "url": "https://www.adsoftheworld.com/campaigns/are-you-watching-this",
-    "image": "https://image.adsoftheworld.com/ylw5hydc1eh1t89f9fy9y1tur57h",
-    "by": "FOX One",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
-    "title": "2026 Wrapped: Breaking News | UK & Ireland",
-    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
-    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "428K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "#2話【再会】 竹内涼真、ついにサッカー仲間3人と再会。あの頃にタイムスリップ。",
-    "url": "https://www.youtube.com/watch?v=lhnSvjFEWQ4",
-    "image": "https://i.ytimg.com/vi/lhnSvjFEWQ4/hqdefault.jpg",
-    "by": "371K views",
+    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
+    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
+    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
+    "by": "346K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
