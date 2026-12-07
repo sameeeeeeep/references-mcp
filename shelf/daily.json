@@ -1,11 +1,43 @@
 {
- "updated": "2026-12-06T12:03:31.349Z",
+ "updated": "2026-12-07T13:40:02.465Z",
  "media": {
   "ui": [
    {
-    "title": "Spyfolio",
-    "url": "https://www.producthunt.com/products/spyfolio",
-    "note": "SaaS competitor analysis with 48-hour email updates",
+    "title": "premotio",
+    "url": "https://www.awwwards.com/sites/premotio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad604f94b29f341656672.jpg",
+    "note": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Prestream",
+    "url": "https://www.producthunt.com/products/prestream",
+    "note": "Interview answers in your Mac's notch, 100% local",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+    "by": "★ 1,292 today",
+    "note": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Monet 100",
+    "url": "https://www.awwwards.com/sites/monet-100",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acfa75596d95544901222.jpg",
+    "note": "A hundred years after Claude Monet's death, walk on water through his paintings into the room of Water Lilies.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Miga",
+    "url": "https://www.producthunt.com/products/miga",
+    "note": "Turn TikTok and Instagram recipes into real recipes",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -13,15 +45,23 @@
     "title": "Niko1221/Strata",
     "url": "https://github.com/Niko1221/Strata",
     "image": "https://opengraph.githubassets.com/1/Niko1221/Strata",
-    "by": "★ 1,171 today",
+    "by": "★ 2,847 today",
     "note": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Google Pillowfort",
-    "url": "https://www.producthunt.com/products/google",
-    "note": "Google's AI canvas to sketch, build and edit playable games",
+    "title": "PDA Architecture",
+    "url": "https://www.awwwards.com/sites/pda-architecture",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
+    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "numen",
+    "url": "https://www.producthunt.com/products/numen-2",
+    "note": "A proactive AI assistant without an app",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -29,76 +69,68 @@
     "title": "bitcoin/bitcoin",
     "url": "https://github.com/bitcoin/bitcoin",
     "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
-    "by": "★ 276 today",
+    "by": "★ 573 today",
     "note": "Bitcoin Core integration/staging tree",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Mira",
-    "url": "https://www.producthunt.com/products/mirasim",
-    "note": "The agent workspace for builders who can't stop shipping",
+    "title": "Garcy Studio",
+    "url": "https://www.awwwards.com/sites/garcy-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac9fc7e45563621023063.png",
+    "note": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio. A digital expression of our belief: joy through design.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Gemini 4 Live & Live Translate",
+    "url": "https://www.producthunt.com/products/gemini-6",
+    "note": "Faster live voice AI and speech translation in 70+ languages",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "image": "https://opengraph.githubassets.com/1/andrewyng/openworker",
-    "by": "★ 423 today",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "2026 Year in Code",
-    "url": "https://www.producthunt.com/products/2026-year-in-code",
-    "note": "Your coding year summarized with GitHub Wrapped",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "image": "https://opengraph.githubassets.com/1/jundot/omlx",
-    "by": "★ 307 today",
-    "note": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Human Required",
-    "url": "https://www.producthunt.com/products/human-required",
-    "note": "Human Required is a Mac focus app for AI coding",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Infisical/infisical",
-    "url": "https://github.com/Infisical/infisical",
-    "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
-    "by": "★ 702 today",
-    "note": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Spelly",
-    "url": "https://www.producthunt.com/products/spelly-ai",
-    "note": "See where your pronunciation goes wrong, and how to fix it",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
-    "by": "★ 405 today",
-    "note": "Chrome DevTools for coding agents",
+    "title": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "image": "https://opengraph.githubassets.com/1/thesysdev/openui",
+    "by": "★ 1,306 today",
+    "note": "The Open Standard for Generative UI",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "premotio",
+    "url": "https://www.awwwards.com/sites/premotio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad604f94b29f341656672.jpg",
+    "note": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "“NOTREAL”",
+    "url": "https://onepagelove.com/notreal",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/not-real-media.png",
+    "note": "“NOTREAL” is a creative studio that develops animated personalities and social-media content for AI products and agents. Its website uses provocative oversized typography, glossy chrome 3D characters,",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Prestream",
+    "url": "https://www.producthunt.com/products/prestream",
+    "note": "Interview answers in your Mac's notch, 100% local",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Monet 100",
+    "url": "https://www.awwwards.com/sites/monet-100",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acfa75596d95544901222.jpg",
+    "note": "A hundred years after Claude Monet's death, walk on water through his paintings into the room of Water Lilies.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
    {
     "title": "Afterglow",
     "url": "https://onepagelove.com/afterglow",
@@ -108,11 +140,19 @@
     "kind": "gallery"
    },
    {
-    "title": "Spyfolio",
-    "url": "https://www.producthunt.com/products/spyfolio",
-    "note": "SaaS competitor analysis with 48-hour email updates",
+    "title": "Miga",
+    "url": "https://www.producthunt.com/products/miga",
+    "note": "Turn TikTok and Instagram recipes into real recipes",
     "source": "Product Hunt · Today",
     "kind": "trending"
+   },
+   {
+    "title": "PDA Architecture",
+    "url": "https://www.awwwards.com/sites/pda-architecture",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
+    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
    },
    {
     "title": "Gaspard Courrier",
@@ -123,11 +163,19 @@
     "kind": "gallery"
    },
    {
-    "title": "Google Pillowfort",
-    "url": "https://www.producthunt.com/products/google",
-    "note": "Google's AI canvas to sketch, build and edit playable games",
+    "title": "numen",
+    "url": "https://www.producthunt.com/products/numen-2",
+    "note": "A proactive AI assistant without an app",
     "source": "Product Hunt · Today",
     "kind": "trending"
+   },
+   {
+    "title": "Garcy Studio",
+    "url": "https://www.awwwards.com/sites/garcy-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ac9fc7e45563621023063.png",
+    "note": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio. A digital expression of our belief: joy through design.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
    },
    {
     "title": "Northeast Tomato",
@@ -138,63 +186,34 @@
     "kind": "gallery"
    },
    {
-    "title": "Mira",
-    "url": "https://www.producthunt.com/products/mirasim",
-    "note": "The agent workspace for builders who can't stop shipping",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Once Again",
-    "url": "https://onepagelove.com/once-again",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/Once-Again-landing-page-preview.png",
-    "note": "Once Again is an Australian furniture project developing modular seating from post-consumer clothing, plastic bottles, bottle caps and industrial waste. Its website pairs raw architectural photography",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "2026 Year in Code",
-    "url": "https://www.producthunt.com/products/2026-year-in-code",
-    "note": "Your coding year summarized with GitHub Wrapped",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Daniel In",
-    "url": "https://onepagelove.com/daniel-in",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-daniel-c2b7-1796049749099-desktop.jpg",
-    "note": "Explore Daniel In’s portfolio through Seoul, Seattle, Austin and New York. The site resembles a polished isometric game, combining detailed 3D environments, interactive project markers, sound effects ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Human Required",
-    "url": "https://www.producthunt.com/products/human-required",
-    "note": "Human Required is a Mac focus app for AI coding",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Pre-stealth",
-    "url": "https://onepagelove.com/pre-stealth",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-pre-stealth-1796036906911-desktop.jpg",
-    "note": "“Spot the founder”. Pre-stealth, coined by Specter, identifies potential founders by analyzing career data before they announce their startups publicly. Hand-coded: plain HTML, CSS position sticky, va",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Spelly",
-    "url": "https://www.producthunt.com/products/spelly-ai",
-    "note": "See where your pronunciation goes wrong, and how to fix it",
+    "title": "Gemini 4 Live & Live Translate",
+    "url": "https://www.producthunt.com/products/gemini-6",
+    "note": "Faster live voice AI and speech translation in 70+ languages",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Spyfolio",
-    "url": "https://www.producthunt.com/products/spyfolio",
-    "note": "SaaS competitor analysis with 48-hour email updates",
+    "title": "Prestream",
+    "url": "https://www.producthunt.com/products/prestream",
+    "note": "Interview answers in your Mac's notch, 100% local",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+    "by": "★ 1,292 today",
+    "note": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Miga",
+    "url": "https://www.producthunt.com/products/miga",
+    "note": "Turn TikTok and Instagram recipes into real recipes",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -202,15 +221,15 @@
     "title": "Niko1221/Strata",
     "url": "https://github.com/Niko1221/Strata",
     "image": "https://opengraph.githubassets.com/1/Niko1221/Strata",
-    "by": "★ 1,171 today",
+    "by": "★ 2,847 today",
     "note": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Google Pillowfort",
-    "url": "https://www.producthunt.com/products/google",
-    "note": "Google's AI canvas to sketch, build and edit playable games",
+    "title": "numen",
+    "url": "https://www.producthunt.com/products/numen-2",
+    "note": "A proactive AI assistant without an app",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -218,46 +237,31 @@
     "title": "bitcoin/bitcoin",
     "url": "https://github.com/bitcoin/bitcoin",
     "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
-    "by": "★ 276 today",
+    "by": "★ 573 today",
     "note": "Bitcoin Core integration/staging tree",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Mira",
-    "url": "https://www.producthunt.com/products/mirasim",
-    "note": "The agent workspace for builders who can't stop shipping",
+    "title": "Gemini 4 Live & Live Translate",
+    "url": "https://www.producthunt.com/products/gemini-6",
+    "note": "Faster live voice AI and speech translation in 70+ languages",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "image": "https://opengraph.githubassets.com/1/andrewyng/openworker",
-    "by": "★ 423 today",
+    "title": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "image": "https://opengraph.githubassets.com/1/thesysdev/openui",
+    "by": "★ 1,306 today",
+    "note": "The Open Standard for Generative UI",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "2026 Year in Code",
-    "url": "https://www.producthunt.com/products/2026-year-in-code",
-    "note": "Your coding year summarized with GitHub Wrapped",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "image": "https://opengraph.githubassets.com/1/jundot/omlx",
-    "by": "★ 307 today",
-    "note": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Human Required",
-    "url": "https://www.producthunt.com/products/human-required",
-    "note": "Human Required is a Mac focus app for AI coding",
+    "title": "Dimble",
+    "url": "https://www.producthunt.com/products/dimble",
+    "note": "A different menu bar manager for macOS 27",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -265,24 +269,24 @@
     "title": "Infisical/infisical",
     "url": "https://github.com/Infisical/infisical",
     "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
-    "by": "★ 702 today",
+    "by": "★ 582 today",
     "note": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Spelly",
-    "url": "https://www.producthunt.com/products/spelly-ai",
-    "note": "See where your pronunciation goes wrong, and how to fix it",
+    "title": "Opaline",
+    "url": "https://www.producthunt.com/products/rudel",
+    "note": "Local analytics for Claude Code, Codex and Antigravity",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
-    "by": "★ 405 today",
-    "note": "Chrome DevTools for coding agents",
+    "title": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "image": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+    "by": "★ 304 today",
+    "note": "Local inference engine optimized for NVIDIA Blackwell",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -293,7 +297,7 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.7M views",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -306,9 +310,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Territory Studio Announces Global Leadership Team",
-    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
-    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
+    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
+    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "NYC brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, fight f",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -316,7 +321,7 @@
     "title": "Apple Accessibility: Features to make parenting more accessible.",
     "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
     "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "4.2M views",
+    "by": "5.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -329,10 +334,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
-    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
+    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
+    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
+    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -353,10 +358,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Territory Studio Announces Global Leadership Team",
+    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
+    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -364,7 +368,7 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "1.5M views",
+    "by": "1.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -377,26 +381,28 @@
     "kind": "gallery"
    },
    {
-    "title": "1stAveMachine Signs French Director Mister Nitch",
-    "url": "https://www.stashmedia.tv/1stavemachine-signs-french-director-mister-nitch/",
-    "note": "From the release: 1stAveMachine, the director-driven production company has welcomed French director, art director and visual artist Mister Nitch to its roster, further expanding its creative capabili",
+    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "motion": [
    {
-    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
-    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
-    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
+    "title": "PRAND | Love In The Air",
+    "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png",
+    "note": "PRAND's dapper toy spider brings flowers, loses his nerve and takes to the air in a Valentine's short about what true love smells like.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Territory Studio Announces Global Leadership Team",
-    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
-    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
+    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
+    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "NYC brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, fight f",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -409,18 +415,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
-    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
-    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
+    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
+    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
+    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
-    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
+    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
+    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
+    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -433,18 +439,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
-    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
-    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
+    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
+    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
+    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Territory Studio Announces Global Leadership Team",
+    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
+    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -457,17 +462,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Zehao (Tara) Hou | The 70 Deadly Sins of the 21st Century",
-    "url": "https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/the-70-deadly-sins-of-the-21st-century-06.jpg",
-    "note": "Zehao (Tara) Hou catalogs seven new sins, from Scrolling to Malblooming, in a hand-drawn animated field guide to contemporary behavior.",
+    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
+    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
+    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "1stAveMachine Signs French Director Mister Nitch",
-    "url": "https://www.stashmedia.tv/1stavemachine-signs-french-director-mister-nitch/",
-    "note": "From the release: 1stAveMachine, the director-driven production company has welcomed French director, art director and visual artist Mister Nitch to its roster, further expanding its creative capabili",
+    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -498,17 +504,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
-    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
-    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
+    "title": "PRAND | Love In The Air",
+    "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png",
+    "note": "PRAND's dapper toy spider brings flowers, loses his nerve and takes to the air in a Valentine's short about what true love smells like.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Territory Studio Announces Global Leadership Team",
-    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
-    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
+    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
+    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "NYC brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, fight f",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -529,18 +536,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
-    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
-    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
+    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
+    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
+    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
-    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
+    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
+    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
+    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -561,18 +568,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
-    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
-    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
+    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
+    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
+    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Plains Of Yonder Created the Opening Titles for Season 3 of “The Rings of Power”",
-    "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-STASH-MAGAZINE8-1920x798.jpg",
-    "note": "Plains Of Yonder, who created the titles for seasons 1 and 2 of Amazon's The Lord of the Rings: The Rings of Power (landing one of their five Emmy nominations for S1), reveal how they pushed into new ",
+    "title": "Territory Studio Announces Global Leadership Team",
+    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
+    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -582,7 +588,7 @@
     "title": "This Was Too Smooth 😮‍💨",
     "url": "https://www.youtube.com/watch?v=lhKYkBj2kg4",
     "image": "https://i.ytimg.com/vi/lhKYkBj2kg4/hqdefault.jpg",
-    "by": "12M views",
+    "by": "14M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -598,7 +604,7 @@
     "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
     "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
     "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
-    "by": "2.9M views",
+    "by": "3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -606,7 +612,7 @@
     "title": "BREAKING: Don Toliver thinks he’s his own top artist. And he’s owning it.",
     "url": "https://www.youtube.com/watch?v=gXu0Ot-_Iis",
     "image": "https://i.ytimg.com/vi/gXu0Ot-_Iis/hqdefault.jpg",
-    "by": "2.5M views",
+    "by": "2.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -614,7 +620,7 @@
     "title": "“procrastinate” actually means do ur lesson rn  ib: @rog_art                    🎨:@lleahistired",
     "url": "https://www.youtube.com/watch?v=xNXGmhQRwXU",
     "image": "https://i.ytimg.com/vi/xNXGmhQRwXU/hqdefault.jpg",
-    "by": "1.6M views",
+    "by": "1.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -622,7 +628,7 @@
     "title": "Making A World Record Look CASUAL 👏",
     "url": "https://www.youtube.com/watch?v=_6RztRh2YP8",
     "image": "https://i.ytimg.com/vi/_6RztRh2YP8/hqdefault.jpg",
-    "by": "1.3M views",
+    "by": "1.6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -630,7 +636,7 @@
     "title": "chuss chuss chuss",
     "url": "https://www.youtube.com/watch?v=4JAs1ws2DCA",
     "image": "https://i.ytimg.com/vi/4JAs1ws2DCA/hqdefault.jpg",
-    "by": "966K views",
+    "by": "1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -638,7 +644,7 @@
     "title": "in da classroom monday thru tsundere 🎨: @lleahistired",
     "url": "https://www.youtube.com/watch?v=0kxN4iVCC7c",
     "image": "https://i.ytimg.com/vi/0kxN4iVCC7c/hqdefault.jpg",
-    "by": "847K views",
+    "by": "1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -654,15 +660,7 @@
     "title": "Get sorted for college with Roxie from the Apple Store.",
     "url": "https://www.youtube.com/watch?v=P5GxUjU4uBI",
     "image": "https://i.ytimg.com/vi/P5GxUjU4uBI/hqdefault.jpg",
-    "by": "376K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Show off your work with Desk View. Tip from Kylie at the Apple Store.",
-    "url": "https://www.youtube.com/watch?v=BTyWlJJUX2I",
-    "image": "https://i.ytimg.com/vi/BTyWlJJUX2I/hqdefault.jpg",
-    "by": "340K views",
+    "by": "377K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -670,81 +668,89 @@
     "title": "Scoring From A Ski Slope ⚽️",
     "url": "https://www.youtube.com/watch?v=_Lsxdd7NYM0",
     "image": "https://i.ytimg.com/vi/_Lsxdd7NYM0/hqdefault.jpg",
-    "by": "305K views",
+    "by": "369K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Show off your work with Desk View. Tip from Kylie at the Apple Store.",
+    "url": "https://www.youtube.com/watch?v=BTyWlJJUX2I",
+    "image": "https://i.ytimg.com/vi/BTyWlJJUX2I/hqdefault.jpg",
+    "by": "341K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "The bitter lesson for agent memory",
-    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+    "url": "https://chetaslua.github.io/pelican-ride/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "RSS Still Works",
-    "url": "https://toolbox.rss.here.now/",
+    "title": "Anonymous Lean proof of resolution of singularities",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "OpenBridge, a modern standard for industrial UIs",
-    "url": "https://www.openbridge.no",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "The need for at least a third mobile OS option",
-    "url": "https://blog.ovalerio.net/archives/3359",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Yes, P-256 is probably cooked",
-    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "How fast can you break an elliptic curve?",
+    "url": "https://ecdlp.live/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Your Attention Costs $100k",
-    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "California to require businesses to provide customers with human support",
-    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Google Play Integrity locks out alternative operating systems",
-    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "title": "LLM UI smells and how to avoid them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -754,7 +760,7 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.7M views",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -770,7 +776,7 @@
     "title": "Apple Accessibility: Features to make parenting more accessible.",
     "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
     "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "4.2M views",
+    "by": "5.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -802,7 +808,7 @@
     "title": "2026 Wrapped: Breaking News | UK & Ireland",
     "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
     "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "1.4M views",
+    "by": "2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -834,7 +840,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "594K views",
+    "by": "601K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -842,7 +848,7 @@
     "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
     "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
     "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "353K views",
+    "by": "360K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
