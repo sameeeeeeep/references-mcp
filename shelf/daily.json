@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T14:34:43.740Z",
+ "updated": "2026-12-09T16:54:24.426Z",
  "media": {
   "ui": [
+   {
+    "title": "Griflan Labs",
+    "url": "https://www.awwwards.com/sites/griflan-labs",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
+    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Bothy",
+    "url": "https://www.producthunt.com/products/bothy",
+    "note": "The private browser that hides your real email address",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+    "by": "★ 577 today",
+    "note": "Chrome DevTools for coding agents",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Continuance",
     "url": "https://www.awwwards.com/sites/continuance",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Zetdva",
-    "url": "https://www.producthunt.com/products/zetdva",
-    "note": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+    "title": "GrowDesk",
+    "url": "https://www.producthunt.com/products/growdesk",
+    "note": "See what ChatGPT says about your business, then fix it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
-    "by": "★ 400 today",
-    "note": "Chrome DevTools for coding agents",
+    "title": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+    "by": "★ 1,585 today",
+    "note": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Evals by Agnost AI",
-    "url": "https://www.producthunt.com/products/agnost-ai",
-    "note": "Self-maintaining evals for your AI agents",
+    "title": "Context Link",
+    "url": "https://www.producthunt.com/products/context-link",
+    "note": "Keep company context across multiple tools in sync",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "helm/helm",
-    "url": "https://github.com/helm/helm",
-    "image": "https://opengraph.githubassets.com/1/helm/helm",
-    "by": "★ 17 today",
-    "note": "The Kubernetes Package Manager",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 602 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "Blokay",
-    "url": "https://www.producthunt.com/products/blokay",
-    "note": "Give AI your a production database with guardrails",
+    "title": "kitvas",
+    "url": "https://www.producthunt.com/products/kitvas",
+    "note": "Prototype screens from your own design system in Claude Code",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "RinDig/icm-architect",
-    "url": "https://github.com/RinDig/icm-architect",
-    "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
-    "by": "★ 1,704 today",
-    "note": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "PDA Architecture",
-    "url": "https://www.awwwards.com/sites/pda-architecture",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
-    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Supermux Applets",
-    "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-    "note": "Ask your agent for a little app. It's on all your devices.",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "ruvnet/ruflo",
-    "url": "https://github.com/ruvnet/ruflo",
-    "image": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
-    "by": "★ 135 today",
-    "note": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, feder",
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+    "by": "★ 344 today",
+    "note": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Griflan Labs",
+    "url": "https://www.awwwards.com/sites/griflan-labs",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
+    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "REBAR",
+    "url": "https://onepagelove.com/rebar",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/rebar-landing-page-preview.png",
+    "note": "Rebar BizOps consulting helps business owners create systems, delegate responsibilities, and reduce their involvement in daily operations. The website uses a restrained corporate palette, bold typogra",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Bothy",
+    "url": "https://www.producthunt.com/products/bothy",
+    "note": "The private browser that hides your real email address",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Continuance",
     "url": "https://www.awwwards.com/sites/continuance",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Zetdva",
-    "url": "https://www.producthunt.com/products/zetdva",
-    "note": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+    "title": "GrowDesk",
+    "url": "https://www.producthunt.com/products/growdesk",
+    "note": "See what ChatGPT says about your business, then fix it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Evals by Agnost AI",
-    "url": "https://www.producthunt.com/products/agnost-ai",
-    "note": "Self-maintaining evals for your AI agents",
+    "title": "Context Link",
+    "url": "https://www.producthunt.com/products/context-link",
+    "note": "Keep company context across multiple tools in sync",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Blokay",
-    "url": "https://www.producthunt.com/products/blokay",
-    "note": "Give AI your a production database with guardrails",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "PDA Architecture",
-    "url": "https://www.awwwards.com/sites/pda-architecture",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6accd5a83202d399397219.jpg",
-    "note": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Gaspard Courrier",
-    "url": "https://onepagelove.com/gaspard-courrier",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-gaspard-courrier-1796133913650-desktop.jpg",
-    "note": "Gaspard Courrier is a motion designer who creates 2D and 3D animations. The portfolio homepage uses a rigid six-panel grid, vivid color blocking, chunky custom made typography and animated project sec",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Supermux Applets",
-    "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-    "note": "Ask your agent for a little app. It's on all your devices.",
+    "title": "kitvas",
+    "url": "https://www.producthunt.com/products/kitvas",
+    "note": "Prototype screens from your own design system in Claude Code",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Zetdva",
-    "url": "https://www.producthunt.com/products/zetdva",
-    "note": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+    "title": "Bothy",
+    "url": "https://www.producthunt.com/products/bothy",
+    "note": "The private browser that hides your real email address",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,47 +205,79 @@
     "title": "ChromeDevTools/chrome-devtools-mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
-    "by": "★ 400 today",
+    "by": "★ 577 today",
     "note": "Chrome DevTools for coding agents",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Evals by Agnost AI",
-    "url": "https://www.producthunt.com/products/agnost-ai",
-    "note": "Self-maintaining evals for your AI agents",
+    "title": "GrowDesk",
+    "url": "https://www.producthunt.com/products/growdesk",
+    "note": "See what ChatGPT says about your business, then fix it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "helm/helm",
-    "url": "https://github.com/helm/helm",
-    "image": "https://opengraph.githubassets.com/1/helm/helm",
-    "by": "★ 17 today",
-    "note": "The Kubernetes Package Manager",
+    "title": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+    "by": "★ 1,585 today",
+    "note": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Blokay",
-    "url": "https://www.producthunt.com/products/blokay",
-    "note": "Give AI your a production database with guardrails",
+    "title": "Context Link",
+    "url": "https://www.producthunt.com/products/context-link",
+    "note": "Keep company context across multiple tools in sync",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "RinDig/icm-architect",
-    "url": "https://github.com/RinDig/icm-architect",
-    "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
-    "by": "★ 1,704 today",
-    "note": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 602 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Supermux Applets",
-    "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-    "note": "Ask your agent for a little app. It's on all your devices.",
+    "title": "kitvas",
+    "url": "https://www.producthunt.com/products/kitvas",
+    "note": "Prototype screens from your own design system in Claude Code",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+    "by": "★ 344 today",
+    "note": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Little Snitch 7",
+    "url": "https://www.producthunt.com/products/launchbar-6",
+    "note": "The #1 network monitor and application firewall for Mac",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+    "by": "★ 1,563 today",
+    "note": "Hindsight: Agent Memory That Learns",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "AirAss",
+    "url": "https://www.producthunt.com/products/airass",
+    "note": "An AI in your AirPods that whispers the answer mid-call",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,40 +285,8 @@
     "title": "ruvnet/ruflo",
     "url": "https://github.com/ruvnet/ruflo",
     "image": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
-    "by": "★ 135 today",
+    "by": "★ 470 today",
     "note": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, feder",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "EnvKit",
-    "url": "https://www.producthunt.com/products/envkit",
-    "note": "Free Local Dev Stack for Windows, macOS & Linux",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "prettier/prettier",
-    "url": "https://github.com/prettier/prettier",
-    "image": "https://opengraph.githubassets.com/1/prettier/prettier",
-    "by": "★ 17 today",
-    "note": "Prettier is an opinionated code formatter.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Yarkr",
-    "url": "https://www.producthunt.com/products/yarkr",
-    "note": "Explore 469k+ pieces of know-how, written down for AI",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "fluxcd/flux2",
-    "url": "https://github.com/fluxcd/flux2",
-    "image": "https://opengraph.githubassets.com/1/fluxcd/flux2",
-    "by": "★ 5 today",
-    "note": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,15 +297,23 @@
     "title": "Apple Accessibility: Features to make parenting more accessible.",
     "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
     "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "7M views",
+    "by": "8.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
-    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
-    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
+    "title": "I Think About Birds",
+    "url": "https://vimeo.com/channels/staffpicks/1253616377",
+    "image": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_960?region=us",
+    "note": "Exclusive director's commentary available in audio settings  \"I Think About Birds\" is a personal desktop documentary exploring the filmmaker's&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Copenhagen’s A for OX Makes Storage Containers Cool",
+    "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "There's something very satisfying about carefully wrought design applied to unglamorous subjects. Such is the case with this elegant CG explainer for Danish cold storage specialist TITAN Containers by",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -313,14 +321,23 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.8M views",
+    "by": "5.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Alkemy X Adds Senior VFX Producers Daniel Toomey and Zak Vesely",
-    "url": "https://www.stashmedia.tv/alkemy-x-adds-senior-vfx-producers-daniel-toomey-and-zak-vesely/",
-    "note": "From the release: Alkemy X, the global visual effects and post-production studio, today announced the addition of Daniel Toomey and Zak Vesely to its senior VFX producing team. [Watch]\nThe post Alkemy",
+    "title": "The Last Cinnamon Roll",
+    "url": "https://vimeo.com/channels/staffpicks/1253348279",
+    "image": "https://i.vimeocdn.com/video/2235357026-79e868895fba442f08024c74857348d00a017f98f689aaeb0eb14f9c2799fbae-d_960?region=us",
+    "note": "Danny would give anything for the last cinnamon roll at his hometown mall. Anything.  Written and directed by Michael Langan Produced by Jonathan Caso  Executive&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
+    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
+    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -333,10 +350,17 @@
     "kind": "performance"
    },
    {
-    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
-    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "Global brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, figh",
+    "title": "RANDAGHI",
+    "url": "https://vimeo.com/channels/staffpicks/1252990762",
+    "image": "https://i.vimeocdn.com/video/2234295363-c549235b791643004b3d2b950d338a29564ed9931aa8bcbf528c6cea3f8722bc-d_960?region=us",
+    "note": "One summer afternoon, two boys meet by chance on the edge of a broken reality. Their shared experience will lead both to find their own path beyond a new existential&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Alkemy X Adds Senior VFX Producers Daniel Toomey and Zak Vesely",
+    "url": "https://www.stashmedia.tv/alkemy-x-adds-senior-vfx-producers-daniel-toomey-and-zak-vesely/",
+    "note": "From the release: Alkemy X, the global visual effects and post-production studio, today announced the addition of Daniel Toomey and Zak Vesely to its senior VFX producing team. [Watch]\nThe post Alkemy",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -344,64 +368,41 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "2.1M views",
+    "by": "2.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
-    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
-    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
-    "source": "STASH",
+    "title": "Listen",
+    "url": "https://vimeo.com/channels/staffpicks/1251800528",
+    "image": "https://i.vimeocdn.com/video/2234095335-69b8e7a83ff118807dac704648ca0dd3768c347c65e09a49c67dcf730bc4f773-d_960?region=us",
+    "note": "If our eyes are the front door of perception. Our ears are the back door.  We open our eyes to a familiar world of shape and color, streets and homes, faces and&hellip;",
+    "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
-    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
-    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "367K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Territory Studio Announces Global Leadership Team",
-    "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
-    "note": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thoma",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Apple Pay: The fast, easy, and secure way to pay.",
-    "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
-    "image": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-    "by": "324K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Studio Moebius Sharpens the Look for House of Malhotra",
-    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Founder/director Nikunj Patel and his team at Studio Moebius in Mumbai lean into their country's cultural complexities in this snappy and vibrant animated brand film for venerable Indian shaving/groom",
+    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
+    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "Global brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, figh",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "motion": [
    {
-    "title": "PRAND | Love In The Air",
-    "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png",
-    "note": "PRAND's dapper toy spider brings flowers, loses his nerve and takes to the air in a Valentine's short about what true love smells like.",
+    "title": "Nexus Studios | Arsenal State of Mind",
+    "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg",
+    "note": "Nexus Studios and director Fx Goby redraw north London by hand for Arsenal's first animated kit campaign.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
-    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
-    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
+    "title": "Copenhagen’s A for OX Makes Storage Containers Cool",
+    "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "There's something very satisfying about carefully wrought design applied to unglamorous subjects. Such is the case with this elegant CG explainer for Danish cold storage specialist TITAN Containers by",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -414,17 +415,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
-    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
-    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
+    "title": "*UNSUNG HEROES* Zelig Sound: only the work matters",
+    "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
+    "note": "A text message on a Sunday night cost Matthew Wilcock his job. A £500 overnight pitch for the BAFTAs started Zelig Sound. Fifteen years on, he and Aleah Morrison-Basu lead a team of nine, and you have",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Alkemy X Adds Senior VFX Producers Daniel Toomey and Zak Vesely",
-    "url": "https://www.stashmedia.tv/alkemy-x-adds-senior-vfx-producers-daniel-toomey-and-zak-vesely/",
-    "note": "From the release: Alkemy X, the global visual effects and post-production studio, today announced the addition of Daniel Toomey and Zak Vesely to its senior VFX producing team. [Watch]\nThe post Alkemy",
+    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
+    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
+    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -437,10 +438,33 @@
     "kind": "gallery"
    },
    {
-    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
-    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
-    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
+    "title": "Sebastian Marek | The Sweet Performance of Bubblegum Plant",
+    "url": "https://motionographer.com/quickie/sebastian-marek-the-sweet-performance-of-bubblegum-plant/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/sebastian-marek-bubblegum-plant-2.png",
+    "note": "A bubblegum flower cuts its roots and tries to escape its own nature in Sebastian Marek's surreal Houdini short.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Alkemy X Adds Senior VFX Producers Daniel Toomey and Zak Vesely",
+    "url": "https://www.stashmedia.tv/alkemy-x-adds-senior-vfx-producers-daniel-toomey-and-zak-vesely/",
+    "note": "From the release: Alkemy X, the global visual effects and post-production studio, today announced the addition of Daniel Toomey and Zak Vesely to its senior VFX producing team. [Watch]\nThe post Alkemy",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "HELIN",
+    "url": "https://vimeo.com/channels/motiongraphics/428165246",
+    "image": "https://i.vimeocdn.com/video/909165135-659a057d742bde2a4903fe0c9174fccc4d0bf52071cb78799cbd1bc4fcc69636-d_960?region=us",
+    "note": "If an aesthetic object is created without any human purpose, do we witness an accidental product of nature or do we perceive new forms of artificial intentions?&hellip;",
+    "source": "Vimeo · Motion Graphics",
+    "kind": "gallery"
+   },
+   {
+    "title": "PRAND | Love In The Air",
+    "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png",
+    "note": "PRAND's dapper toy spider brings flowers, loses his nerve and takes to the air in a Valentine's short about what true love smells like.",
     "source": "Motionographer",
     "kind": "gallery"
    },
@@ -453,34 +477,10 @@
     "kind": "gallery"
    },
    {
-    "title": "„SAY_SUPERSTRINGS“ / A Real-Time Generative Installation Performance Of Electrical Activity In The Musician’s Brain!",
-    "url": "https://vimeo.com/channels/motiongraphics/298695684",
-    "image": "https://i.vimeocdn.com/video/736658402-2913e277735c5780d047fc84e9d533f71e0bceb9f38084e11b8ba3d79ec60a44-d_960?region=us",
-    "note": "&bdquo;SAY_SUPERSTRINGS&ldquo; A Real-Time Generative Installation Performance Of Electrical Activity In The Musician&rsquo;s Brain!  dastrio x Ouchhh x Ars Electronica  CREDIT: Direction_Design_Anima",
-    "source": "Vimeo · Motion Graphics",
-    "kind": "gallery"
-   },
-   {
-    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
-    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
-    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
-    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
-    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "HELIN",
-    "url": "https://vimeo.com/channels/motiongraphics/428165246",
-    "image": "https://i.vimeocdn.com/video/909165135-659a057d742bde2a4903fe0c9174fccc4d0bf52071cb78799cbd1bc4fcc69636-d_960?region=us",
-    "note": "If an aesthetic object is created without any human purpose, do we witness an accidental product of nature or do we perceive new forms of artificial intentions?&hellip;",
+    "title": "POINTE PHENOMENON",
+    "url": "https://vimeo.com/channels/motiongraphics/239669636",
+    "image": "https://i.vimeocdn.com/video/662714084-7ed7e23ee9d33342ff1ba85ab310ed08705687a66b6998280364b4647bb4908d-d_960?region=us",
+    "note": "A few years ago we reimagined the standard of using moving head beams and created immersive sound &amp; light experiences. Now as TUNDRA moves towards new technologies&hellip;",
     "source": "Vimeo · Motion Graphics",
     "kind": "gallery"
    }
@@ -495,18 +495,26 @@
     "kind": "performance"
    },
    {
-    "title": "PRAND | Love In The Air",
-    "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png",
-    "note": "PRAND's dapper toy spider brings flowers, loses his nerve and takes to the air in a Valentine's short about what true love smells like.",
+    "title": "I Think About Birds",
+    "url": "https://vimeo.com/channels/staffpicks/1253616377",
+    "image": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_960?region=us",
+    "note": "Exclusive director's commentary available in audio settings  \"I Think About Birds\" is a personal desktop documentary exploring the filmmaker's&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Nexus Studios | Arsenal State of Mind",
+    "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg",
+    "note": "Nexus Studios and director Fx Goby redraw north London by hand for Arsenal's first animated kit campaign.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
-    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
-    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
+    "title": "Copenhagen’s A for OX Makes Storage Containers Cool",
+    "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "There's something very satisfying about carefully wrought design applied to unglamorous subjects. Such is the case with this elegant CG explainer for Danish cold storage specialist TITAN Containers by",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -519,10 +527,49 @@
     "kind": "performance"
    },
    {
-    "title": "Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight",
-    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg",
-    "note": "Director Mike Tavarez casts CG shadow AI agents on practical sets and catches them in the light of Okta’s logo.",
+    "title": "The Last Cinnamon Roll",
+    "url": "https://vimeo.com/channels/staffpicks/1253348279",
+    "image": "https://i.vimeocdn.com/video/2235357026-79e868895fba442f08024c74857348d00a017f98f689aaeb0eb14f9c2799fbae-d_960?region=us",
+    "note": "Danny would give anything for the last cinnamon roll at his hometown mall. Anything.  Written and directed by Michael Langan Produced by Jonathan Caso  Executive&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "*UNSUNG HEROES* Zelig Sound: only the work matters",
+    "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
+    "note": "A text message on a Sunday night cost Matthew Wilcock his job. A £500 overnight pitch for the BAFTAs started Zelig Sound. Fifteen years on, he and Aleah Morrison-Basu lead a team of nine, and you have",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Culinary Charm & Wolf Wizardry: Illogic’s Sequel to Intermarché Hit is Another Classic",
+    "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-STASH-MAGAZINE7-1920x804.jpg",
+    "note": "WIZZ directing collective Illogic Studios is back with a sequel to my favorite commercial of the 2025 holiday season, another masterclass in CG character animation and storytelling for French grocery ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "This AI Company Is Shamelessly Ripping Us Off",
+    "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+    "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+    "by": "8.2M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "RANDAGHI",
+    "url": "https://vimeo.com/channels/staffpicks/1252990762",
+    "image": "https://i.vimeocdn.com/video/2234295363-c549235b791643004b3d2b950d338a29564ed9931aa8bcbf528c6cea3f8722bc-d_960?region=us",
+    "note": "One summer afternoon, two boys meet by chance on the edge of a broken reality. Their shared experience will lead both to find their own path beyond a new existential&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Sebastian Marek | The Sweet Performance of Bubblegum Plant",
+    "url": "https://motionographer.com/quickie/sebastian-marek-the-sweet-performance-of-bubblegum-plant/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/sebastian-marek-bubblegum-plant-2.png",
+    "note": "A bubblegum flower cuts its roots and tries to escape its own nature in Sebastian Marek's surreal Houdini short.",
     "source": "Motionographer",
     "kind": "gallery"
    },
@@ -532,57 +579,17 @@
     "note": "From the release: Alkemy X, the global visual effects and post-production studio, today announced the addition of Daniel Toomey and Zak Vesely to its senior VFX producing team. [Watch]\nThe post Alkemy",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "This AI Company Has No Shame",
-    "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
-    "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "7.3M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas",
-    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/bbc-ideas-boolean-logic-george-mary-boole.jpg",
-    "note": "Animator Amy Tibbles builds the story of Boolean logic from paper cut-outs and inky drawings in a five-minute film for BBC Ideas.",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "D&AD & Design Bridge and Partners Prove “Creativity is Alive”",
-    "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "Global brand design agency Design Bridge and Partners reinvigorate D&AD's mission of championing excellence in design with a bold and gritty motion film that \"calls on the industry to believe in, figh",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Something Is Very Wrong Inside Neptune",
-    "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
-    "image": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-    "by": "7M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur",
-    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/mathematic-la-fracture-restos-du-coeur-city-scaled.jpg",
-    "note": "Director Thomas Bertrand and Mathematic turn a spreading crack into the main character of a stop-motion-styled 3D film for the French food aid charity.",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
-    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-STASH-MAGAZINE6-1920x817.jpg",
-    "note": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo which starkly contrasts the studio's recent (and also abstract",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "social": [
+   {
+    "title": "Swapping Bikes MID-BACKFLIP 🫣",
+    "url": "https://www.youtube.com/watch?v=fsRqEa3Q-GI",
+    "image": "https://i.ytimg.com/vi/fsRqEa3Q-GI/hqdefault.jpg",
+    "by": "4.2M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "Airbnb | あつまる？エアビる？｜プールでエアビる",
     "url": "https://www.youtube.com/watch?v=QS0QEqKGGIw",
@@ -595,7 +602,7 @@
     "title": "Airbnb | あつまる？エアビる？｜今日はちょっと、大人忘れます。",
     "url": "https://www.youtube.com/watch?v=p8HvRJALo4Y",
     "image": "https://i.ytimg.com/vi/p8HvRJALo4Y/hqdefault.jpg",
-    "by": "3M views",
+    "by": "3.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -603,15 +610,7 @@
     "title": "“procrastinate” actually means do ur lesson rn  ib: @rog_art                    🎨:@lleahistired",
     "url": "https://www.youtube.com/watch?v=xNXGmhQRwXU",
     "image": "https://i.ytimg.com/vi/xNXGmhQRwXU/hqdefault.jpg",
-    "by": "2.3M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Making A World Record Look CASUAL 👏",
-    "url": "https://www.youtube.com/watch?v=_6RztRh2YP8",
-    "image": "https://i.ytimg.com/vi/_6RztRh2YP8/hqdefault.jpg",
-    "by": "2M views",
+    "by": "2.6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -619,7 +618,15 @@
     "title": "in da classroom monday thru tsundere 🎨: @lleahistired",
     "url": "https://www.youtube.com/watch?v=0kxN4iVCC7c",
     "image": "https://i.ytimg.com/vi/0kxN4iVCC7c/hqdefault.jpg",
-    "by": "1.8M views",
+    "by": "2.4M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Making A World Record Look CASUAL 👏",
+    "url": "https://www.youtube.com/watch?v=_6RztRh2YP8",
+    "image": "https://i.ytimg.com/vi/_6RztRh2YP8/hqdefault.jpg",
+    "by": "2.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -627,7 +634,15 @@
     "title": "chuss chuss chuss",
     "url": "https://www.youtube.com/watch?v=4JAs1ws2DCA",
     "image": "https://i.ytimg.com/vi/4JAs1ws2DCA/hqdefault.jpg",
-    "by": "1.2M views",
+    "by": "1.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Switching Bikes Mid-air 😳",
+    "url": "https://www.youtube.com/watch?v=umwS1BynBeo",
+    "image": "https://i.ytimg.com/vi/umwS1BynBeo/hqdefault.jpg",
+    "by": "574K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -640,10 +655,18 @@
     "kind": "performance"
    },
    {
+    "title": "How To Train For World Firsts...",
+    "url": "https://www.youtube.com/watch?v=DFqlyKlwdnc",
+    "image": "https://i.ytimg.com/vi/DFqlyKlwdnc/hqdefault.jpg",
+    "by": "455K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Scoring From A Ski Slope ⚽️",
     "url": "https://www.youtube.com/watch?v=_Lsxdd7NYM0",
     "image": "https://i.ytimg.com/vi/_Lsxdd7NYM0/hqdefault.jpg",
-    "by": "409K views",
+    "by": "437K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -654,102 +677,78 @@
     "by": "377K views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "The Timing Had To Be PERFECT 🫣",
-    "url": "https://www.youtube.com/watch?v=fsRqEa3Q-GI",
-    "image": "https://i.ytimg.com/vi/fsRqEa3Q-GI/hqdefault.jpg",
-    "by": "353K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Show off your work with Desk View. Tip from Kylie at the Apple Store.",
-    "url": "https://www.youtube.com/watch?v=BTyWlJJUX2I",
-    "image": "https://i.ytimg.com/vi/BTyWlJJUX2I/hqdefault.jpg",
-    "by": "342K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "y’all are just pawns in oscar’s game♟️",
-    "url": "https://www.youtube.com/watch?v=PMNeGKfC5FM",
-    "image": "https://i.ytimg.com/vi/PMNeGKfC5FM/hqdefault.jpg",
-    "by": "305K views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "Ten years ago I asked HN for help",
-    "url": "https://news.ycombinator.com/item?id=50805617",
+    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "title": "After the Lead Detonation in Iowa",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "url": "https://cohere.com/blog/transcribe-2",
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "url": "https://defyallchallenges.com/",
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Thank You HN: Six Years of Mathematics",
-    "url": "https://news.ycombinator.com/item?id=50798828",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: Is learning a waste of time?",
-    "url": "https://news.ycombinator.com/item?id=50797973",
+    "title": "Frank Miller has died",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "They are vibecoding in the field",
-    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "url": "https://news.ycombinator.com/item?id=50796504",
+    "title": "The EU is sneaking Chat Control through the backdoor",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Materia-UI: A Final Fantasy VII UI component library",
-    "url": "https://www.materia-ui.com/",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -759,15 +758,15 @@
     "title": "Apple Accessibility: Features to make parenting more accessible.",
     "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
     "image": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
-    "by": "7M views",
+    "by": "8.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Before the Toast",
-    "url": "https://www.adsoftheworld.com/campaigns/before-the-toast",
-    "image": "https://image.adsoftheworld.com/sk1kd38ufgxwk6vpcwotvhaor124",
-    "by": "Welch’s Sparkling",
+    "title": "Moments That Matter",
+    "url": "https://www.adsoftheworld.com/campaigns/moments-that-matter-69d2698c-97eb-4202-847b-0cef746f2a8e",
+    "image": "https://image.adsoftheworld.com/9ue4roixnpe02m9n27qkrcx1qonv",
+    "by": "Toyota USA",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -775,15 +774,15 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.8M views",
+    "by": "5.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "How 15% Saved Christmas",
-    "url": "https://www.adsoftheworld.com/campaigns/how-15-saved-christmas",
-    "image": "https://image.adsoftheworld.com/s1mm5gmfin2x4pb2hyfxls1e295u",
-    "by": "Geico Insurance",
+    "title": "Merry Prismas!",
+    "url": "https://www.adsoftheworld.com/campaigns/merry-prismas",
+    "image": "https://image.adsoftheworld.com/bzzkgam2rg9c4214psw3304mcqm9",
+    "by": "Prisma",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -796,6 +795,38 @@
     "kind": "performance"
    },
    {
+    "title": "Before the Toast",
+    "url": "https://www.adsoftheworld.com/campaigns/before-the-toast",
+    "image": "https://image.adsoftheworld.com/sk1kd38ufgxwk6vpcwotvhaor124",
+    "by": "Welch’s Sparkling",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "2026 Wrapped: Breaking News | UK & Ireland",
+    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
+    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
+    "by": "2.6M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "How 15% Saved Christmas",
+    "url": "https://www.adsoftheworld.com/campaigns/how-15-saved-christmas",
+    "image": "https://image.adsoftheworld.com/s1mm5gmfin2x4pb2hyfxls1e295u",
+    "by": "Geico Insurance",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
+    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
+    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
+    "by": "1.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Alone in the Hospital",
     "url": "https://www.adsoftheworld.com/campaigns/alone-in-the-hospital",
     "image": "https://image.adsoftheworld.com/hyuimyzvdon2jom70remiv1ilryz",
@@ -804,42 +835,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: Breaking News | UK & Ireland",
-    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
-    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "2.4M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "The Wrong Address",
-    "url": "https://www.adsoftheworld.com/campaigns/the-wrong-address",
-    "image": "https://image.adsoftheworld.com/069w1ksg150pdh9cj5vrijyfoh03",
-    "by": "Tesco",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
-    "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
-    "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
-    "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
-    "by": "1.2M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Lick to Review",
-    "url": "https://www.adsoftheworld.com/campaigns/lick-to-review",
-    "image": "https://image.adsoftheworld.com/p060uhz710pyjuuo7feprjs744da",
-    "by": "Milk-Bone",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "608K views",
+    "by": "616K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -847,7 +846,7 @@
     "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
     "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
     "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "367K views",
+    "by": "373K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
