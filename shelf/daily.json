@@ -1,67 +1,11 @@
 {
- "updated": "2026-12-10T18:25:19.504Z",
+ "updated": "2026-12-11T19:43:53.041Z",
  "media": {
   "ui": [
    {
-    "title": "Monument",
-    "url": "https://www.awwwards.com/sites/monument",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf4c09dbb80829083894.png",
-    "note": "Monument is an independent production company from Salt Lake City, creating unscripted series, documentaries and reality TV for networks including HGTV, Hulu and Max.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Dicta",
-    "url": "https://www.producthunt.com/products/dicta-2",
-    "note": "Local dictation with voice triggers for custom actions",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 845 today",
-    "note": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Griflan Labs",
-    "url": "https://www.awwwards.com/sites/griflan-labs",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
-    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "AI Search Console by Writesonic",
-    "url": "https://www.producthunt.com/products/writesonic-2",
-    "note": "Search Console for ChatGPT: from mention to conversion",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "magnitudedev/magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
-    "by": "★ 1,750 today",
-    "note": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Continuance",
-    "url": "https://www.awwwards.com/sites/continuance",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3676fd84ea033783765.jpg",
-    "note": "An immersive promotional experience for Continuance, a near-future novel by Chris Bennett exploring memory, identity, and technology. The website brings the book’s world to life before the reader turn",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Bond",
-    "url": "https://www.producthunt.com/products/bond-12",
-    "note": "The AI manager for your work",
+    "title": "Claude Duet",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Proactive AI agent for work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -69,44 +13,107 @@
     "title": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 438 today",
+    "by": "★ 469 today",
     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "premotio",
-    "url": "https://www.awwwards.com/sites/premotio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad604f94b29f341656672.jpg",
-    "note": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Paranormal Activity Monitor",
-    "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
-    "note": "Kill what your agent left running on your Mac.",
+    "title": "Altertable.ai",
+    "url": "https://www.producthunt.com/products/altertable",
+    "note": "The agentic platform that puts your company data to work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "forcedotcom/sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "image": "https://opengraph.githubassets.com/1/forcedotcom/sf-skills",
-    "by": "★ 4 today",
-    "note": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "title": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+    "by": "★ 453 today",
+    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Tacit Headphones",
+    "url": "https://www.producthunt.com/products/tacit-headphones",
+    "note": "Headphones that turn silently mouthed words into AI prompts",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+    "by": "★ 1,555 today",
+    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatG",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Koyal TTS by Plivo",
+    "url": "https://www.producthunt.com/products/plivo",
+    "note": "TTS for voice agents native in 14+ languages all",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
+    "by": "★ 673 today",
+    "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Claude Explore",
+    "url": "https://www.producthunt.com/products/claude-explore",
+    "note": "Find, remix, and share what people make with Claude",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "image": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
+    "by": "★ 175 today",
+    "note": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Texthyper",
+    "url": "https://www.producthunt.com/products/texthyper",
+    "note": "Open source read-it-later app built around highlights",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+    "by": "★ 1,288 today",
+    "note": "Hindsight: Agent Memory That Learns",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
    {
-    "title": "Monument",
-    "url": "https://www.awwwards.com/sites/monument",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf4c09dbb80829083894.png",
-    "note": "Monument is an independent production company from Salt Lake City, creating unscripted series, documentaries and reality TV for networks including HGTV, Hulu and Max.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
+    "title": "Ahmet Bugra Avcilar",
+    "url": "https://onepagelove.com/ahmet-bugra-avcilar",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-ahmet-bugra-1796815185876-desktop.jpg",
+    "note": "Ahmet Bugra Avcilar is a product designer at Photoroom. The portfolio has a dark 3D sphere wrapped with projects, while the remaining content shifts into a restrained, spacious layout with clean typog",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Claude Duet",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Proactive AI agent for work",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
    },
    {
     "title": "Kyrylo Orlov",
@@ -117,19 +124,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Dicta",
-    "url": "https://www.producthunt.com/products/dicta-2",
-    "note": "Local dictation with voice triggers for custom actions",
+    "title": "Altertable.ai",
+    "url": "https://www.producthunt.com/products/altertable",
+    "note": "The agentic platform that puts your company data to work",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Griflan Labs",
-    "url": "https://www.awwwards.com/sites/griflan-labs",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
-    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "REBAR",
@@ -140,19 +139,11 @@
     "kind": "gallery"
    },
    {
-    "title": "AI Search Console by Writesonic",
-    "url": "https://www.producthunt.com/products/writesonic-2",
-    "note": "Search Console for ChatGPT: from mention to conversion",
+    "title": "Tacit Headphones",
+    "url": "https://www.producthunt.com/products/tacit-headphones",
+    "note": "Headphones that turn silently mouthed words into AI prompts",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Continuance",
-    "url": "https://www.awwwards.com/sites/continuance",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3676fd84ea033783765.jpg",
-    "note": "An immersive promotional experience for Continuance, a near-future novel by Chris Bennett exploring memory, identity, and technology. The website brings the book’s world to life before the reader turn",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Port Research",
@@ -163,19 +154,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Bond",
-    "url": "https://www.producthunt.com/products/bond-12",
-    "note": "The AI manager for your work",
+    "title": "Koyal TTS by Plivo",
+    "url": "https://www.producthunt.com/products/plivo",
+    "note": "TTS for voice agents native in 14+ languages all",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "premotio",
-    "url": "https://www.awwwards.com/sites/premotio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad604f94b29f341656672.jpg",
-    "note": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "“NOTREAL”",
@@ -186,50 +169,33 @@
     "kind": "gallery"
    },
    {
-    "title": "Paranormal Activity Monitor",
-    "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
-    "note": "Kill what your agent left running on your Mac.",
+    "title": "Claude Explore",
+    "url": "https://www.producthunt.com/products/claude-explore",
+    "note": "Find, remix, and share what people make with Claude",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Afterglow",
+    "url": "https://onepagelove.com/afterglow",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-afterglow-1796230816657-desktop.jpg",
+    "note": "Afterglow is a personal art project that transforms travel photos into light and color fields inspired by Rothko and Turrell.  The site uses full-screen atmospheric gradients, tiny peripheral typograp",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Texthyper",
+    "url": "https://www.producthunt.com/products/texthyper",
+    "note": "Open source read-it-later app built around highlights",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Dicta",
-    "url": "https://www.producthunt.com/products/dicta-2",
-    "note": "Local dictation with voice triggers for custom actions",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 845 today",
-    "note": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "AI Search Console by Writesonic",
-    "url": "https://www.producthunt.com/products/writesonic-2",
-    "note": "Search Console for ChatGPT: from mention to conversion",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "magnitudedev/magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
-    "by": "★ 1,750 today",
-    "note": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Bond",
-    "url": "https://www.producthunt.com/products/bond-12",
-    "note": "The AI manager for your work",
+    "title": "Claude Duet",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Proactive AI agent for work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,47 +203,79 @@
     "title": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 438 today",
+    "by": "★ 469 today",
     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Paranormal Activity Monitor",
-    "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
-    "note": "Kill what your agent left running on your Mac.",
+    "title": "Altertable.ai",
+    "url": "https://www.producthunt.com/products/altertable",
+    "note": "The agentic platform that puts your company data to work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "forcedotcom/sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "image": "https://opengraph.githubassets.com/1/forcedotcom/sf-skills",
-    "by": "★ 4 today",
-    "note": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "title": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+    "by": "★ 453 today",
+    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Dotmail by OpenAI",
-    "url": "https://www.producthunt.com/products/openai",
-    "note": "Give your ChatGPT agent its own email address",
+    "title": "Tacit Headphones",
+    "url": "https://www.producthunt.com/products/tacit-headphones",
+    "note": "Headphones that turn silently mouthed words into AI prompts",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
-    "by": "★ 376 today",
-    "note": "The agent that grows with you",
+    "title": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+    "by": "★ 1,555 today",
+    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatG",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Encore",
-    "url": "https://www.producthunt.com/products/encore-3",
-    "note": "Let your agent ship to production in your own cloud",
+    "title": "Koyal TTS by Plivo",
+    "url": "https://www.producthunt.com/products/plivo",
+    "note": "TTS for voice agents native in 14+ languages all",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
+    "by": "★ 673 today",
+    "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Claude Explore",
+    "url": "https://www.producthunt.com/products/claude-explore",
+    "note": "Find, remix, and share what people make with Claude",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "image": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
+    "by": "★ 175 today",
+    "note": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Texthyper",
+    "url": "https://www.producthunt.com/products/texthyper",
+    "note": "Open source read-it-later app built around highlights",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +283,7 @@
     "title": "hindsightai/hindsight",
     "url": "https://github.com/hindsightai/hindsight",
     "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
-    "by": "★ 2,236 today",
+    "by": "★ 1,288 today",
     "note": "Hindsight: Agent Memory That Learns",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -302,17 +300,18 @@
     "kind": "performance"
    },
    {
-    "title": "Beneath the Night",
-    "url": "https://vimeo.com/channels/staffpicks/1253694470",
-    "image": "https://i.vimeocdn.com/video/2235445038-76d2b976dc87d596c5b9acfee633e840c74f7a7a210cd2de7729106d23a789a5-d_960?region=us",
-    "note": "A subway train driver with brightly colored hair is unexpectedly chosen as the face of an advertising campaign for public transport, blurring the lines between what&hellip;",
+    "title": "How's Archie?",
+    "url": "https://vimeo.com/channels/staffpicks/1253730611",
+    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
+    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "Zetafonts Celebrates 25 Years With David Carson Joint Venture",
-    "url": "https://www.stashmedia.tv/zetafonts-celebrates-25-years-with-david-carson-joint-venture/",
-    "note": "From the release: Zetafonts, the independent type foundry based in Florence, Italy, marks its 25th anniversary by turning a long-standing creative dream into reality: a new joint venture with David Ca",
+    "title": "JVG Smokes the Barcelona-Catalunya Grand Prix for Audi",
+    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
+    "note": "Working in collaboration with the the Audi Revolut F1 Team and their agency, founder/CD Javier Vallejo at JVG in Madrid fires up a visceral promo film for the 2026 Barcelona-Catalunya Grand Prix race.",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -320,23 +319,22 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.9M views",
+    "by": "6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "I Think About Birds",
-    "url": "https://vimeo.com/channels/staffpicks/1253616377",
-    "image": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_960?region=us",
-    "note": "Exclusive director's commentary available in audio settings  \"I Think About Birds\" is a personal desktop documentary exploring the filmmaker's&hellip;",
+    "title": "Field of Vision - Free Lyric",
+    "url": "https://vimeo.com/channels/staffpicks/1243207212",
+    "image": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_960?region=us",
+    "note": "Free Lyric revisits one of rap culture&rsquo;s first ever viral moments: the public shaming of a 17-year-old Black female rapper. After her freestyle about an orgy&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
-    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
-    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
+    "title": "Zetafonts Celebrates 25 Years With David Carson Joint Venture",
+    "url": "https://www.stashmedia.tv/zetafonts-celebrates-25-years-with-david-carson-joint-venture/",
+    "note": "From the release: Zetafonts, the independent type foundry based in Florence, Italy, marks its 25th anniversary by turning a long-standing creative dream into reality: a new joint venture with David Ca",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -349,10 +347,34 @@
     "kind": "performance"
    },
    {
-    "title": "The Last Cinnamon Roll",
-    "url": "https://vimeo.com/channels/staffpicks/1253348279",
-    "image": "https://i.vimeocdn.com/video/2235357026-79e868895fba442f08024c74857348d00a017f98f689aaeb0eb14f9c2799fbae-d_960?region=us",
-    "note": "Danny would give anything for the last cinnamon roll at his hometown mall. Anything.  Written and directed by Michael Langan Produced by Jonathan Caso  Executive&hellip;",
+    "title": "The Boys and the Bees",
+    "url": "https://vimeo.com/channels/staffpicks/1252536313",
+    "image": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_960?region=us",
+    "note": "On an idyllic farm in rural Georgia, beekeeping parents tenderly share their knowledge of life, love, and nature with their young sons while restoring their homestead.",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
+    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
+    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Introducing Notion Notetaker",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "by": "2.9M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Beneath the Night",
+    "url": "https://vimeo.com/channels/staffpicks/1253694470",
+    "image": "https://i.vimeocdn.com/video/2236525259-ff90d4a56a376f1f3db151e01cf47e58bdd886c75adacd85fb48248faef816b5-d_960?region=us",
+    "note": "A subway train driver with brightly colored hair is unexpectedly chosen as the face of an advertising campaign for public transport, blurring the lines between what&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -361,30 +383,6 @@
     "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
     "image": "http://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-22The-Altruists22-Opening-Titles-STASH-MAGAZINE7-1920x1080.jpg",
     "note": "Lisbon motion designer João Vaz Oliveira guides Stash fans through the hands-on and very analog process he and Sarofsky CD Duarte Elvas deployed in their pitch for the opening titles of the Netflix bi",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Introducing Notion Notetaker",
-    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
-    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "2.7M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "RANDAGHI",
-    "url": "https://vimeo.com/channels/staffpicks/1252990762",
-    "image": "https://i.vimeocdn.com/video/2234295363-c549235b791643004b3d2b950d338a29564ed9931aa8bcbf528c6cea3f8722bc-d_960?region=us",
-    "note": "One summer afternoon, two boys meet by chance on the edge of a broken reality. Their shared experience will lead both to find their own path beyond a new existential&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Copenhagen’s A for OX Makes Storage Containers Cool",
-    "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "There's something very satisfying about carefully wrought design applied to unglamorous subjects. Such is the case with this elegant CG explainer for Danish cold storage specialist TITAN Containers by",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -399,9 +397,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Zetafonts Celebrates 25 Years With David Carson Joint Venture",
-    "url": "https://www.stashmedia.tv/zetafonts-celebrates-25-years-with-david-carson-joint-venture/",
-    "note": "From the release: Zetafonts, the independent type foundry based in Florence, Italy, marks its 25th anniversary by turning a long-standing creative dream into reality: a new joint venture with David Ca",
+    "title": "JVG Smokes the Barcelona-Catalunya Grand Prix for Audi",
+    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
+    "note": "Working in collaboration with the the Audi Revolut F1 Team and their agency, founder/CD Javier Vallejo at JVG in Madrid fires up a visceral promo film for the 2026 Barcelona-Catalunya Grand Prix race.",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -421,10 +420,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
-    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
-    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
+    "title": "Zetafonts Celebrates 25 Years With David Carson Joint Venture",
+    "url": "https://www.stashmedia.tv/zetafonts-celebrates-25-years-with-david-carson-joint-venture/",
+    "note": "From the release: Zetafonts, the independent type foundry based in Florence, Italy, marks its 25th anniversary by turning a long-standing creative dream into reality: a new joint venture with David Ca",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -445,10 +443,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Sarofsky & João Vaz Oliveira Pitched Netflix on “The Altruists” Opening Titles",
-    "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-22The-Altruists22-Opening-Titles-STASH-MAGAZINE7-1920x1080.jpg",
-    "note": "Lisbon motion designer João Vaz Oliveira guides Stash fans through the hands-on and very analog process he and Sarofsky CD Duarte Elvas deployed in their pitch for the opening titles of the Netflix bi",
+    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
+    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
+    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -469,10 +467,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Copenhagen’s A for OX Makes Storage Containers Cool",
-    "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "There's something very satisfying about carefully wrought design applied to unglamorous subjects. Such is the case with this elegant CG explainer for Danish cold storage specialist TITAN Containers by",
+    "title": "Here’s How Sarofsky & João Vaz Oliveira Pitched Netflix on “The Altruists” Opening Titles",
+    "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-22The-Altruists22-Opening-Titles-STASH-MAGAZINE7-1920x1080.jpg",
+    "note": "Lisbon motion designer João Vaz Oliveira guides Stash fans through the hands-on and very analog process he and Sarofsky CD Duarte Elvas deployed in their pitch for the opening titles of the Netflix bi",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -495,10 +493,10 @@
     "kind": "performance"
    },
    {
-    "title": "Beneath the Night",
-    "url": "https://vimeo.com/channels/staffpicks/1253694470",
-    "image": "https://i.vimeocdn.com/video/2235445038-76d2b976dc87d596c5b9acfee633e840c74f7a7a210cd2de7729106d23a789a5-d_960?region=us",
-    "note": "A subway train driver with brightly colored hair is unexpectedly chosen as the face of an advertising campaign for public transport, blurring the lines between what&hellip;",
+    "title": "How's Archie?",
+    "url": "https://vimeo.com/channels/staffpicks/1253730611",
+    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
+    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -507,6 +505,37 @@
     "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
     "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg",
     "note": "Nexus Studios and director Fx Goby redraw north London by hand for Arsenal's first animated kit campaign.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "JVG Smokes the Barcelona-Catalunya Grand Prix for Audi",
+    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
+    "note": "Working in collaboration with the the Audi Revolut F1 Team and their agency, founder/CD Javier Vallejo at JVG in Madrid fires up a visceral promo film for the 2026 Barcelona-Catalunya Grand Prix race.",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "This AI Company Is Shamelessly Ripping Us Off",
+    "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+    "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+    "by": "9.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Field of Vision - Free Lyric",
+    "url": "https://vimeo.com/channels/staffpicks/1243207212",
+    "image": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_960?region=us",
+    "note": "Free Lyric revisits one of rap culture&rsquo;s first ever viral moments: the public shaming of a 17-year-old Black female rapper. After her freestyle about an orgy&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "*UNSUNG HEROES* Zelig Sound: only the work matters",
+    "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
+    "note": "A text message on a Sunday night cost Matthew Wilcock his job. A £500 overnight pitch for the BAFTAs started Zelig Sound. Fifteen years on, he and Aleah Morrison-Basu lead a team of nine, and you have",
     "source": "Motionographer",
     "kind": "gallery"
    },
@@ -526,41 +555,10 @@
     "kind": "performance"
    },
    {
-    "title": "I Think About Birds",
-    "url": "https://vimeo.com/channels/staffpicks/1253616377",
-    "image": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_960?region=us",
-    "note": "Exclusive director's commentary available in audio settings  \"I Think About Birds\" is a personal desktop documentary exploring the filmmaker's&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "*UNSUNG HEROES* Zelig Sound: only the work matters",
-    "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
-    "note": "A text message on a Sunday night cost Matthew Wilcock his job. A £500 overnight pitch for the BAFTAs started Zelig Sound. Fifteen years on, he and Aleah Morrison-Basu lead a team of nine, and you have",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
-    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
-    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "This AI Company Has No Shame",
-    "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
-    "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "8.9M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "The Last Cinnamon Roll",
-    "url": "https://vimeo.com/channels/staffpicks/1253348279",
-    "image": "https://i.vimeocdn.com/video/2235357026-79e868895fba442f08024c74857348d00a017f98f689aaeb0eb14f9c2799fbae-d_960?region=us",
-    "note": "Danny would give anything for the last cinnamon roll at his hometown mall. Anything.  Written and directed by Michael Langan Produced by Jonathan Caso  Executive&hellip;",
+    "title": "The Boys and the Bees",
+    "url": "https://vimeo.com/channels/staffpicks/1252536313",
+    "image": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_960?region=us",
+    "note": "On an idyllic farm in rural Georgia, beekeeping parents tenderly share their knowledge of life, love, and nature with their young sons while restoring their homestead.",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -573,15 +571,23 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How Sarofsky & João Vaz Oliveira Pitched Netflix on “The Altruists” Opening Titles",
-    "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-22The-Altruists22-Opening-Titles-STASH-MAGAZINE7-1920x1080.jpg",
-    "note": "Lisbon motion designer João Vaz Oliveira guides Stash fans through the hands-on and very analog process he and Sarofsky CD Duarte Elvas deployed in their pitch for the opening titles of the Netflix bi",
+    "title": "Metallic & Manual: Impactist Drops “PRNDL” Short Film",
+    "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
+    "note": "Kelly Meador and Daniel Elwing, the constantly innovating design and music duo known as Impactist, just released their latest animated experiment – a metallic love letter to \"momentum, motors, and mis",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "social": [
+   {
+    "title": "i think eddy is missing las calles rn",
+    "url": "https://www.youtube.com/watch?v=RWTnAVppldc",
+    "image": "https://i.ytimg.com/vi/RWTnAVppldc/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "y’all are just pawns in oscar’s game♟️",
     "url": "https://www.youtube.com/watch?v=PMNeGKfC5FM",
@@ -623,9 +629,17 @@
     "kind": "performance"
    },
    {
-    "title": "“procrastinate” actually means do ur lesson rn  ib: @rog_art                    🎨:@lleahistired",
-    "url": "https://www.youtube.com/watch?v=xNXGmhQRwXU",
-    "image": "https://i.ytimg.com/vi/xNXGmhQRwXU/hqdefault.jpg",
+    "title": "2026 really showed us that Country music is for everyone 🤝",
+    "url": "https://www.youtube.com/watch?v=FqqPaGVO_Tc",
+    "image": "https://i.ytimg.com/vi/FqqPaGVO_Tc/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Who’s been faithful to their favorites?",
+    "url": "https://www.youtube.com/watch?v=bM_ndQlLfbQ",
+    "image": "https://i.ytimg.com/vi/bM_ndQlLfbQ/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -661,94 +675,78 @@
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "Have you played Wrapped Party with your friends? Search “Wrapped Party” on Spotify to get started.",
-    "url": "https://www.youtube.com/watch?v=2A21_vdQREY",
-    "image": "https://i.ytimg.com/vi/2A21_vdQREY/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "A breakthrough year made possible by EYEKONS everywhere.",
-    "url": "https://www.youtube.com/watch?v=KvWvCHQX25w",
-    "image": "https://i.ytimg.com/vi/KvWvCHQX25w/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Run iOS 27 as an App on Android",
-    "url": "https://github.com/tiann/iDroid",
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-    "url": "https://olo-desktop.com/",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+    "title": "Bring back netbooks please",
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": ".NET Framework flaw lets unauthenticated attackers run code",
-    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+    "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "title": "Visualizing code helps a lot",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -763,10 +761,10 @@
     "kind": "performance"
    },
    {
-    "title": "Christmas Compensation Scheme",
-    "url": "https://www.adsoftheworld.com/campaigns/christmas-compensation-scheme",
-    "image": "https://image.adsoftheworld.com/3dzqrpe49sgcczpuox1iy36app6x",
-    "by": "Twix",
+    "title": "Everything Worth Watching",
+    "url": "https://www.adsoftheworld.com/campaigns/everything-worth-watching",
+    "image": "https://image.adsoftheworld.com/kkfrqwt2siep4pqaw0bf2rko09rj",
+    "by": "CANAL+",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -774,15 +772,15 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "5.9M views",
+    "by": "6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Moments That Matter",
-    "url": "https://www.adsoftheworld.com/campaigns/moments-that-matter-69d2698c-97eb-4202-847b-0cef746f2a8e",
-    "image": "https://image.adsoftheworld.com/9ue4roixnpe02m9n27qkrcx1qonv",
-    "by": "Toyota USA",
+    "title": "Viña del Mar Christmas",
+    "url": "https://www.adsoftheworld.com/campaigns/vina-del-mar-christmas",
+    "image": "https://image.adsoftheworld.com/6imedbvfwrl5ujibc5pl1ftobqy4",
+    "by": "Mall Marina",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -795,10 +793,10 @@
     "kind": "performance"
    },
    {
-    "title": "Merry Prismas!",
-    "url": "https://www.adsoftheworld.com/campaigns/merry-prismas",
-    "image": "https://image.adsoftheworld.com/bzzkgam2rg9c4214psw3304mcqm9",
-    "by": "Prisma",
+    "title": "Original Pairs from Brazil",
+    "url": "https://www.adsoftheworld.com/campaigns/original-pairs-from-brazil",
+    "image": "https://image.adsoftheworld.com/fyfhrwp300wgsdq01wir6to1ot32",
+    "by": "Havaianas",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -811,10 +809,10 @@
     "kind": "performance"
    },
    {
-    "title": "How 15% Saved Christmas",
-    "url": "https://www.adsoftheworld.com/campaigns/how-15-saved-christmas",
-    "image": "https://image.adsoftheworld.com/s1mm5gmfin2x4pb2hyfxls1e295u",
-    "by": "Geico Insurance",
+    "title": "Christmas Compensation Scheme",
+    "url": "https://www.adsoftheworld.com/campaigns/christmas-compensation-scheme",
+    "image": "https://image.adsoftheworld.com/3dzqrpe49sgcczpuox1iy36app6x",
+    "by": "Twix",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -827,10 +825,10 @@
     "kind": "performance"
    },
    {
-    "title": "Alone in the Hospital",
-    "url": "https://www.adsoftheworld.com/campaigns/alone-in-the-hospital",
-    "image": "https://image.adsoftheworld.com/hyuimyzvdon2jom70remiv1ilryz",
-    "by": "MAMÁS EN ACCIÓN",
+    "title": "Moments That Matter",
+    "url": "https://www.adsoftheworld.com/campaigns/moments-that-matter-69d2698c-97eb-4202-847b-0cef746f2a8e",
+    "image": "https://image.adsoftheworld.com/9ue4roixnpe02m9n27qkrcx1qonv",
+    "by": "Toyota USA",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -838,15 +836,15 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "623K views",
+    "by": "631K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
-    "url": "https://www.youtube.com/watch?v=K87v25BtHw4",
-    "image": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
-    "by": "379K views",
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+    "by": "456K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
