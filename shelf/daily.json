@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-11T19:43:53.041Z",
+ "updated": "2026-12-12T18:24:51.091Z",
  "media": {
   "ui": [
    {
-    "title": "Claude Duet",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Proactive AI agent for work",
+    "title": "Ethiack",
+    "url": "https://www.awwwards.com/sites/ethiack",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad621912bf6a571443881.jpg",
+    "note": "Agentic AI Pentesting. Proven, Continous.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "GPT-6.3 Astra",
+    "url": "https://www.producthunt.com/products/openai",
+    "note": "OpenAI's new flagship that sees, hears and works for hours",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -13,31 +21,47 @@
     "title": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 469 today",
+    "by": "★ 1,273 today",
     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Altertable.ai",
-    "url": "https://www.producthunt.com/products/altertable",
-    "note": "The agentic platform that puts your company data to work",
+    "title": "Yehor Herasymenko '26",
+    "url": "https://www.awwwards.com/sites/yehor-herasymenko-26",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad7536ac33ae426369435.png",
+    "note": "Nothing new here. Just familiar things, moved 3%.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Tabifai",
+    "url": "https://www.producthunt.com/products/tabifai",
+    "note": "AI builds and repairs your web scrapers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "cloudflare/security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-    "by": "★ 453 today",
-    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "title": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+    "by": "★ 648 today",
+    "note": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Tacit Headphones",
-    "url": "https://www.producthunt.com/products/tacit-headphones",
-    "note": "Headphones that turn silently mouthed words into AI prompts",
+    "title": "Monument",
+    "url": "https://www.awwwards.com/sites/monument",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf4c09dbb80829083894.png",
+    "note": "Monument is an independent production company from Salt Lake City, creating unscripted series, documentaries and reality TV for networks including HGTV, Hulu and Max.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Sonura 1.0",
+    "url": "https://www.producthunt.com/products/sonura",
+    "note": "Audio and visual studio with a browser-based DAW",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -45,61 +69,68 @@
     "title": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 1,555 today",
-    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatG",
+    "by": "★ 926 today",
+    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Koyal TTS by Plivo",
-    "url": "https://www.producthunt.com/products/plivo",
-    "note": "TTS for voice agents native in 14+ languages all",
+    "title": "Griflan Labs",
+    "url": "https://www.awwwards.com/sites/griflan-labs",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
+    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Tickabee",
+    "url": "https://www.producthunt.com/products/tickabee",
+    "note": "Schedule social media inside ChatGPT and Claude",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
-    "by": "★ 673 today",
-    "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Claude Explore",
-    "url": "https://www.producthunt.com/products/claude-explore",
-    "note": "Find, remix, and share what people make with Claude",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "KKKKhazix/khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "image": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
-    "by": "★ 175 today",
-    "note": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Texthyper",
-    "url": "https://www.producthunt.com/products/texthyper",
-    "note": "Open source read-it-later app built around highlights",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "hindsightai/hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
-    "by": "★ 1,288 today",
-    "note": "Hindsight: Agent Memory That Learns",
+    "title": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
+    "by": "★ 1,068 today",
+    "note": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Ethiack",
+    "url": "https://www.awwwards.com/sites/ethiack",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad621912bf6a571443881.jpg",
+    "note": "Agentic AI Pentesting. Proven, Continous.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Goalkeeper",
+    "url": "https://onepagelove.com/goalkeeper",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-goalkeeper-c2b7-1796822138623-desktop.jpg",
+    "note": "Goalkeeper is a voice productivity assistant that converts spoken requests into actions across your existing apps. Its design uses large conversational typography, a warm monochrome palette, rounded c",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "GPT-6.3 Astra",
+    "url": "https://www.producthunt.com/products/openai",
+    "note": "OpenAI's new flagship that sees, hears and works for hours",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Yehor Herasymenko '26",
+    "url": "https://www.awwwards.com/sites/yehor-herasymenko-26",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad7536ac33ae426369435.png",
+    "note": "Nothing new here. Just familiar things, moved 3%.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
    {
     "title": "Ahmet Bugra Avcilar",
     "url": "https://onepagelove.com/ahmet-bugra-avcilar",
@@ -109,11 +140,19 @@
     "kind": "gallery"
    },
    {
-    "title": "Claude Duet",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Proactive AI agent for work",
+    "title": "Tabifai",
+    "url": "https://www.producthunt.com/products/tabifai",
+    "note": "AI builds and repairs your web scrapers",
     "source": "Product Hunt · Today",
     "kind": "trending"
+   },
+   {
+    "title": "Monument",
+    "url": "https://www.awwwards.com/sites/monument",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf4c09dbb80829083894.png",
+    "note": "Monument is an independent production company from Salt Lake City, creating unscripted series, documentaries and reality TV for networks including HGTV, Hulu and Max.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
    },
    {
     "title": "Kyrylo Orlov",
@@ -124,11 +163,19 @@
     "kind": "gallery"
    },
    {
-    "title": "Altertable.ai",
-    "url": "https://www.producthunt.com/products/altertable",
-    "note": "The agentic platform that puts your company data to work",
+    "title": "Sonura 1.0",
+    "url": "https://www.producthunt.com/products/sonura",
+    "note": "Audio and visual studio with a browser-based DAW",
     "source": "Product Hunt · Today",
     "kind": "trending"
+   },
+   {
+    "title": "Griflan Labs",
+    "url": "https://www.awwwards.com/sites/griflan-labs",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
+    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
    },
    {
     "title": "REBAR",
@@ -139,63 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Tacit Headphones",
-    "url": "https://www.producthunt.com/products/tacit-headphones",
-    "note": "Headphones that turn silently mouthed words into AI prompts",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Port Research",
-    "url": "https://onepagelove.com/port-research",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/port-landing-page-preview.png",
-    "note": "Port Research helps B2B SaaS marketing teams conduct surveys, publish research reports, and distribute findings across channels. This website has a custom-drawn mascot called “Carry The Pigeon” and us",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Koyal TTS by Plivo",
-    "url": "https://www.producthunt.com/products/plivo",
-    "note": "TTS for voice agents native in 14+ languages all",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "“NOTREAL”",
-    "url": "https://onepagelove.com/notreal",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/not-real-media.png",
-    "note": "“NOTREAL” is a creative studio that develops animated personalities and social-media content for AI products and agents. Its website uses provocative oversized typography, glossy chrome 3D characters,",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Claude Explore",
-    "url": "https://www.producthunt.com/products/claude-explore",
-    "note": "Find, remix, and share what people make with Claude",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Afterglow",
-    "url": "https://onepagelove.com/afterglow",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-afterglow-1796230816657-desktop.jpg",
-    "note": "Afterglow is a personal art project that transforms travel photos into light and color fields inspired by Rothko and Turrell.  The site uses full-screen atmospheric gradients, tiny peripheral typograp",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Texthyper",
-    "url": "https://www.producthunt.com/products/texthyper",
-    "note": "Open source read-it-later app built around highlights",
+    "title": "Tickabee",
+    "url": "https://www.producthunt.com/products/tickabee",
+    "note": "Schedule social media inside ChatGPT and Claude",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Claude Duet",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Proactive AI agent for work",
+    "title": "GPT-6.3 Astra",
+    "url": "https://www.producthunt.com/products/openai",
+    "note": "OpenAI's new flagship that sees, hears and works for hours",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -203,31 +205,31 @@
     "title": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 469 today",
+    "by": "★ 1,273 today",
     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Altertable.ai",
-    "url": "https://www.producthunt.com/products/altertable",
-    "note": "The agentic platform that puts your company data to work",
+    "title": "Tabifai",
+    "url": "https://www.producthunt.com/products/tabifai",
+    "note": "AI builds and repairs your web scrapers",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "cloudflare/security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-    "by": "★ 453 today",
-    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "title": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+    "by": "★ 648 today",
+    "note": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Tacit Headphones",
-    "url": "https://www.producthunt.com/products/tacit-headphones",
-    "note": "Headphones that turn silently mouthed words into AI prompts",
+    "title": "Sonura 1.0",
+    "url": "https://www.producthunt.com/products/sonura",
+    "note": "Audio and visual studio with a browser-based DAW",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -235,56 +237,55 @@
     "title": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 1,555 today",
-    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatG",
+    "by": "★ 926 today",
+    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Koyal TTS by Plivo",
-    "url": "https://www.producthunt.com/products/plivo",
-    "note": "TTS for voice agents native in 14+ languages all",
+    "title": "Tickabee",
+    "url": "https://www.producthunt.com/products/tickabee",
+    "note": "Schedule social media inside ChatGPT and Claude",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
-    "by": "★ 673 today",
-    "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "title": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
+    "by": "★ 1,068 today",
+    "note": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Claude Explore",
-    "url": "https://www.producthunt.com/products/claude-explore",
-    "note": "Find, remix, and share what people make with Claude",
+    "title": "Pocket Clear",
+    "url": "https://www.producthunt.com/products/pocket-clear-2",
+    "note": "The 5-second expense tracker",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "KKKKhazix/khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "image": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
-    "by": "★ 175 today",
-    "note": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "image": "https://opengraph.githubassets.com/1/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "by": "★ 108 today",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Texthyper",
-    "url": "https://www.producthunt.com/products/texthyper",
-    "note": "Open source read-it-later app built around highlights",
+    "title": "Amazon Trainium3SR",
+    "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+    "note": "AWS's two-chip inference system for faster token output",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "hindsightai/hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
-    "by": "★ 1,288 today",
-    "note": "Hindsight: Agent Memory That Learns",
+    "title": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+    "by": "★ 1,418 today",
+    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -300,10 +301,10 @@
     "kind": "performance"
    },
    {
-    "title": "How's Archie?",
-    "url": "https://vimeo.com/channels/staffpicks/1253730611",
-    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
-    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
+    "title": "Some Kind of Refuge",
+    "url": "https://vimeo.com/channels/staffpicks/1252153244",
+    "image": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_960?region=us",
+    "note": "On the edge of the Mississippi River, a fading outsider community endures through its two oldest residents.  SELECT FESTIVALS &amp; AWARDS Sundance Film Festival&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -324,10 +325,10 @@
     "kind": "performance"
    },
    {
-    "title": "Field of Vision - Free Lyric",
-    "url": "https://vimeo.com/channels/staffpicks/1243207212",
-    "image": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_960?region=us",
-    "note": "Free Lyric revisits one of rap culture&rsquo;s first ever viral moments: the public shaming of a 17-year-old Black female rapper. After her freestyle about an orgy&hellip;",
+    "title": "SULAIMANI by Vinnie Ann Bose",
+    "url": "https://vimeo.com/channels/staffpicks/1250077978",
+    "image": "https://i.vimeocdn.com/video/2232055909-a7bb8de4d75c9ba8960daa507bb89cb925b7a734588d277077a1c5d4ed8ac960-d_960?region=us",
+    "note": "One evening, Alia and Neena, two young Indian women, dine at Sulaimani, an Indian restaurant in Paris. The meal stirs up buried emotions and &ldquo;unleashes&rdquo;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -347,10 +348,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Boys and the Bees",
-    "url": "https://vimeo.com/channels/staffpicks/1252536313",
-    "image": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_960?region=us",
-    "note": "On an idyllic farm in rural Georgia, beekeeping parents tenderly share their knowledge of life, love, and nature with their young sons while restoring their homestead.",
+    "title": "How's Archie?",
+    "url": "https://vimeo.com/channels/staffpicks/1253730611",
+    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
+    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -366,15 +367,15 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "2.9M views",
+    "by": "3.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Beneath the Night",
-    "url": "https://vimeo.com/channels/staffpicks/1253694470",
-    "image": "https://i.vimeocdn.com/video/2236525259-ff90d4a56a376f1f3db151e01cf47e58bdd886c75adacd85fb48248faef816b5-d_960?region=us",
-    "note": "A subway train driver with brightly colored hair is unexpectedly chosen as the face of an advertising campaign for public transport, blurring the lines between what&hellip;",
+    "title": "Field of Vision - Free Lyric",
+    "url": "https://vimeo.com/channels/staffpicks/1243207212",
+    "image": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_960?region=us",
+    "note": "Free Lyric revisits one of rap culture&rsquo;s first ever viral moments: the public shaming of a 17-year-old Black female rapper. After her freestyle about an orgy&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -493,10 +494,10 @@
     "kind": "performance"
    },
    {
-    "title": "How's Archie?",
-    "url": "https://vimeo.com/channels/staffpicks/1253730611",
-    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
-    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
+    "title": "Some Kind of Refuge",
+    "url": "https://vimeo.com/channels/staffpicks/1252153244",
+    "image": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_960?region=us",
+    "note": "On the edge of the Mississippi River, a fading outsider community endures through its two oldest residents.  SELECT FESTIVALS &amp; AWARDS Sundance Film Festival&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -517,18 +518,18 @@
     "kind": "gallery"
    },
    {
-    "title": "This AI Company Is Shamelessly Ripping Us Off",
+    "title": "This AI Company Has No Shame",
     "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
     "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "9.3M views",
+    "by": "9.6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Field of Vision - Free Lyric",
-    "url": "https://vimeo.com/channels/staffpicks/1243207212",
-    "image": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_960?region=us",
-    "note": "Free Lyric revisits one of rap culture&rsquo;s first ever viral moments: the public shaming of a 17-year-old Black female rapper. After her freestyle about an orgy&hellip;",
+    "title": "SULAIMANI by Vinnie Ann Bose",
+    "url": "https://vimeo.com/channels/staffpicks/1250077978",
+    "image": "https://i.vimeocdn.com/video/2232055909-a7bb8de4d75c9ba8960daa507bb89cb925b7a734588d277077a1c5d4ed8ac960-d_960?region=us",
+    "note": "One evening, Alia and Neena, two young Indian women, dine at Sulaimani, an Indian restaurant in Paris. The meal stirs up buried emotions and &ldquo;unleashes&rdquo;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -555,10 +556,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Boys and the Bees",
-    "url": "https://vimeo.com/channels/staffpicks/1252536313",
-    "image": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_960?region=us",
-    "note": "On an idyllic farm in rural Georgia, beekeeping parents tenderly share their knowledge of life, love, and nature with their young sons while restoring their homestead.",
+    "title": "How's Archie?",
+    "url": "https://vimeo.com/channels/staffpicks/1253730611",
+    "image": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_960?region=us",
+    "note": "Charlie and Mere navigate co-parenting their dog, Archie, after their relationship falls apart.  Directed by Jessie Posthumus Production by Nancy Pettinicchio &amp;&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -629,6 +630,22 @@
     "kind": "performance"
    },
    {
+    "title": "Mi gente Latina, this one’s for you ✊",
+    "url": "https://www.youtube.com/watch?v=dTQfMzQXo-k",
+    "image": "https://i.ytimg.com/vi/dTQfMzQXo-k/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "His favorite songs, his sweetest fan moments, and a few unexpected artists in his listening rotation",
+    "url": "https://www.youtube.com/watch?v=mkVqPTNlY1g",
+    "image": "https://i.ytimg.com/vi/mkVqPTNlY1g/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "2026 really showed us that Country music is for everyone 🤝",
     "url": "https://www.youtube.com/watch?v=FqqPaGVO_Tc",
     "image": "https://i.ytimg.com/vi/FqqPaGVO_Tc/hqdefault.jpg",
@@ -659,94 +676,78 @@
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "Oldest listening age? Most likely to overshare? The NY Liberty spill all in Wrapped Party 👀",
-    "url": "https://www.youtube.com/watch?v=QXsmdt9LaF0",
-    "image": "https://i.ytimg.com/vi/QXsmdt9LaF0/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Two teams. One Wrapped Party. Go behind the scenes, full video on Spotify. #SpotifyWrapped",
-    "url": "https://www.youtube.com/watch?v=wP4HBVwTVxI",
-    "image": "https://i.ytimg.com/vi/wP4HBVwTVxI/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "IBM banning communications about HashiCorp incident",
+    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "UK police are using phone-extraction technology against activists",
+    "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
     "title": "Stop the STOP CSAM Act",
     "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Compromising Global Passport, Visa and Immigration Systems",
-    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Bring back netbooks please",
-    "url": "https://jetgirl.art/bring-back-netbooks-please/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
-    "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Visualizing code helps a lot",
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "GitLab pushes a prompt injection to every instance",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -820,7 +821,7 @@
     "title": "#1話【初公開】 竹内涼真のオフに密着。エアビで再会する仲間たちとは？",
     "url": "https://www.youtube.com/watch?v=Xk392j2Jljw",
     "image": "https://i.ytimg.com/vi/Xk392j2Jljw/hqdefault.jpg",
-    "by": "1.3M views",
+    "by": "1.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -833,18 +834,18 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "631K views",
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+    "by": "816K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
-    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "456K views",
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "639K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
