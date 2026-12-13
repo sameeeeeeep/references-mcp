@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-12T18:24:51.091Z",
+ "updated": "2026-12-13T17:54:36.925Z",
  "media": {
   "ui": [
+   {
+    "title": "Fine Acts",
+    "url": "https://www.awwwards.com/sites/fine-acts",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad5db1aad668403932168.png",
+    "note": "A rebrand and website for Fine Acts, a global creative studio for social impact. Bold type and a shifting yellow, blue and pink palette give activism a playful, confident voice.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Collections",
+    "url": "https://www.producthunt.com/products/collections-2",
+    "note": "A private media library that makes zero network requests",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+    "by": "★ 1,067 today",
+    "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Ethiack",
     "url": "https://www.awwwards.com/sites/ethiack",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "GPT-6.3 Astra",
-    "url": "https://www.producthunt.com/products/openai",
-    "note": "OpenAI's new flagship that sees, hears and works for hours",
+    "title": "CabinCRM",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "note": "A simple CRM that lives on your Mac. Pay once",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 1,273 today",
-    "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "image": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+    "by": "★ 1,323 today",
+    "note": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Tabifai",
-    "url": "https://www.producthunt.com/products/tabifai",
-    "note": "AI builds and repairs your web scrapers",
+    "title": "SideGlass",
+    "url": "https://www.producthunt.com/products/sideglass-2",
+    "note": "Quick access at the edge of your Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "zed-industries/gpui",
-    "url": "https://github.com/zed-industries/gpui",
-    "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
-    "by": "★ 648 today",
-    "note": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "title": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+    "by": "★ 835 today",
+    "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "Sonura 1.0",
-    "url": "https://www.producthunt.com/products/sonura",
-    "note": "Audio and visual studio with a browser-based DAW",
+    "title": "VORP",
+    "url": "https://www.producthunt.com/products/vorp",
+    "note": "Send files to friends directly, ready before you click",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 926 today",
-    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Griflan Labs",
-    "url": "https://www.awwwards.com/sites/griflan-labs",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
-    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Tickabee",
-    "url": "https://www.producthunt.com/products/tickabee",
-    "note": "Schedule social media inside ChatGPT and Claude",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
-    "by": "★ 1,068 today",
-    "note": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "title": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
+    "by": "★ 1,651 today",
+    "note": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Fine Acts",
+    "url": "https://www.awwwards.com/sites/fine-acts",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad5db1aad668403932168.png",
+    "note": "A rebrand and website for Fine Acts, a global creative studio for social impact. Bold type and a shifting yellow, blue and pink palette give activism a playful, confident voice.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "premotio",
+    "url": "https://onepagelove.com/premotio",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-premotio-1796915495279-desktop.jpg",
+    "note": "Premotio converts static designs into looping videos by applying preset animations without requiring manual video editing. The site uses a mouse-reactive hero, scroll-driven storytelling that walks th",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Collections",
+    "url": "https://www.producthunt.com/products/collections-2",
+    "note": "A private media library that makes zero network requests",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Ethiack",
     "url": "https://www.awwwards.com/sites/ethiack",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "GPT-6.3 Astra",
-    "url": "https://www.producthunt.com/products/openai",
-    "note": "OpenAI's new flagship that sees, hears and works for hours",
+    "title": "CabinCRM",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "note": "A simple CRM that lives on your Mac. Pay once",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Tabifai",
-    "url": "https://www.producthunt.com/products/tabifai",
-    "note": "AI builds and repairs your web scrapers",
+    "title": "SideGlass",
+    "url": "https://www.producthunt.com/products/sideglass-2",
+    "note": "Quick access at the edge of your Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Sonura 1.0",
-    "url": "https://www.producthunt.com/products/sonura",
-    "note": "Audio and visual studio with a browser-based DAW",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Griflan Labs",
-    "url": "https://www.awwwards.com/sites/griflan-labs",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf76be2f7f7264375739.jpg",
-    "note": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "REBAR",
-    "url": "https://onepagelove.com/rebar",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/rebar-landing-page-preview.png",
-    "note": "Rebar BizOps consulting helps business owners create systems, delegate responsibilities, and reduce their involvement in daily operations. The website uses a restrained corporate palette, bold typogra",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Tickabee",
-    "url": "https://www.producthunt.com/products/tickabee",
-    "note": "Schedule social media inside ChatGPT and Claude",
+    "title": "VORP",
+    "url": "https://www.producthunt.com/products/vorp",
+    "note": "Send files to friends directly, ready before you click",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "GPT-6.3 Astra",
-    "url": "https://www.producthunt.com/products/openai",
-    "note": "OpenAI's new flagship that sees, hears and works for hours",
+    "title": "Collections",
+    "url": "https://www.producthunt.com/products/collections-2",
+    "note": "A private media library that makes zero network requests",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,78 +205,31 @@
     "title": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-    "by": "★ 1,273 today",
+    "by": "★ 1,067 today",
     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Tabifai",
-    "url": "https://www.producthunt.com/products/tabifai",
-    "note": "AI builds and repairs your web scrapers",
+    "title": "CabinCRM",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "note": "A simple CRM that lives on your Mac. Pay once",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "zed-industries/gpui",
-    "url": "https://github.com/zed-industries/gpui",
-    "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
-    "by": "★ 648 today",
-    "note": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "image": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+    "by": "★ 1,323 today",
+    "note": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Sonura 1.0",
-    "url": "https://www.producthunt.com/products/sonura",
-    "note": "Audio and visual studio with a browser-based DAW",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-    "by": "★ 926 today",
-    "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Tickabee",
-    "url": "https://www.producthunt.com/products/tickabee",
-    "note": "Schedule social media inside ChatGPT and Claude",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
-    "by": "★ 1,068 today",
-    "note": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Pocket Clear",
-    "url": "https://www.producthunt.com/products/pocket-clear-2",
-    "note": "The 5-second expense tracker",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "image": "https://opengraph.githubassets.com/1/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "by": "★ 108 today",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Amazon Trainium3SR",
-    "url": "https://www.producthunt.com/products/amazon-trainium3sr",
-    "note": "AWS's two-chip inference system for faster token output",
+    "title": "SideGlass",
+    "url": "https://www.producthunt.com/products/sideglass-2",
+    "note": "Quick access at the edge of your Mac",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -284,8 +237,56 @@
     "title": "cloudflare/security-audit-skill",
     "url": "https://github.com/cloudflare/security-audit-skill",
     "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-    "by": "★ 1,418 today",
+    "by": "★ 835 today",
     "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "VORP",
+    "url": "https://www.producthunt.com/products/vorp",
+    "note": "Send files to friends directly, ready before you click",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
+    "by": "★ 1,651 today",
+    "note": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "LockView",
+    "url": "https://www.producthunt.com/products/lockview",
+    "note": "Watch videos, browse the web and share apps on a locked Mac",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
+    "by": "★ 606 today",
+    "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Metroskop",
+    "url": "https://www.producthunt.com/products/metroskop",
+    "note": "X-ray the Prague metro in 3D, right in your browser",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "image": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+    "by": "★ 78 today",
+    "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -320,7 +321,7 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "6M views",
+    "by": "6.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -340,10 +341,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Created live on Mac: “Surrender” by Labrinth",
-    "url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
-    "image": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
-    "by": "3.1M views",
+    "title": "Introducing Notion Notetaker",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "by": "3.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -364,9 +365,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Introducing Notion Notetaker",
-    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
-    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "title": "Created live on Mac: “Surrender” by Labrinth",
+    "url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
+    "image": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
     "by": "3.1M views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -521,7 +522,7 @@
     "title": "This AI Company Has No Shame",
     "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
     "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "9.6M views",
+    "by": "9.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -630,6 +631,14 @@
     "kind": "performance"
    },
    {
+    "title": "Let’s get into superlatives, shall we? ✨",
+    "url": "https://www.youtube.com/watch?v=Zqg066i_j6I",
+    "image": "https://i.ytimg.com/vi/Zqg066i_j6I/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Mi gente Latina, this one’s for you ✊",
     "url": "https://www.youtube.com/watch?v=dTQfMzQXo-k",
     "image": "https://i.ytimg.com/vi/dTQfMzQXo-k/hqdefault.jpg",
@@ -668,86 +677,78 @@
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "an unforgettable year with @ADÉLAJERGOVÁ 🩷 #spotifywrapped",
-    "url": "https://www.youtube.com/watch?v=m-qN47bz8Rk",
-    "image": "https://i.ytimg.com/vi/m-qN47bz8Rk/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+    "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "How Diplomats See the World",
-    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Detecting unreported random number generation in scientific papers",
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Portable Markdown – A PDF Alternative",
-    "url": "https://portablemarkdown.com",
+    "title": "Installing PWA just became way easier",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "IBM banning communications about HashiCorp incident",
-    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "title": "Cat Petting Simulator",
+    "url": "https://pet-the-cat.pages.dev/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Jank is being renamed to ClojureNative",
-    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "title": "The abc conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "UK police are using phone-extraction technology against activists",
-    "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Stop the STOP CSAM Act",
-    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "title": "Ask HN: What are your favorite niche books?",
+    "url": "https://news.ycombinator.com/item?id=50865757",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -773,7 +774,7 @@
     "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
     "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
     "image": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-    "by": "6M views",
+    "by": "6.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -837,7 +838,7 @@
     "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
     "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
     "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "816K views",
+    "by": "1.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -845,7 +846,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "639K views",
+    "by": "647K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
