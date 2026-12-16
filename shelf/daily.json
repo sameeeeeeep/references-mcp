@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-15T23:18:43.623Z",
+ "updated": "2026-12-16T14:30:26.167Z",
  "media": {
   "ui": [
+   {
+    "title": "No Mercy Michel",
+    "url": "https://www.awwwards.com/sites/no-mercy-michel",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
+    "note": "You thought we where nice people...",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "G-MOS",
+    "url": "https://www.producthunt.com/products/g-mos",
+    "note": "Create self-updating ad creatives from your product feed",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "image": "https://opengraph.githubassets.com/1/openai/plugins",
+    "by": "★ 621 today",
+    "note": "OpenAI Plugins",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "The Content Architecture",
     "url": "https://www.awwwards.com/sites/the-content-architecture",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Claude Widgets",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Ask Claude for a custom Home Screen widget on your phone",
+    "title": "Paradev Cloud",
+    "url": "https://www.producthunt.com/products/superset-5",
+    "note": "Run your coding agents in cloud workspaces",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 1,689 today",
-    "note": "Autonomous Hacking Agent for Red Team",
+    "title": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "by": "★ 830 today",
+    "note": "A fast, native Microsoft Teams chat client.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,9 +59,9 @@
     "kind": "award"
    },
    {
-    "title": "MailCheap",
-    "url": "https://www.producthunt.com/products/mailcheap-3",
-    "note": "Run your newsletter 83% cheaper than beehiiv",
+    "title": "Opendive",
+    "url": "https://www.producthunt.com/products/opendive-2",
+    "note": "Open-source Skydive alternative for Windows and macOS",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -45,7 +69,7 @@
     "title": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "image": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
-    "by": "★ 3,188 today",
+    "by": "★ 2,126 today",
     "note": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "notarity",
-    "url": "https://www.producthunt.com/products/notarity",
-    "note": "Sign, notarise and apostille documents online",
+    "title": "Sunflower",
+    "url": "https://www.producthunt.com/products/sunflower-3",
+    "note": "A calm inbox that works, for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
-    "by": "★ 671 today",
-    "note": "The agent that grows with you",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Ethiack",
-    "url": "https://www.awwwards.com/sites/ethiack",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad621912bf6a571443881.jpg",
-    "note": "Agentic AI Pentesting. Proven, Continous.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "SciSpace API",
-    "url": "https://www.producthunt.com/products/typeset",
-    "note": "Run a full research agent in your app with one API call",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "horizon-rust/horizon",
-    "url": "https://github.com/horizon-rust/horizon",
-    "image": "https://opengraph.githubassets.com/1/horizon-rust/horizon",
-    "by": "★ 1,215 today",
-    "note": "Minecraft 26.3 rewritten in Rust.",
+    "title": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+    "by": "★ 160 today",
+    "note": "from vibe coding to agentic engineering - practice makes claude perfect",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "No Mercy Michel",
+    "url": "https://www.awwwards.com/sites/no-mercy-michel",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
+    "note": "You thought we where nice people...",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Edge Drop",
+    "url": "https://onepagelove.com/edge-drop",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-edge-drop-1797264471703-desktop.jpg",
+    "note": "Edge Drop is a free, open-source (Apache 2.0) Windows clipboard manager that stores copied items on a shelf for easy pasting and file dragging. Its playful interface resembles a tactile desktop worksp",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "G-MOS",
+    "url": "https://www.producthunt.com/products/g-mos",
+    "note": "Create self-updating ad creatives from your product feed",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "The Content Architecture",
     "url": "https://www.awwwards.com/sites/the-content-architecture",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Claude Widgets",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Ask Claude for a custom Home Screen widget on your phone",
+    "title": "Paradev Cloud",
+    "url": "https://www.producthunt.com/products/superset-5",
+    "note": "Run your coding agents in cloud workspaces",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "MailCheap",
-    "url": "https://www.producthunt.com/products/mailcheap-3",
-    "note": "Run your newsletter 83% cheaper than beehiiv",
+    "title": "Opendive",
+    "url": "https://www.producthunt.com/products/opendive-2",
+    "note": "Open-source Skydive alternative for Windows and macOS",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,57 +186,50 @@
     "kind": "gallery"
    },
    {
-    "title": "notarity",
-    "url": "https://www.producthunt.com/products/notarity",
-    "note": "Sign, notarise and apostille documents online",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Ethiack",
-    "url": "https://www.awwwards.com/sites/ethiack",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad621912bf6a571443881.jpg",
-    "note": "Agentic AI Pentesting. Proven, Continous.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Goalkeeper",
-    "url": "https://onepagelove.com/goalkeeper",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-goalkeeper-c2b7-1796822138623-desktop.jpg",
-    "note": "Goalkeeper is a voice productivity assistant that converts spoken requests into actions across your existing apps. Its design uses large conversational typography, a warm monochrome palette, rounded c",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "SciSpace API",
-    "url": "https://www.producthunt.com/products/typeset",
-    "note": "Run a full research agent in your app with one API call",
+    "title": "Sunflower",
+    "url": "https://www.producthunt.com/products/sunflower-3",
+    "note": "A calm inbox that works, for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Claude Widgets",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Ask Claude for a custom Home Screen widget on your phone",
+    "title": "G-MOS",
+    "url": "https://www.producthunt.com/products/g-mos",
+    "note": "Create self-updating ad creatives from your product feed",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 1,689 today",
-    "note": "Autonomous Hacking Agent for Red Team",
+    "title": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "image": "https://opengraph.githubassets.com/1/openai/plugins",
+    "by": "★ 621 today",
+    "note": "OpenAI Plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "MailCheap",
-    "url": "https://www.producthunt.com/products/mailcheap-3",
-    "note": "Run your newsletter 83% cheaper than beehiiv",
+    "title": "Paradev Cloud",
+    "url": "https://www.producthunt.com/products/superset-5",
+    "note": "Run your coding agents in cloud workspaces",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "by": "★ 830 today",
+    "note": "A fast, native Microsoft Teams chat client.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Opendive",
+    "url": "https://www.producthunt.com/products/opendive-2",
+    "note": "Open-source Skydive alternative for Windows and macOS",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,72 +237,56 @@
     "title": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "image": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
-    "by": "★ 3,188 today",
+    "by": "★ 2,126 today",
     "note": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "notarity",
-    "url": "https://www.producthunt.com/products/notarity",
-    "note": "Sign, notarise and apostille documents online",
+    "title": "Sunflower",
+    "url": "https://www.producthunt.com/products/sunflower-3",
+    "note": "A calm inbox that works, for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
-    "by": "★ 671 today",
-    "note": "The agent that grows with you",
+    "title": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+    "by": "★ 160 today",
+    "note": "from vibe coding to agentic engineering - practice makes claude perfect",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "SciSpace API",
-    "url": "https://www.producthunt.com/products/typeset",
-    "note": "Run a full research agent in your app with one API call",
+    "title": "Gleap 2",
+    "url": "https://www.producthunt.com/products/gleap",
+    "note": "AI agents that turn user support tickets into merged code",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "horizon-rust/horizon",
-    "url": "https://github.com/horizon-rust/horizon",
-    "image": "https://opengraph.githubassets.com/1/horizon-rust/horizon",
-    "by": "★ 1,215 today",
-    "note": "Minecraft 26.3 rewritten in Rust.",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,313 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "tiun Revenue Agent",
-    "url": "https://www.producthunt.com/products/tiun-2",
-    "note": "Ask your AI what's driving your business. Zero setup.",
+    "title": "viewtower.ai",
+    "url": "https://www.producthunt.com/products/viewtower-ai",
+    "note": "Manage and Sync AI Agent Skills across your team and agents.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
-    "by": "★ 2,655 today",
-    "note": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Krisp Voice Isolation API",
-    "url": "https://www.producthunt.com/products/krisp",
-    "note": "Voice Isolation API for Voice AI Agents",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "image": "https://opengraph.githubassets.com/1/obra/superpowers",
-    "by": "★ 589 today",
-    "note": "An agentic skills framework & software development methodology that works.",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 2,615 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -302,6 +302,29 @@
     "kind": "performance"
    },
    {
+    "title": "JERHY",
+    "url": "https://vimeo.com/channels/staffpicks/1245173808",
+    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
+    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
+    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
+    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Introducing Notion Notetaker",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
+    "by": "4M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Achiever",
     "url": "https://vimeo.com/channels/staffpicks/1252521403",
     "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
@@ -310,18 +333,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Classical Form Meets Fantasy Fragrance in HABITACULUM",
-    "url": "https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/HABITACULUM-spec-ad-by-MUBDI-Studio-and-Raise-STASH-MAGAZINE5-1436x1080.jpg",
-    "note": "Anchored by Allen Ginsberg's much-loved classic poem \"Song\", this spot for a fictional fragrance from director Samir Fennane at MUBDI Studio and Russian prodco Raise merges live-action, CG, and AI int",
+    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
+    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "Introducing Notion Notetaker",
-    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
-    "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "3.9M views",
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+    "by": "2.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -334,18 +357,18 @@
     "kind": "gallery"
    },
    {
-    "title": "André Pires Crafts CG Tribute to Japanese Performance Cars",
-    "url": "https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-STASH-MAGAZINE6-1920x798.jpg",
-    "note": "Lisbon-based digital artist André Pires indulges his obsession with the golden age of Japanese performance cars in this atmospheric passion project, a full-CG ode to adrenaline and acceleration called",
+    "title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
+    "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "The Sweetshop director Ole Peters, who co-directed this sleek Porsche film, turns in a much grittier effort here for Toyota GAZOO Racing thru Saatchi & Saatchi Australia with The Gardening Club handli",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
-    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "2M views",
+    "title": "Sony Designer Breaks Down How Every Genre Designs Its Album Covers",
+    "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
+    "image": "https://i.ytimg.com/vi/W-rpbTb05vE/hqdefault.jpg",
+    "by": "59K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -358,34 +381,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Yo Collage! Coat of Arms Layers Up for Creative Cloud Pro",
-    "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-STASH-MAGAZINE5-1080x1080.jpg",
-    "note": "Directors/cofounders Clara Lehmann and Jonathan Lacocque at Coat of Arms whose many styles of storytelling we track here, combine a flurry of techniques into this product promo director's cut for Adob",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Sony Designer Breaks Down How Every Genre Designs Its Album Covers",
-    "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
-    "image": "https://i.ytimg.com/vi/W-rpbTb05vE/hqdefault.jpg",
-    "by": "57K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "SULAIMANI by Vinnie Ann Bose",
-    "url": "https://vimeo.com/channels/staffpicks/1250077978",
-    "image": "https://i.vimeocdn.com/video/2232055909-a7bb8de4d75c9ba8960daa507bb89cb925b7a734588d277077a1c5d4ed8ac960-d_960?region=us",
-    "note": "One evening, Alia and Neena, two young Indian women, dine at Sulaimani, an Indian restaurant in Paris. The meal stirs up buried emotions and &ldquo;unleashes&rdquo;&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "JVG Smokes the Barcelona-Catalunya Grand Prix for Audi",
-    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
-    "note": "Working in collaboration with the the Audi Revolut F1 Team and their agency, founder/CD Javier Vallejo at JVG in Madrid fires up a visceral promo film for the 2026 Barcelona-Catalunya Grand Prix race.",
+    "title": "Classical Form Meets Fantasy Fragrance in HABITACULUM",
+    "url": "https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/HABITACULUM-spec-ad-by-MUBDI-Studio-and-Raise-STASH-MAGAZINE5-1436x1080.jpg",
+    "note": "Anchored by Allen Ginsberg's much-loved classic poem \"Song\", this spot for a fictional fragrance from director Samir Fennane at MUBDI Studio and Russian prodco Raise merges live-action, CG, and AI int",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -400,10 +399,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Classical Form Meets Fantasy Fragrance in HABITACULUM",
-    "url": "https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/HABITACULUM-spec-ad-by-MUBDI-Studio-and-Raise-STASH-MAGAZINE5-1436x1080.jpg",
-    "note": "Anchored by Allen Ginsberg's much-loved classic poem \"Song\", this spot for a fictional fragrance from director Samir Fennane at MUBDI Studio and Russian prodco Raise merges live-action, CG, and AI int",
+    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
+    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
+    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -424,10 +422,10 @@
     "kind": "gallery"
    },
    {
-    "title": "André Pires Crafts CG Tribute to Japanese Performance Cars",
-    "url": "https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-STASH-MAGAZINE6-1920x798.jpg",
-    "note": "Lisbon-based digital artist André Pires indulges his obsession with the golden age of Japanese performance cars in this atmospheric passion project, a full-CG ode to adrenaline and acceleration called",
+    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
+    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -448,10 +446,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Yo Collage! Coat of Arms Layers Up for Creative Cloud Pro",
-    "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-STASH-MAGAZINE5-1080x1080.jpg",
-    "note": "Directors/cofounders Clara Lehmann and Jonathan Lacocque at Coat of Arms whose many styles of storytelling we track here, combine a flurry of techniques into this product promo director's cut for Adob",
+    "title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
+    "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "The Sweetshop director Ole Peters, who co-directed this sleek Porsche film, turns in a much grittier effort here for Toyota GAZOO Racing thru Saatchi & Saatchi Australia with The Gardening Club handli",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -471,10 +469,10 @@
     "kind": "gallery"
    },
    {
-    "title": "JVG Smokes the Barcelona-Catalunya Grand Prix for Audi",
-    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
-    "note": "Working in collaboration with the the Audi Revolut F1 Team and their agency, founder/CD Javier Vallejo at JVG in Madrid fires up a visceral promo film for the 2026 Barcelona-Catalunya Grand Prix race.",
+    "title": "Classical Form Meets Fantasy Fragrance in HABITACULUM",
+    "url": "https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/HABITACULUM-spec-ad-by-MUBDI-Studio-and-Raise-STASH-MAGAZINE5-1436x1080.jpg",
+    "note": "Anchored by Allen Ginsberg's much-loved classic poem \"Song\", this spot for a fictional fragrance from director Samir Fennane at MUBDI Studio and Russian prodco Raise merges live-action, CG, and AI int",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -497,10 +495,10 @@
     "kind": "performance"
    },
    {
-    "title": "Achiever",
-    "url": "https://vimeo.com/channels/staffpicks/1252521403",
-    "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
-    "note": "When Alexa finds she can no longer orgasm due to her new antidepressants prescription, she embarks on a desperate journey to get off by any means possible, only&hellip;",
+    "title": "JERHY",
+    "url": "https://vimeo.com/channels/staffpicks/1245173808",
+    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
+    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -513,10 +511,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Classical Form Meets Fantasy Fragrance in HABITACULUM",
-    "url": "https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/HABITACULUM-spec-ad-by-MUBDI-Studio-and-Raise-STASH-MAGAZINE5-1436x1080.jpg",
-    "note": "Anchored by Allen Ginsberg's much-loved classic poem \"Song\", this spot for a fictional fragrance from director Samir Fennane at MUBDI Studio and Russian prodco Raise merges live-action, CG, and AI int",
+    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
+    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
+    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -524,15 +521,15 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.1M views",
+    "by": "9.2M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Buckskin",
-    "url": "https://vimeo.com/channels/staffpicks/1251136549",
-    "image": "https://i.vimeocdn.com/video/2232819252-db3aaa01785c6133516a3d1ef4eec41526d5565a42ed9ef4d0796fb2d8a967f5-d_960?region=us",
-    "note": "About the Film Carroll B. Williams Jr. was the first African-American to receive a doctorate in forestry and entomology, to be hired by the U.S. Forest Service,&hellip;",
+    "title": "Achiever",
+    "url": "https://vimeo.com/channels/staffpicks/1252521403",
+    "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
+    "note": "When Alexa finds she can no longer orgasm due to her new antidepressants prescription, she embarks on a desperate journey to get off by any means possible, only&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -545,10 +542,10 @@
     "kind": "gallery"
    },
    {
-    "title": "André Pires Crafts CG Tribute to Japanese Performance Cars",
-    "url": "https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-STASH-MAGAZINE6-1920x798.jpg",
-    "note": "Lisbon-based digital artist André Pires indulges his obsession with the golden age of Japanese performance cars in this atmospheric passion project, a full-CG ode to adrenaline and acceleration called",
+    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
+    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -556,15 +553,15 @@
     "title": "Something Is Very Wrong Inside Neptune",
     "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
     "image": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-    "by": "8M views",
+    "by": "8.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Some Kind of Refuge",
-    "url": "https://vimeo.com/channels/staffpicks/1252153244",
-    "image": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_960?region=us",
-    "note": "On the edge of the Mississippi River, a fading outsider community endures through its two oldest residents.  SELECT FESTIVALS &amp; AWARDS Sundance Film Festival&hellip;",
+    "title": "Buckskin",
+    "url": "https://vimeo.com/channels/staffpicks/1251136549",
+    "image": "https://i.vimeocdn.com/video/2232819252-db3aaa01785c6133516a3d1ef4eec41526d5565a42ed9ef4d0796fb2d8a967f5-d_960?region=us",
+    "note": "About the Film Carroll B. Williams Jr. was the first African-American to receive a doctorate in forestry and entomology, to be hired by the U.S. Forest Service,&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -577,15 +574,23 @@
     "kind": "gallery"
    },
    {
-    "title": "Yo Collage! Coat of Arms Layers Up for Creative Cloud Pro",
-    "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-STASH-MAGAZINE5-1080x1080.jpg",
-    "note": "Directors/cofounders Clara Lehmann and Jonathan Lacocque at Coat of Arms whose many styles of storytelling we track here, combine a flurry of techniques into this product promo director's cut for Adob",
+    "title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
+    "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE6-1920x1080.jpg",
+    "note": "The Sweetshop director Ole Peters, who co-directed this sleek Porsche film, turns in a much grittier effort here for Toyota GAZOO Racing thru Saatchi & Saatchi Australia with The Gardening Club handli",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "social": [
+   {
+    "title": "these holiday suits are contagious",
+    "url": "https://www.youtube.com/watch?v=Su9s0YnyV4s",
+    "image": "https://i.ytimg.com/vi/Su9s0YnyV4s/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "no hamburguesa until you do your lesson 🎨: @lleahistired",
     "url": "https://www.youtube.com/watch?v=EtSZa_rhLJ0",
@@ -622,14 +627,6 @@
     "title": "y’all are just pawns in oscar’s game♟️",
     "url": "https://www.youtube.com/watch?v=PMNeGKfC5FM",
     "image": "https://i.ytimg.com/vi/PMNeGKfC5FM/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "chuss chuss chuss",
-    "url": "https://www.youtube.com/watch?v=4JAs1ws2DCA",
-    "image": "https://i.ytimg.com/vi/4JAs1ws2DCA/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -685,8 +682,62 @@
   ],
   "post": [
    {
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "I figured out how to handle cell phones in my classroom",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
     "title": "OpenPilot 1.0",
     "url": "https://blog.comma.ai/openpilot1.0/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "url": "https://news.ycombinator.com/item?id=50908326",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
@@ -697,62 +748,8 @@
     "kind": "performance"
    },
    {
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://news.ycombinator.com/item?id=50906074",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Technical Review at Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "I got hacked and now treat local security with more care",
-    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Simulating iOS and Android",
-    "url": "https://peachsim.com/why",
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -794,7 +791,7 @@
     "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
     "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
     "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "2M views",
+    "by": "2.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -826,7 +823,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "661K views",
+    "by": "665K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
