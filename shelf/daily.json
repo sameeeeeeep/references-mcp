@@ -1,19 +1,11 @@
 {
- "updated": "2026-12-17T09:58:28.313Z",
+ "updated": "2026-12-18T09:44:56.288Z",
  "media": {
   "ui": [
    {
-    "title": "Quynh Folio",
-    "url": "https://www.awwwards.com/sites/quynh-folio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf3da8980d2212791379.png",
-    "note": "The Folio of Quynh Cao, a product & web designer from Vietnam.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Aina Ring",
-    "url": "https://www.producthunt.com/products/dune-4",
-    "note": "AI ring that knows what you need. Control apps, agents, Mac.",
+    "title": "tinytoken",
+    "url": "https://www.producthunt.com/products/tinytoken",
+    "note": "Track AI agent usage & resume chats from your Mac menu bar",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -21,71 +13,31 @@
     "title": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "image": "https://opengraph.githubassets.com/1/openai/plugins",
-    "by": "★ 620 today",
+    "by": "★ 1,248 today",
     "note": "OpenAI Plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "No Mercy Michel",
-    "url": "https://www.awwwards.com/sites/no-mercy-michel",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
-    "note": "You thought we where nice people...",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "LayerPx",
-    "url": "https://www.producthunt.com/products/layer-4",
-    "note": "From messy ideas to a plan tree for solo or team work",
+    "title": "TinySearch",
+    "url": "https://www.producthunt.com/products/tinysearch",
+    "note": "Web search API built for agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "danieldaeschle/rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
-    "by": "★ 825 today",
-    "note": "A fast, native Microsoft Teams chat client.",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,347 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "The Content Architecture",
-    "url": "https://www.awwwards.com/sites/the-content-architecture",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acff65ca13bf505322706.png",
-    "note": "An agent-ready Sanity kit for Next.js and Astro. Six years of client-work decisions, schema to fetch layer to SEO, committed so engineers and their agents skip to the real work.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Mailspring 2.0",
-    "url": "https://www.producthunt.com/products/mailspring",
-    "note": "An email client you can reshape with a sentence",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "image": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
-    "by": "★ 2,118 today",
-    "note": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Yogi Suria — One Thread",
-    "url": "https://www.awwwards.com/sites/yogi-suria-one-thread",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad10ea1e774c731542170.jpg",
-    "note": "Portfolio of design engineer Yogi Suria, told as one scroll-driven 3D story. No cuts: one red thread links six chapters, from deep space to a figure who wakes and takes flight.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Ateve",
-    "url": "https://www.producthunt.com/products/ateve",
-    "note": "Search built for AI Agents for a fraction of the cost of Exa",
+    "title": "Radiq",
+    "url": "https://www.producthunt.com/products/radiq",
+    "note": "Radiq spots the work you repeat and builds the automation",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -93,20 +45,75 @@
     "title": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
-    "by": "★ 753 today",
+    "by": "★ 1,265 today",
     "note": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Aura",
+    "url": "https://www.producthunt.com/products/aura-50",
+    "note": "Pendant that remembers your deliverables and gets them done",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "image": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+    "by": "★ 265 today",
+    "note": "Skills for the Gemini API, SDK and model/agent interactions",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Snap by Brila",
+    "url": "https://www.producthunt.com/products/snap-by-brila",
+    "note": "Build a website from a single video of your business",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "by": "★ 670 today",
+    "note": "A fast, native Microsoft Teams chat client.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "ulpaso",
+    "url": "https://www.producthunt.com/products/ulpaso-2",
+    "note": "Make a song with AI and edit it track by track",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "gofiber/fiber",
+    "url": "https://github.com/gofiber/fiber",
+    "image": "https://opengraph.githubassets.com/1/gofiber/fiber",
+    "by": "★ 385 today",
+    "note": "⚡️ Express inspired web framework written in Go",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
    {
-    "title": "Quynh Folio",
-    "url": "https://www.awwwards.com/sites/quynh-folio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf3da8980d2212791379.png",
-    "note": "The Folio of Quynh Cao, a product & web designer from Vietnam.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
+    "title": "Ofici",
+    "url": "https://onepagelove.com/ofici",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-ofici-c2b7-1797267015021-desktop.jpg",
+    "note": "Ofici uses AI to create social media posts while Boc.Studio reviews each one to match your brand’s tone, colors, and style. Its landing page uses oversized typography and carefully art-directed social",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "tinytoken",
+    "url": "https://www.producthunt.com/products/tinytoken",
+    "note": "Track AI agent usage & resume chats from your Mac menu bar",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
    },
    {
     "title": "Edge Drop",
@@ -117,19 +124,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Aina Ring",
-    "url": "https://www.producthunt.com/products/dune-4",
-    "note": "AI ring that knows what you need. Control apps, agents, Mac.",
+    "title": "TinySearch",
+    "url": "https://www.producthunt.com/products/tinysearch",
+    "note": "Web search API built for agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "No Mercy Michel",
-    "url": "https://www.awwwards.com/sites/no-mercy-michel",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
-    "note": "You thought we where nice people...",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Aveen",
@@ -140,19 +139,11 @@
     "kind": "gallery"
    },
    {
-    "title": "LayerPx",
-    "url": "https://www.producthunt.com/products/layer-4",
-    "note": "From messy ideas to a plan tree for solo or team work",
+    "title": "Radiq",
+    "url": "https://www.producthunt.com/products/radiq",
+    "note": "Radiq spots the work you repeat and builds the automation",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "The Content Architecture",
-    "url": "https://www.awwwards.com/sites/the-content-architecture",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acff65ca13bf505322706.png",
-    "note": "An agent-ready Sanity kit for Next.js and Astro. Six years of client-work decisions, schema to fetch layer to SEO, committed so engineers and their agents skip to the real work.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Sybiosme",
@@ -163,19 +154,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Mailspring 2.0",
-    "url": "https://www.producthunt.com/products/mailspring",
-    "note": "An email client you can reshape with a sentence",
+    "title": "Aura",
+    "url": "https://www.producthunt.com/products/aura-50",
+    "note": "Pendant that remembers your deliverables and gets them done",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Yogi Suria — One Thread",
-    "url": "https://www.awwwards.com/sites/yogi-suria-one-thread",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad10ea1e774c731542170.jpg",
-    "note": "Portfolio of design engineer Yogi Suria, told as one scroll-driven 3D story. No cuts: one red thread links six chapters, from deep space to a figure who wakes and takes flight.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "premotio",
@@ -186,18 +169,33 @@
     "kind": "gallery"
    },
    {
-    "title": "Ateve",
-    "url": "https://www.producthunt.com/products/ateve",
-    "note": "Search built for AI Agents for a fraction of the cost of Exa",
+    "title": "Snap by Brila",
+    "url": "https://www.producthunt.com/products/snap-by-brila",
+    "note": "Build a website from a single video of your business",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Goalkeeper",
+    "url": "https://onepagelove.com/goalkeeper",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-goalkeeper-c2b7-1796822138623-desktop.jpg",
+    "note": "Goalkeeper is a voice productivity assistant that converts spoken requests into actions across your existing apps. Its design uses large conversational typography, a warm monochrome palette, rounded c",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "ulpaso",
+    "url": "https://www.producthunt.com/products/ulpaso-2",
+    "note": "Make a song with AI and edit it track by track",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Aina Ring",
-    "url": "https://www.producthunt.com/products/dune-4",
-    "note": "AI ring that knows what you need. Control apps, agents, Mac.",
+    "title": "tinytoken",
+    "url": "https://www.producthunt.com/products/tinytoken",
+    "note": "Track AI agent usage & resume chats from your Mac menu bar",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,63 +203,15 @@
     "title": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "image": "https://opengraph.githubassets.com/1/openai/plugins",
-    "by": "★ 620 today",
+    "by": "★ 1,248 today",
     "note": "OpenAI Plugins",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "LayerPx",
-    "url": "https://www.producthunt.com/products/layer-4",
-    "note": "From messy ideas to a plan tree for solo or team work",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "danieldaeschle/rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
-    "by": "★ 825 today",
-    "note": "A fast, native Microsoft Teams chat client.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Mailspring 2.0",
-    "url": "https://www.producthunt.com/products/mailspring",
-    "note": "An email client you can reshape with a sentence",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "image": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
-    "by": "★ 2,118 today",
-    "note": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Ateve",
-    "url": "https://www.producthunt.com/products/ateve",
-    "note": "Search built for AI Agents for a fraction of the cost of Exa",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
-    "by": "★ 753 today",
-    "note": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Gemini Decision 2",
-    "url": "https://www.producthunt.com/products/gemini-decision-2",
-    "note": "Faster multimodal decisions, tied #1 on AA Decision Index",
+    "title": "TinySearch",
+    "url": "https://www.producthunt.com/products/tinysearch",
+    "note": "Web search API built for agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,24 +219,72 @@
     "title": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,313 today",
+    "by": "★ 1,347 today",
     "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Hermes Mobile",
-    "url": "https://www.producthunt.com/products/hermes-4",
-    "note": "The official Hermes Agent app for iOS and Android",
+    "title": "Radiq",
+    "url": "https://www.producthunt.com/products/radiq",
+    "note": "Radiq spots the work you repeat and builds the automation",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 2,614 today",
-    "note": "Autonomous Hacking Agent for Red Team",
+    "title": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+    "by": "★ 1,265 today",
+    "note": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Aura",
+    "url": "https://www.producthunt.com/products/aura-50",
+    "note": "Pendant that remembers your deliverables and gets them done",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "image": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+    "by": "★ 265 today",
+    "note": "Skills for the Gemini API, SDK and model/agent interactions",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Snap by Brila",
+    "url": "https://www.producthunt.com/products/snap-by-brila",
+    "note": "Build a website from a single video of your business",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "by": "★ 670 today",
+    "note": "A fast, native Microsoft Teams chat client.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "ulpaso",
+    "url": "https://www.producthunt.com/products/ulpaso-2",
+    "note": "Make a song with AI and edit it track by track",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "gofiber/fiber",
+    "url": "https://github.com/gofiber/fiber",
+    "image": "https://opengraph.githubassets.com/1/gofiber/fiber",
+    "by": "★ 385 today",
+    "note": "⚡️ Express inspired web framework written in Go",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,7 +295,31 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "4.2M views",
+    "by": "4.4M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Round And Round",
+    "url": "https://vimeo.com/channels/staffpicks/1231490967",
+    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
+    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
+    "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
+    "note": "Just when you thought AI was taking over, MJZ director Nick Ball enlists Untold Studios, an army of VFX artists, and practical creature FX studio Animated Extras to wrangle a family of bears for UK su",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+    "by": "3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -310,18 +332,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
-    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
+    "title": "Nexus Studios Signs Mixed-Medium Director Kapi Kurtaran",
+    "url": "https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/",
+    "note": "From the release: Nexus Studios welcomes mixed-medium director Kapi Kurtaran to its commercial roster. The exciting director and animator has made a name for himself through his crafted, tactile aesth",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
-    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "2.6M views",
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+    "by": "64K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -334,17 +355,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
-    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
-    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
+    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
+    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "Sony Designer Breaks Down How Every Genre Designs Its Album Covers",
-    "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
-    "image": "https://i.ytimg.com/vi/W-rpbTb05vE/hqdefault.jpg",
-    "by": "62K views",
+    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
+    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
+    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
+    "by": "40K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -357,34 +379,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
-    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Sneaky Sasquatch: Now play with friends",
-    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
-    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "43K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Some Kind of Refuge",
-    "url": "https://vimeo.com/channels/staffpicks/1252153244",
-    "image": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_960?region=us",
-    "note": "On the edge of the Mississippi River, a fading outsider community endures through its two oldest residents.  SELECT FESTIVALS &amp; AWARDS Sundance Film Festival&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
-    "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "The Sweetshop director Ole Peters, who co-directed this sleek Porsche film, turns in a much grittier effort here for Toyota GAZOO Racing thru Saatchi & Saatchi Australia with The Gardening Club handli",
+    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
+    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
+    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -399,10 +396,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
-    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
+    "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
+    "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
+    "note": "Just when you thought AI was taking over, MJZ director Nick Ball enlists Untold Studios, an army of VFX artists, and practical creature FX studio Animated Extras to wrangle a family of bears for UK su",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -422,9 +419,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
-    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
-    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
+    "title": "Nexus Studios Signs Mixed-Medium Director Kapi Kurtaran",
+    "url": "https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/",
+    "note": "From the release: Nexus Studios welcomes mixed-medium director Kapi Kurtaran to its commercial roster. The exciting director and animator has made a name for himself through his crafted, tactile aesth",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -445,10 +442,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
-    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
+    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
+    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -469,10 +466,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
-    "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "The Sweetshop director Ole Peters, who co-directed this sleek Porsche film, turns in a much grittier effort here for Toyota GAZOO Racing thru Saatchi & Saatchi Australia with The Gardening Club handli",
+    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
+    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
+    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -490,15 +486,15 @@
     "title": "This AI Company Has No Shame",
     "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
     "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "10M views",
+    "by": "11M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "JERHY",
-    "url": "https://vimeo.com/channels/staffpicks/1245173808",
-    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
-    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
+    "title": "Round And Round",
+    "url": "https://vimeo.com/channels/staffpicks/1231490967",
+    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
+    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -511,10 +507,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
-    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
+    "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
+    "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
+    "note": "Just when you thought AI was taking over, MJZ director Nick Ball enlists Untold Studios, an army of VFX artists, and practical creature FX studio Animated Extras to wrangle a family of bears for UK su",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -527,10 +523,10 @@
     "kind": "performance"
    },
    {
-    "title": "Achiever",
-    "url": "https://vimeo.com/channels/staffpicks/1252521403",
-    "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
-    "note": "When Alexa finds she can no longer orgasm due to her new antidepressants prescription, she embarks on a desperate journey to get off by any means possible, only&hellip;",
+    "title": "JERHY",
+    "url": "https://vimeo.com/channels/staffpicks/1245173808",
+    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
+    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -542,9 +538,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Lux Aeterna Appoints Olly Hagar Compositing Supervisor",
-    "url": "https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/",
-    "note": "From the release: Award-winning visual effects studio Lux Aeterna has appointed Olly Hagar as Compositing Supervisor, bringing over 15 years of high-end visual effects experience to its creative team ",
+    "title": "Nexus Studios Signs Mixed-Medium Director Kapi Kurtaran",
+    "url": "https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/",
+    "note": "From the release: Nexus Studios welcomes mixed-medium director Kapi Kurtaran to its commercial roster. The exciting director and animator has made a name for himself through his crafted, tactile aesth",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -552,15 +548,15 @@
     "title": "Something Is Very Wrong Inside Neptune",
     "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
     "image": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-    "by": "8.2M views",
+    "by": "8.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Buckskin",
-    "url": "https://vimeo.com/channels/staffpicks/1251136549",
-    "image": "https://i.vimeocdn.com/video/2232819252-db3aaa01785c6133516a3d1ef4eec41526d5565a42ed9ef4d0796fb2d8a967f5-d_960?region=us",
-    "note": "About the Film Carroll B. Williams Jr. was the first African-American to receive a doctorate in forestry and entomology, to be hired by the U.S. Forest Service,&hellip;",
+    "title": "Achiever",
+    "url": "https://vimeo.com/channels/staffpicks/1252521403",
+    "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
+    "note": "When Alexa finds she can no longer orgasm due to her new antidepressants prescription, she embarks on a desperate journey to get off by any means possible, only&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -573,15 +569,23 @@
     "kind": "gallery"
    },
    {
-    "title": "Here’s How the Framestore Crew Spared a Thought for Santa",
-    "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "The 2026 Framestore festive film, directed by ECD Ric Comline, delivers a clever character study of Santa Claus plus a peek into the studio's bespoke CG/AI pipeline with a detailed and insightful BTS ",
+    "title": "Watch Media.Work’s Latest Motion Research, “Windborne”",
+    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "The arrival of a new CG experiment from the crew at Motion.Work (e.g. here and here) is always an exciting occasion for serious motion fans and this film (the studio's eighth), full of digital visual ",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "social": [
+   {
+    "title": "i can fix your taste in men and your spanish 😏",
+    "url": "https://www.youtube.com/watch?v=JLpKm-ymmrI",
+    "image": "https://i.ytimg.com/vi/JLpKm-ymmrI/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "did you win your 50/50??",
     "url": "https://www.youtube.com/watch?v=_Z8OLTTpFNE",
@@ -618,14 +622,6 @@
     "title": "it’s tiiiiime to get new avatar suits",
     "url": "https://www.youtube.com/watch?v=IXH9NqWWh1A",
     "image": "https://i.ytimg.com/vi/IXH9NqWWh1A/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "i think eddy is missing las calles rn",
-    "url": "https://www.youtube.com/watch?v=RWTnAVppldc",
-    "image": "https://i.ytimg.com/vi/RWTnAVppldc/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -681,79 +677,95 @@
   ],
   "post": [
    {
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Bill C-22's passage is a generational mistake",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Reflections on xkcd's “Internet Friends”",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Unshredding the Epstein Files",
+    "url": "https://thijs.net/posts/epstein-files-unshredded",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Google Search now forcing login after 30 results",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
     "title": "Linux privilege escalation on every kernel from v4.20",
     "url": "https://seclists.org/oss-sec/2026/q4/1214",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "url": "https://news.ycombinator.com/item?id=50927980",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Windscribe Is Leaving Canada",
-    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Own Your Phone",
-    "url": "https://www.ownyourphone.org/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "The end of Anna's Archive",
-    "url": "https://annas-archive.gl/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Internet Friends",
-    "url": "https://xkcd.com/3338/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "AI undermines decades of research on effective problem solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
   ],
   "ad": [
+   {
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+    "by": "3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "The Bag",
+    "url": "https://www.adsoftheworld.com/campaigns/the-bag-75ba2f3a-bd2f-41e4-b744-48553de36b2e",
+    "image": "https://image.adsoftheworld.com/1wbcur5bloxxay4fi2xnqx2jff1s",
+    "by": "Wong",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
    {
     "title": "2026 Wrapped: Breaking News | UK & Ireland",
     "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
@@ -771,10 +783,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
-    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-    "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "2.6M views",
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "679K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -787,10 +799,10 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "671K views",
+    "title": "Caitlin 1 | Behind the Design | Nike",
+    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
+    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
+    "by": "316K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -803,10 +815,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Caitlin 1 | Behind the Design | Nike",
-    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
-    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
-    "by": "316K views",
+    "title": "2026 Wrapped: The Great Reveal",
+    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
+    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "by": "283K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -819,26 +831,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: The Great Reveal",
-    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
-    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "282K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Viña del Mar Christmas",
-    "url": "https://www.adsoftheworld.com/campaigns/vina-del-mar-christmas",
-    "image": "https://image.adsoftheworld.com/6imedbvfwrl5ujibc5pl1ftobqy4",
-    "by": "Mall Marina",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "123K views",
+    "by": "125K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
