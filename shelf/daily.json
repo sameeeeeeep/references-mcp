@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T09:20:24.322Z",
+ "updated": "2026-12-20T09:29:11.399Z",
  "media": {
   "ui": [
+   {
+    "title": "Baseline Studio",
+    "url": "https://www.awwwards.com/sites/baseline-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ada1ce6bb27d476961761.png",
+    "note": "A studio site built on one idea: people decide what level you’re at before they understand what you do. Brand identity systems, designed and built in-house.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "ZizkaDB",
+    "url": "https://www.producthunt.com/products/zizka-ai",
+    "note": "Open-source compliance database for AI agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "image": "https://opengraph.githubassets.com/1/google/GNM",
+    "by": "★ 351 today",
+    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Dwell | A new way home",
     "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "ABBYY FineParser",
-    "url": "https://www.producthunt.com/products/abbyy-fineparser",
-    "note": "Self-hosted document parsing that cuts LLM tokens by 40%",
+    "title": "FolderKlick",
+    "url": "https://www.producthunt.com/products/folderklick",
+    "note": "Click a Finder window and your save dialog jumps there",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,243 today",
-    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "title": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+    "by": "★ 1,319 today",
+    "note": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Agentrail",
-    "url": "https://www.producthunt.com/products/agentrail-2",
-    "note": "Analytics, Evals & Gateway for AI Agent Users",
+    "title": "Fish Audio Realtime1-Mini",
+    "url": "https://www.producthunt.com/products/fish-speech",
+    "note": "Open-weight full-duplex voice agent with 77 ms latency",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-    "by": "★ 677 today",
-    "note": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "title": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+    "by": "★ 91 today",
+    "note": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "DeepSeek-V4.1-Flash-1214",
-    "url": "https://www.producthunt.com/products/deepseek",
-    "note": "Open-weight 1M-context model with parallel tool execution",
+    "title": "Morgen MCP",
+    "url": "https://www.producthunt.com/products/morgen",
+    "note": "Plan your day by asking Claude or ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "image": "https://opengraph.githubassets.com/1/openai/plugins",
-    "by": "★ 1,136 today",
-    "note": "OpenAI Plugins",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "No Mercy Michel",
-    "url": "https://www.awwwards.com/sites/no-mercy-michel",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
-    "note": "You thought we where nice people...",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Perplexity for Engineering",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "The coding agent that switches models mid-task",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "php/php-src",
-    "url": "https://github.com/php/php-src",
-    "image": "https://opengraph.githubassets.com/1/php/php-src",
-    "by": "★ 24 today",
-    "note": "The PHP Interpreter",
+    "title": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "image": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+    "by": "★ 21 today",
+    "note": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. ",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Baseline Studio",
+    "url": "https://www.awwwards.com/sites/baseline-studio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ada1ce6bb27d476961761.png",
+    "note": "A studio site built on one idea: people decide what level you’re at before they understand what you do. Brand identity systems, designed and built in-house.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Texthyper",
+    "url": "https://onepagelove.com/texthyper",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-texthyper-c2b7-1797518442639-desktop.jpg",
+    "note": "Texthyper lets users save articles, highlight key ideas, and share them with AI assistants like Claude and ChatGPT. Its landing page combines a vivid yellow palette, strong black outlines and clean, b",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "ZizkaDB",
+    "url": "https://www.producthunt.com/products/zizka-ai",
+    "note": "Open-source compliance database for AI agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Dwell | A new way home",
     "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "ABBYY FineParser",
-    "url": "https://www.producthunt.com/products/abbyy-fineparser",
-    "note": "Self-hosted document parsing that cuts LLM tokens by 40%",
+    "title": "FolderKlick",
+    "url": "https://www.producthunt.com/products/folderklick",
+    "note": "Click a Finder window and your save dialog jumps there",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Agentrail",
-    "url": "https://www.producthunt.com/products/agentrail-2",
-    "note": "Analytics, Evals & Gateway for AI Agent Users",
+    "title": "Fish Audio Realtime1-Mini",
+    "url": "https://www.producthunt.com/products/fish-speech",
+    "note": "Open-weight full-duplex voice agent with 77 ms latency",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,57 +186,34 @@
     "kind": "gallery"
    },
    {
-    "title": "DeepSeek-V4.1-Flash-1214",
-    "url": "https://www.producthunt.com/products/deepseek",
-    "note": "Open-weight 1M-context model with parallel tool execution",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "No Mercy Michel",
-    "url": "https://www.awwwards.com/sites/no-mercy-michel",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad9d61a88793895583115.jpg",
-    "note": "You thought we where nice people...",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Aveen",
-    "url": "https://onepagelove.com/aveen",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-aveen-1797254221349-desktop.jpg",
-    "note": "Aveen designs and develops distinctive landing pages and marketing websites, combining custom Figma design with production-ready frontend development. Its immersive blue introduction uses translucent ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Perplexity for Engineering",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "The coding agent that switches models mid-task",
+    "title": "Morgen MCP",
+    "url": "https://www.producthunt.com/products/morgen",
+    "note": "Plan your day by asking Claude or ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "ABBYY FineParser",
-    "url": "https://www.producthunt.com/products/abbyy-fineparser",
-    "note": "Self-hosted document parsing that cuts LLM tokens by 40%",
+    "title": "ZizkaDB",
+    "url": "https://www.producthunt.com/products/zizka-ai",
+    "note": "Open-source compliance database for AI agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,243 today",
-    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "title": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "image": "https://opengraph.githubassets.com/1/google/GNM",
+    "by": "★ 351 today",
+    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Agentrail",
-    "url": "https://www.producthunt.com/products/agentrail-2",
-    "note": "Analytics, Evals & Gateway for AI Agent Users",
+    "title": "FolderKlick",
+    "url": "https://www.producthunt.com/products/folderklick",
+    "note": "Click a Finder window and your save dialog jumps there",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,63 +221,63 @@
     "title": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-    "by": "★ 677 today",
+    "by": "★ 1,319 today",
     "note": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "DeepSeek-V4.1-Flash-1214",
-    "url": "https://www.producthunt.com/products/deepseek",
-    "note": "Open-weight 1M-context model with parallel tool execution",
+    "title": "Fish Audio Realtime1-Mini",
+    "url": "https://www.producthunt.com/products/fish-speech",
+    "note": "Open-weight full-duplex voice agent with 77 ms latency",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "image": "https://opengraph.githubassets.com/1/openai/plugins",
-    "by": "★ 1,136 today",
-    "note": "OpenAI Plugins",
+    "title": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+    "by": "★ 91 today",
+    "note": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Perplexity for Engineering",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "The coding agent that switches models mid-task",
+    "title": "Morgen MCP",
+    "url": "https://www.producthunt.com/products/morgen",
+    "note": "Plan your day by asking Claude or ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "php/php-src",
-    "url": "https://github.com/php/php-src",
-    "image": "https://opengraph.githubassets.com/1/php/php-src",
-    "by": "★ 24 today",
-    "note": "The PHP Interpreter",
+    "title": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "image": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+    "by": "★ 21 today",
+    "note": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. ",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Muse Realtime Voice",
-    "url": "https://www.producthunt.com/products/meta-ai",
-    "note": "Meta's real-time voice model with 200+ preset voices",
+    "title": "Aureum",
+    "url": "https://www.producthunt.com/products/aureum-3",
+    "note": "Talk to satellites. Track what’s really happening on Earth.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google-gemini/gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "image": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
-    "by": "★ 718 today",
-    "note": "Skills for the Gemini API, SDK and model/agent interactions",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,170 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "ElevenLabs Voice Changer v2",
-    "url": "https://www.producthunt.com/products/elevenlabs",
-    "note": "Swap your voice but keep your emotion and timing",
+    "title": "Circul",
+    "url": "https://www.producthunt.com/products/circul",
+    "note": "Garbage collection days for 1,600+ cities in Japan",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +285,7 @@
     "title": "commaai/openpilot",
     "url": "https://github.com/commaai/openpilot",
     "image": "https://opengraph.githubassets.com/1/commaai/openpilot",
-    "by": "★ 719 today",
+    "by": "★ 382 today",
     "note": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -297,7 +297,7 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "4.6M views",
+    "by": "4.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -321,7 +321,7 @@
     "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
     "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
     "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "3.4M views",
+    "by": "3.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -345,7 +345,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "75K views",
+    "by": "82K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -368,7 +368,7 @@
     "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
     "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
     "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "42K views",
+    "by": "43K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -522,7 +522,7 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.2M views",
+    "by": "9.3M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -550,10 +550,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Something Is Very Wrong Inside Neptune",
-    "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
-    "image": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-    "by": "8.3M views",
+    "title": "The Most Terrifying Virus on Earth",
+    "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+    "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+    "by": "8.5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -681,74 +681,74 @@
   ],
   "post": [
    {
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "The wastefulness of tech",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+    "url": "https://opendingo.com/research/2026-11-popular-websites",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
     "title": "Expanding our safeguards on AI research",
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "GTA VI Now Playable at 30 FPS on Linux",
-    "url": "https://portwatch-vi.xyz/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Muse Glimmer 1.5",
-    "url": "https://dev.meta.ai/models/muse-glimmer",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "New versions of CockroachDB are going to be closed source",
-    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "url": "https://project-elyx.github.io/ATor/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Anthropic's Rattle Language",
-    "url": "https://github.com/anthropics/rattle",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "GPT‑Live‑1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Long Live Anna's Archive",
-    "url": "https://murugappan.com/long-live-annas-archive/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Ask HN: Should HN have its own /meet page?",
-    "url": "https://news.ycombinator.com/item?id=50950472",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -758,7 +758,7 @@
     "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
     "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
     "image": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
-    "by": "3.4M views",
+    "by": "3.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -774,7 +774,7 @@
     "title": "2026 Wrapped: Breaking News | UK & Ireland",
     "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
     "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "2.7M views",
+    "by": "2.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -790,7 +790,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "687K views",
+    "by": "695K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -822,7 +822,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "285K views",
+    "by": "286K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -838,7 +838,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "127K views",
+    "by": "129K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -846,7 +846,7 @@
     "title": "Why We Redesigned Our Sikh Character",
     "url": "https://www.youtube.com/watch?v=o28neCIiS6k",
     "image": "https://i.ytimg.com/vi/o28neCIiS6k/hqdefault.jpg",
-    "by": "117K views",
+    "by": "118K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
