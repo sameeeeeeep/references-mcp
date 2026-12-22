@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T10:44:45.471Z",
+ "updated": "2026-12-22T10:23:11.071Z",
  "media": {
   "ui": [
+   {
+    "title": "Loopsii",
+    "url": "https://www.awwwards.com/sites/loopsii",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
+    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "ox",
+    "url": "https://www.producthunt.com/products/ox",
+    "note": "Text a bug, get a pull request",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+    "by": "★ 3,282 today",
+    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Autopilot",
     "url": "https://www.awwwards.com/sites/autopilot",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Descript Expand Frame & Erase",
-    "url": "https://www.producthunt.com/products/descript",
-    "note": "Reframe videos and remove objects without a reshoot",
+    "title": "Claude Opus 5.6",
+    "url": "https://www.producthunt.com/products/claude-opus-5-6",
+    "note": "Anthropic's new model for coding, design and 3D builds",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-    "by": "★ 613 today",
-    "note": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "title": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "image": "https://opengraph.githubassets.com/1/google/GNM",
+    "by": "★ 1,839 today",
+    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Lomra",
-    "url": "https://www.producthunt.com/products/lomra",
-    "note": "Local-first AI canvas for image, video, and 3D workflows",
+    "title": "Suno Studio 2.1",
+    "url": "https://www.producthunt.com/products/suno",
+    "note": "More control over video, vocals, and tools.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-    "by": "★ 1,369 today",
-    "note": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "title": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
+    "by": "★ 396 today",
+    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "A1152 Mouse Performance",
-    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-    "note": "Bring your 20-year-old wired Apple Mouse up to speed",
+    "title": "GPT-Ada",
+    "url": "https://www.producthunt.com/products/gpt-ada",
+    "note": "OpenAI's new frontier model for chips, code and robots",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 1,240 today",
-    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "booleanSequence",
-    "url": "https://www.awwwards.com/sites/booleansequence",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ade40d347328195862991.jpg",
-    "note": "booleanSequence is the web home of a generative installation built on two values and nothing else: three alphabets, one rule, a modern yin and yang rendered live in the browser.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Readwise Books",
-    "url": "https://www.producthunt.com/products/readwise",
-    "note": "Buy, read, and track all your books in one beautiful place",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "openhackai/OpenHack",
-    "url": "https://github.com/openhackai/OpenHack",
-    "image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
-    "by": "★ 511 today",
-    "note": "The #1 Open Source Pentest Harness",
+    "title": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+    "by": "★ 341 today",
+    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Loopsii",
+    "url": "https://www.awwwards.com/sites/loopsii",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
+    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Ryodgie Barnatia",
+    "url": "https://onepagelove.com/ryodgie-barnatia",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/Ryodgie-barnatia-portfolio-preview.png",
+    "note": "Ryodgie Barnatia’s portfolio showcases brand identities, editorial concepts, custom websites and e-commerce work. The design combines a restrained black interface with generous spacing, structured gri",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "ox",
+    "url": "https://www.producthunt.com/products/ox",
+    "note": "Text a bug, get a pull request",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Autopilot",
     "url": "https://www.awwwards.com/sites/autopilot",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Descript Expand Frame & Erase",
-    "url": "https://www.producthunt.com/products/descript",
-    "note": "Reframe videos and remove objects without a reshoot",
+    "title": "Claude Opus 5.6",
+    "url": "https://www.producthunt.com/products/claude-opus-5-6",
+    "note": "Anthropic's new model for coding, design and 3D builds",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Lomra",
-    "url": "https://www.producthunt.com/products/lomra",
-    "note": "Local-first AI canvas for image, video, and 3D workflows",
+    "title": "Suno Studio 2.1",
+    "url": "https://www.producthunt.com/products/suno",
+    "note": "More control over video, vocals, and tools.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,73 +186,34 @@
     "kind": "gallery"
    },
    {
-    "title": "A1152 Mouse Performance",
-    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-    "note": "Bring your 20-year-old wired Apple Mouse up to speed",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "booleanSequence",
-    "url": "https://www.awwwards.com/sites/booleansequence",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ade40d347328195862991.jpg",
-    "note": "booleanSequence is the web home of a generative installation built on two values and nothing else: three alphabets, one rule, a modern yin and yang rendered live in the browser.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Ofici",
-    "url": "https://onepagelove.com/ofici",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-ofici-c2b7-1797267015021-desktop.jpg",
-    "note": "Ofici uses AI to create social media posts while Boc.Studio reviews each one to match your brand’s tone, colors, and style. Its landing page uses oversized typography and carefully art-directed social",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Readwise Books",
-    "url": "https://www.producthunt.com/products/readwise",
-    "note": "Buy, read, and track all your books in one beautiful place",
+    "title": "GPT-Ada",
+    "url": "https://www.producthunt.com/products/gpt-ada",
+    "note": "OpenAI's new frontier model for chips, code and robots",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Descript Expand Frame & Erase",
-    "url": "https://www.producthunt.com/products/descript",
-    "note": "Reframe videos and remove objects without a reshoot",
+    "title": "ox",
+    "url": "https://www.producthunt.com/products/ox",
+    "note": "Text a bug, get a pull request",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-    "by": "★ 613 today",
-    "note": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "title": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+    "by": "★ 3,282 today",
+    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Lomra",
-    "url": "https://www.producthunt.com/products/lomra",
-    "note": "Local-first AI canvas for image, video, and 3D workflows",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-    "by": "★ 1,369 today",
-    "note": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "A1152 Mouse Performance",
-    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-    "note": "Bring your 20-year-old wired Apple Mouse up to speed",
+    "title": "Claude Opus 5.6",
+    "url": "https://www.producthunt.com/products/claude-opus-5-6",
+    "note": "Anthropic's new model for coding, design and 3D builds",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,56 +221,72 @@
     "title": "google/GNM",
     "url": "https://github.com/google/GNM",
     "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 1,240 today",
+    "by": "★ 1,839 today",
     "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Readwise Books",
-    "url": "https://www.producthunt.com/products/readwise",
-    "note": "Buy, read, and track all your books in one beautiful place",
+    "title": "Suno Studio 2.1",
+    "url": "https://www.producthunt.com/products/suno",
+    "note": "More control over video, vocals, and tools.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "openhackai/OpenHack",
-    "url": "https://github.com/openhackai/OpenHack",
-    "image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
-    "by": "★ 511 today",
-    "note": "The #1 Open Source Pentest Harness",
+    "title": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
+    "by": "★ 396 today",
+    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Cape",
-    "url": "https://www.producthunt.com/products/cape-2",
-    "note": "Visual canvas for agents + humans to design together",
+    "title": "GPT-Ada",
+    "url": "https://www.producthunt.com/products/gpt-ada",
+    "note": "OpenAI's new frontier model for chips, code and robots",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "image": "https://opengraph.githubassets.com/1/debpalash/VoiceStudio",
-    "by": "★ 659 today",
-    "note": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "title": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+    "by": "★ 341 today",
+    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "WhatsUp",
-    "url": "https://www.producthunt.com/products/whatsup",
-    "note": "Find the AI agent making your Mac run hot",
+    "title": "T3 Air",
+    "url": "https://www.producthunt.com/products/t3-air",
+    "note": "Free cloud agents for T3 Code",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
-    "by": "★ 533 today",
-    "note": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "title": "google/skills",
+    "url": "https://github.com/google/skills",
+    "image": "https://opengraph.githubassets.com/1/google/skills",
+    "by": "★ 109 today",
+    "note": "Agent Skills for Google products and technologies",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Flytrap",
+    "url": "https://www.producthunt.com/products/flytrap-2",
+    "note": "The open-source firewall for AI hacking agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+    "by": "★ 753 today",
+    "note": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,22 +297,22 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "5.1M views",
+    "by": "5.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Arc'teryx: Yang Xiaohua",
-    "url": "https://vimeo.com/channels/staffpicks/1187494142",
-    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
-    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
+    "title": "Immature",
+    "url": "https://vimeo.com/channels/staffpicks/1256892216",
+    "image": "https://i.vimeocdn.com/video/2240074746-5662ceb09384e040d2d112b7c232848cd8b098a8c818bd765bd739b434e988d3-d_960?region=us",
+    "note": "《Immature》 is an animated documentary that explores the fluidity and complexity of gender identity through bodily imagery.   Director &amp; Animation: Eddy Wu Story&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "1.4 Awards for Global Short Form Films is Open for 2027",
-    "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
-    "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -325,6 +325,29 @@
     "kind": "performance"
    },
    {
+    "title": "Arc'teryx: Yang Xiaohua",
+    "url": "https://vimeo.com/channels/staffpicks/1187494142",
+    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
+    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+    "by": "97K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Round And Round",
     "url": "https://vimeo.com/channels/staffpicks/1231490967",
     "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
@@ -333,34 +356,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Take a Peek at Vallée Duhamel’s New Series THE STRAYS",
-    "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "Directors Julien Vallée and Eve Duhamel just dropped this frenetic and visceral glimpse into at THE STRAYS, a series in development they describe as \"somewhere between a social experiment, a game, and",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Sneaky Sasquatch: Now play with friends",
-    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
-    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "90K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "JERHY",
-    "url": "https://vimeo.com/channels/staffpicks/1245173808",
-    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
-    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Steelworks Hops to it for Oakley’s 2026 Holiday Campaign",
-    "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Kudos the CG crew at Steelworks and Oakley's in-house creative team for injecting the 2026 holidays with stylish work that avoids seasonal cliches while acknowledging that half the world celebrates Ch",
+    "title": "Best of Stash 2026: 3D Style!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
+    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -373,35 +371,33 @@
     "kind": "performance"
    },
    {
-    "title": "Achiever",
-    "url": "https://vimeo.com/channels/staffpicks/1252521403",
-    "image": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_960?region=us",
-    "note": "When Alexa finds she can no longer orgasm due to her new antidepressants prescription, she embarks on a desperate journey to get off by any means possible, only&hellip;",
+    "title": "JERHY",
+    "url": "https://vimeo.com/channels/staffpicks/1245173808",
+    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
+    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
     "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
-    "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
-    "note": "Just when you thought AI was taking over, MJZ director Nick Ball enlists Untold Studios, an army of VFX artists, and practical creature FX studio Animated Extras to wrangle a family of bears for UK su",
-    "source": "STASH",
-    "kind": "gallery"
-   }
-  ],
-  "motion": [
-   {
-    "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp",
-    "note": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand",
-    "source": "Motionographer",
     "kind": "gallery"
    },
    {
     "title": "1.4 Awards for Global Short Form Films is Open for 2027",
     "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
     "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
+    "source": "STASH",
+    "kind": "gallery"
+   }
+  ],
+  "motion": [
+   {
+    "title": "We Built You a Time Machine",
+    "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
+    "note": "A new way to explore twenty years of Motion Design, twenty days of Motion Awards winners, and a little holiday assignment.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -414,17 +410,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Keny Chan | Time",
-    "url": "https://motionographer.com/quickie/keny-chan-time/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg",
+    "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp",
+    "note": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Take a Peek at Vallée Duhamel’s New Series THE STRAYS",
-    "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "Directors Julien Vallée and Eve Duhamel just dropped this frenetic and visceral glimpse into at THE STRAYS, a series in development they describe as \"somewhere between a social experiment, a game, and",
+    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -437,18 +433,16 @@
     "kind": "gallery"
    },
    {
-    "title": "1984 London | Humanity in War",
-    "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg",
-    "note": "For the International Committee of the Red Cross, 1984 London follows a single 3D ribbon through eighty years of war footage.",
+    "title": "Keny Chan | Time",
+    "url": "https://motionographer.com/quickie/keny-chan-time/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Steelworks Hops to it for Oakley’s 2026 Holiday Campaign",
-    "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Kudos the CG crew at Steelworks and Oakley's in-house creative team for injecting the 2026 holidays with stylish work that avoids seasonal cliches while acknowledging that half the world celebrates Ch",
+    "title": "Best of Stash 2026: 3D Style!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
+    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -461,18 +455,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-    "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg",
-    "note": "The cybersecurity company plans to air the winning 30-second AI-generated ad on Big Game Sunday, February 14. Entries close December 30.",
+    "title": "1984 London | Humanity in War",
+    "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg",
+    "note": "For the International Committee of the Red Cross, 1984 London follows a single 3D ribbon through eighty years of war footage.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
-    "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
-    "note": "Just when you thought AI was taking over, MJZ director Nick Ball enlists Untold Studios, an army of VFX artists, and practical creature FX studio Animated Extras to wrangle a family of bears for UK su",
+    "title": "1.4 Awards for Global Short Form Films is Open for 2027",
+    "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
+    "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -495,6 +488,36 @@
     "kind": "performance"
    },
    {
+    "title": "Immature",
+    "url": "https://vimeo.com/channels/staffpicks/1256892216",
+    "image": "https://i.vimeocdn.com/video/2240074746-5662ceb09384e040d2d112b7c232848cd8b098a8c818bd765bd739b434e988d3-d_960?region=us",
+    "note": "《Immature》 is an animated documentary that explores the fluidity and complexity of gender identity through bodily imagery.   Director &amp; Animation: Eddy Wu Story&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "We Built You a Time Machine",
+    "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
+    "note": "A new way to explore twenty years of Motion Design, twenty days of Motion Awards winners, and a little holiday assignment.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+    "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
+    "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
+    "by": "9.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Arc'teryx: Yang Xiaohua",
     "url": "https://vimeo.com/channels/staffpicks/1187494142",
     "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
@@ -511,17 +534,17 @@
     "kind": "gallery"
    },
    {
-    "title": "1.4 Awards for Global Short Form Films is Open for 2027",
-    "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
-    "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
+    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "How I Survived Late-Stage Cancer (A Fun Story)",
-    "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
-    "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.3M views",
+    "title": "The Most Terrifying Virus on Earth",
+    "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+    "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+    "by": "8.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -541,47 +564,22 @@
     "kind": "gallery"
    },
    {
-    "title": "Take a Peek at Vallée Duhamel’s New Series THE STRAYS",
-    "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-STASH-MAGAZINE6-1920x1080.jpg",
-    "note": "Directors Julien Vallée and Eve Duhamel just dropped this frenetic and visceral glimpse into at THE STRAYS, a series in development they describe as \"somewhere between a social experiment, a game, and",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "The Most Terrifying Virus on Earth",
-    "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
-    "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-    "by": "8.7M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "JERHY",
-    "url": "https://vimeo.com/channels/staffpicks/1245173808",
-    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
-    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "1984 London | Humanity in War",
-    "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg",
-    "note": "For the International Committee of the Red Cross, 1984 London follows a single 3D ribbon through eighty years of war footage.",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Steelworks Hops to it for Oakley’s 2026 Holiday Campaign",
-    "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-STASH-MAGAZINE4-1920x1080.jpg",
-    "note": "Kudos the CG crew at Steelworks and Oakley's in-house creative team for injecting the 2026 holidays with stylish work that avoids seasonal cliches while acknowledging that half the world celebrates Ch",
+    "title": "Best of Stash 2026: 3D Style!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
+    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "social": [
+   {
+    "title": "you’ve unlocked my ultimate form😍song by: @thatbaldgirl00 on IG 🎨: @pandaToonzChannel",
+    "url": "https://www.youtube.com/watch?v=JfBEr11YdpE",
+    "image": "https://i.ytimg.com/vi/JfBEr11YdpE/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "Duo got the memo ⚡ Unlock your Pikachu suit in Duolingo and head to Pokémon GO!",
     "url": "https://www.youtube.com/watch?v=d9yE2Fphz7A",
@@ -623,9 +621,9 @@
     "kind": "performance"
    },
    {
-    "title": "no hamburguesa until you do your lesson 🎨: @lleahistired",
-    "url": "https://www.youtube.com/watch?v=EtSZa_rhLJ0",
-    "image": "https://i.ytimg.com/vi/EtSZa_rhLJ0/hqdefault.jpg",
+    "title": "R&B fans, it’s your time to shine ✨",
+    "url": "https://www.youtube.com/watch?v=jsa3eyprHaw",
+    "image": "https://i.ytimg.com/vi/jsa3eyprHaw/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -669,86 +667,78 @@
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "2026 really showed us that Country music is for everyone 🤝",
-    "url": "https://www.youtube.com/watch?v=FqqPaGVO_Tc",
-    "image": "https://i.ytimg.com/vi/FqqPaGVO_Tc/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "Anthropic designed Rattle to prevent ML research",
-    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Goodbye, Anthropic",
-    "url": "https://verne.sh/goodbye-anthropic/",
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Unexpected goal drift during use of an internal model",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "title": "\"I can't give you that tokenizer\"",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "url": "https://www.jonat.li/writing/share-your-traces",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "3FS: High Performance Distributed Filesystem",
-    "url": "https://github.com/deepseek-ai/3fs",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "It's already too late",
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: What are your predictions for 2027?",
-    "url": "https://news.ycombinator.com/item?id=50977627",
+    "title": "Claude sabotaged latest Strata release?",
+    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
+    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -763,6 +753,22 @@
     "kind": "performance"
    },
    {
+    "title": "We Make the Coffee. You Make It Starbucks",
+    "url": "https://www.adsoftheworld.com/campaigns/we-make-the-coffee-you-make-it-starbucks",
+    "image": "https://aor-images-prod.s3.amazonaws.com/d162356fymvrg7hohg1nshi9s2y2",
+    "by": "Starbucks",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "2026 Wrapped: Breaking News | UK & Ireland",
+    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
+    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
+    "by": "2.9M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Artificial Exuberance",
     "url": "https://www.adsoftheworld.com/campaigns/artificial-exuberance",
     "image": "https://image.adsoftheworld.com/f5fi3dzaaspdkp9bpz6nykhjjfcp",
@@ -771,10 +777,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: Breaking News | UK & Ireland",
-    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
-    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "2.8M views",
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "709K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -787,10 +793,10 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "703K views",
+    "title": "Caitlin 1 | Behind the Design | Nike",
+    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
+    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
+    "by": "317K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -803,10 +809,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Caitlin 1 | Behind the Design | Nike",
-    "url": "https://www.youtube.com/watch?v=628ogczUw6o",
-    "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
-    "by": "317K views",
+    "title": "2026 Wrapped: The Great Reveal",
+    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
+    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "by": "289K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -819,26 +825,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: The Great Reveal",
-    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
-    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "288K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Time to Shine",
-    "url": "https://www.adsoftheworld.com/campaigns/time-to-shine-77e3f942-15a6-4ea5-aa66-3e463b3bf592",
-    "image": "https://image.adsoftheworld.com/qdgmh5oyea7zijfu6dpxqg93j025",
-    "by": "ALDI Australia",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "131K views",
+    "by": "133K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
