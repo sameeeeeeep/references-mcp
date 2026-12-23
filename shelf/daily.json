@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T10:23:11.071Z",
+ "updated": "2026-12-23T10:16:10.989Z",
  "media": {
   "ui": [
+   {
+    "title": "The Aviator",
+    "url": "https://www.awwwards.com/sites/the-aviator",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
+    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Lelu",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "note": "Guardrails for Claude Code, Codex and AI Agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+    "by": "★ 2,518 today",
+    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Loopsii",
     "url": "https://www.awwwards.com/sites/loopsii",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "ox",
-    "url": "https://www.producthunt.com/products/ox",
-    "note": "Text a bug, get a pull request",
+    "title": "Artefakte",
+    "url": "https://www.producthunt.com/products/artefakte",
+    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
-    "by": "★ 3,282 today",
-    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "title": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "image": "https://opengraph.githubassets.com/1/google/GNM",
+    "by": "★ 2,312 today",
+    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Claude Opus 5.6",
-    "url": "https://www.producthunt.com/products/claude-opus-5-6",
-    "note": "Anthropic's new model for coding, design and 3D builds",
+    "title": "TraceX",
+    "url": "https://www.producthunt.com/products/tracex",
+    "note": "Record a bug, get the root cause and the fix",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 1,839 today",
-    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "title": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
+    "by": "★ 568 today",
+    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "Suno Studio 2.1",
-    "url": "https://www.producthunt.com/products/suno",
-    "note": "More control over video, vocals, and tools.",
+    "title": "MusicXML Singer",
+    "url": "https://www.producthunt.com/products/musicxml-singer",
+    "note": "Hear every choir part sung, by you or by your AI agent",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "deepseek-ai/3FS",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
-    "by": "★ 396 today",
-    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Dwell | A new way home",
-    "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6adb1509a5354895397209.jpg",
-    "note": "An accessible, debt-free path to having a home and growing your wealth - no deposit, no mortgage.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "GPT-Ada",
-    "url": "https://www.producthunt.com/products/gpt-ada",
-    "note": "OpenAI's new frontier model for chips, code and robots",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
-    "by": "★ 341 today",
-    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "title": "google/skills",
+    "url": "https://github.com/google/skills",
+    "image": "https://opengraph.githubassets.com/1/google/skills",
+    "by": "★ 117 today",
+    "note": "Agent Skills for Google products and technologies",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "The Aviator",
+    "url": "https://www.awwwards.com/sites/the-aviator",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
+    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Dā Art Lab Identity",
+    "url": "https://onepagelove.com/da-art-lab-identity",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/da-art-lab.png",
+    "note": "Dā Art Lab’s identity page presents its complete brand system through color, typography, motion and sound, with interactive tools for manipulating the logo and creating custom graphics. The design is ",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Lelu",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "note": "Guardrails for Claude Code, Codex and AI Agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Loopsii",
     "url": "https://www.awwwards.com/sites/loopsii",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "ox",
-    "url": "https://www.producthunt.com/products/ox",
-    "note": "Text a bug, get a pull request",
+    "title": "Artefakte",
+    "url": "https://www.producthunt.com/products/artefakte",
+    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Claude Opus 5.6",
-    "url": "https://www.producthunt.com/products/claude-opus-5-6",
-    "note": "Anthropic's new model for coding, design and 3D builds",
+    "title": "TraceX",
+    "url": "https://www.producthunt.com/products/tracex",
+    "note": "Record a bug, get the root cause and the fix",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Suno Studio 2.1",
-    "url": "https://www.producthunt.com/products/suno",
-    "note": "More control over video, vocals, and tools.",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Dwell | A new way home",
-    "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6adb1509a5354895397209.jpg",
-    "note": "An accessible, debt-free path to having a home and growing your wealth - no deposit, no mortgage.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Lio Studio",
-    "url": "https://onepagelove.com/lio-studio",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-lio-studio-1797346162174-desktop.jpg",
-    "note": "Lio Studio is an independent app studio that designs, builds, and operates its own applications. The website uses a full-screen blue environment, a persistent project index, restrained typography and ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "GPT-Ada",
-    "url": "https://www.producthunt.com/products/gpt-ada",
-    "note": "OpenAI's new frontier model for chips, code and robots",
+    "title": "MusicXML Singer",
+    "url": "https://www.producthunt.com/products/musicxml-singer",
+    "note": "Hear every choir part sung, by you or by your AI agent",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "ox",
-    "url": "https://www.producthunt.com/products/ox",
-    "note": "Text a bug, get a pull request",
+    "title": "Lelu",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "note": "Guardrails for Claude Code, Codex and AI Agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +205,15 @@
     "title": "NVIDIA/NOCA",
     "url": "https://github.com/NVIDIA/NOCA",
     "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
-    "by": "★ 3,282 today",
+    "by": "★ 2,518 today",
     "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Claude Opus 5.6",
-    "url": "https://www.producthunt.com/products/claude-opus-5-6",
-    "note": "Anthropic's new model for coding, design and 3D builds",
+    "title": "Artefakte",
+    "url": "https://www.producthunt.com/products/artefakte",
+    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +221,15 @@
     "title": "google/GNM",
     "url": "https://github.com/google/GNM",
     "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 1,839 today",
+    "by": "★ 2,312 today",
     "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Suno Studio 2.1",
-    "url": "https://www.producthunt.com/products/suno",
-    "note": "More control over video, vocals, and tools.",
+    "title": "TraceX",
+    "url": "https://www.producthunt.com/products/tracex",
+    "note": "Record a bug, get the root cause and the fix",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,31 +237,15 @@
     "title": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
-    "by": "★ 396 today",
+    "by": "★ 568 today",
     "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "GPT-Ada",
-    "url": "https://www.producthunt.com/products/gpt-ada",
-    "note": "OpenAI's new frontier model for chips, code and robots",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
-    "by": "★ 341 today",
-    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "T3 Air",
-    "url": "https://www.producthunt.com/products/t3-air",
-    "note": "Free cloud agents for T3 Code",
+    "title": "MusicXML Singer",
+    "url": "https://www.producthunt.com/products/musicxml-singer",
+    "note": "Hear every choir part sung, by you or by your AI agent",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +253,15 @@
     "title": "google/skills",
     "url": "https://github.com/google/skills",
     "image": "https://opengraph.githubassets.com/1/google/skills",
-    "by": "★ 109 today",
+    "by": "★ 117 today",
     "note": "Agent Skills for Google products and technologies",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Flytrap",
-    "url": "https://www.producthunt.com/products/flytrap-2",
-    "note": "The open-source firewall for AI hacking agents",
+    "title": "Osaurus for iPhone and iPad",
+    "url": "https://www.producthunt.com/products/osaurus",
+    "note": "Companion app for the AI agents on your Mac or PC",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,8 +269,24 @@
     "title": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-    "by": "★ 753 today",
-    "note": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "by": "★ 828 today",
+    "note": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Snugward",
+    "url": "https://www.producthunt.com/products/snugward",
+    "note": "Find leaked API keys on your Mac and clear out the junk",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "image": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
+    "by": "★ 838 today",
+    "note": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,15 +297,15 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "5.4M views",
+    "by": "5.6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Immature",
-    "url": "https://vimeo.com/channels/staffpicks/1256892216",
-    "image": "https://i.vimeocdn.com/video/2240074746-5662ceb09384e040d2d112b7c232848cd8b098a8c818bd765bd739b434e988d3-d_960?region=us",
-    "note": "《Immature》 is an animated documentary that explores the fluidity and complexity of gender identity through bodily imagery.   Director &amp; Animation: Eddy Wu Story&hellip;",
+    "title": "LOUIS I. KING OF the SHEEP",
+    "url": "https://vimeo.com/channels/staffpicks/1254212411",
+    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
+    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -325,10 +325,10 @@
     "kind": "performance"
    },
    {
-    "title": "Arc'teryx: Yang Xiaohua",
-    "url": "https://vimeo.com/channels/staffpicks/1187494142",
-    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
-    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
+    "title": "Immature | 我不是一個形狀",
+    "url": "https://vimeo.com/channels/staffpicks/1256892216",
+    "image": "https://i.vimeocdn.com/video/2240914234-178bac3e053cf18e67fc4beaf4ae0372fb42015fd05c78e08548f847c4936ff9-d_960?region=us",
+    "note": "An intimate dialogue within the body. Through a continuous process of dissolving, fragmenting, and reforming, we trace an ongoing exploration of gender, sexuality,&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -343,15 +343,15 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "97K views",
+    "by": "102K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Round And Round",
-    "url": "https://vimeo.com/channels/staffpicks/1231490967",
-    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
-    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
+    "title": "Arc'teryx: Yang Xiaohua",
+    "url": "https://vimeo.com/channels/staffpicks/1187494142",
+    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
+    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -366,15 +366,15 @@
     "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
     "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
     "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "45K views",
+    "by": "46K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "JERHY",
-    "url": "https://vimeo.com/channels/staffpicks/1245173808",
-    "image": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_960?region=us",
-    "note": "Four years after the murder of Indigenous landback activist Jerhy Rivera, his death lingers as an open wound in the hearts of his family, the Br&ouml;ran Indigenous&hellip;",
+    "title": "Round And Round",
+    "url": "https://vimeo.com/channels/staffpicks/1231490967",
+    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
+    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -488,10 +488,10 @@
     "kind": "performance"
    },
    {
-    "title": "Immature",
-    "url": "https://vimeo.com/channels/staffpicks/1256892216",
-    "image": "https://i.vimeocdn.com/video/2240074746-5662ceb09384e040d2d112b7c232848cd8b098a8c818bd765bd739b434e988d3-d_960?region=us",
-    "note": "《Immature》 is an animated documentary that explores the fluidity and complexity of gender identity through bodily imagery.   Director &amp; Animation: Eddy Wu Story&hellip;",
+    "title": "LOUIS I. KING OF the SHEEP",
+    "url": "https://vimeo.com/channels/staffpicks/1254212411",
+    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
+    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -518,10 +518,10 @@
     "kind": "performance"
    },
    {
-    "title": "Arc'teryx: Yang Xiaohua",
-    "url": "https://vimeo.com/channels/staffpicks/1187494142",
-    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
-    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
+    "title": "Immature | 我不是一個形狀",
+    "url": "https://vimeo.com/channels/staffpicks/1256892216",
+    "image": "https://i.vimeocdn.com/video/2240914234-178bac3e053cf18e67fc4beaf4ae0372fb42015fd05c78e08548f847c4936ff9-d_960?region=us",
+    "note": "An intimate dialogue within the body. Through a continuous process of dissolving, fragmenting, and reforming, we trace an ongoing exploration of gender, sexuality,&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -544,15 +544,15 @@
     "title": "The Most Terrifying Virus on Earth",
     "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
     "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-    "by": "8.8M views",
+    "by": "9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Round And Round",
-    "url": "https://vimeo.com/channels/staffpicks/1231490967",
-    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
-    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
+    "title": "Arc'teryx: Yang Xiaohua",
+    "url": "https://vimeo.com/channels/staffpicks/1187494142",
+    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
+    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -572,6 +572,14 @@
    }
   ],
   "social": [
+   {
+    "title": "if you were born in 2067, you can skip your lesson today 👁️🫦👁️",
+    "url": "https://www.youtube.com/watch?v=ljQbJOdVOYI",
+    "image": "https://i.ytimg.com/vi/ljQbJOdVOYI/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
    {
     "title": "you’ve unlocked my ultimate form😍song by: @thatbaldgirl00 on IG 🎨: @pandaToonzChannel",
     "url": "https://www.youtube.com/watch?v=JfBEr11YdpE",
@@ -608,14 +616,6 @@
     "title": "did you win your 50/50??",
     "url": "https://www.youtube.com/watch?v=_Z8OLTTpFNE",
     "image": "https://i.ytimg.com/vi/_Z8OLTTpFNE/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "these holiday suits are contagious",
-    "url": "https://www.youtube.com/watch?v=Su9s0YnyV4s",
-    "image": "https://i.ytimg.com/vi/Su9s0YnyV4s/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -671,74 +671,74 @@
   ],
   "post": [
    {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "title": "Starship Caught",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "url": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "url": "https://twitter.com/littmath/status/2135122318204526837",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "\"I can't give you that tokenizer\"",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "url": "https://news.ycombinator.com/item?id=51008888",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Don't cancel your subscriptions, open-source your traces",
-    "url": "https://www.jonat.li/writing/share-your-traces",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "url": "https://www.intechopen.com/chapters/1241764",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title": "Linux on Apple Silicon M1-M6",
+    "url": "https://aurorasilicon.org/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Claude sabotaged latest Strata release?",
-    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "url": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -780,7 +780,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "709K views",
+    "by": "715K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -796,7 +796,7 @@
     "title": "Caitlin 1 | Behind the Design | Nike",
     "url": "https://www.youtube.com/watch?v=628ogczUw6o",
     "image": "https://i.ytimg.com/vi/628ogczUw6o/hqdefault.jpg",
-    "by": "317K views",
+    "by": "318K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -812,7 +812,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "289K views",
+    "by": "290K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -828,7 +828,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "133K views",
+    "by": "135K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
