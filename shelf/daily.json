@@ -1,112 +1,118 @@
 {
- "updated": "2026-12-23T10:16:10.989Z",
+ "updated": "2026-12-24T10:32:56.431Z",
  "media": {
   "ui": [
    {
-    "title": "The Aviator",
-    "url": "https://www.awwwards.com/sites/the-aviator",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
-    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Lelu",
-    "url": "https://www.producthunt.com/products/lelu-ai",
-    "note": "Guardrails for Claude Code, Codex and AI Agents",
+    "title": "Railway Express",
+    "url": "https://www.producthunt.com/products/railway-2",
+    "note": "Give every coding agent its own copy of your cloud stack",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
-    "by": "★ 2,518 today",
-    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "title": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "image": "https://opengraph.githubassets.com/1/mlflow/mlflow",
+    "by": "★ 14 today",
+    "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Loopsii",
-    "url": "https://www.awwwards.com/sites/loopsii",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
-    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Artefakte",
-    "url": "https://www.producthunt.com/products/artefakte",
-    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
+    "title": "Skylight",
+    "url": "https://www.producthunt.com/products/skylight-5",
+    "note": "An open source island for Windows, Mac and Linux",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 2,312 today",
-    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "title": "pydantic/pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "image": "https://opengraph.githubassets.com/1/pydantic/pydantic",
+    "by": "★ 34 today",
+    "note": "Data validation using Python type hints",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Autopilot",
-    "url": "https://www.awwwards.com/sites/autopilot",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae1b551f14ed836963350.jpg",
-    "note": "A brand world and website for Autopilot, the platform where anyone can launch an investment fund that followers mirror automatically.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "TraceX",
-    "url": "https://www.producthunt.com/products/tracex",
-    "note": "Record a bug, get the root cause and the fix",
+    "title": "PlainReq",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "note": "Local Git-native .http API client for VS Code & Cursor",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "deepseek-ai/3FS",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
-    "by": "★ 568 today",
-    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "title": "apache/kafka",
+    "url": "https://github.com/apache/kafka",
+    "image": "https://opengraph.githubassets.com/1/apache/kafka",
+    "by": "★ 17 today",
+    "note": "Apache Kafka - A distributed event streaming platform",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Baseline Studio",
-    "url": "https://www.awwwards.com/sites/baseline-studio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ada1ce6bb27d476961761.png",
-    "note": "A studio site built on one idea: people decide what level you’re at before they understand what you do. Brand identity systems, designed and built in-house.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "MusicXML Singer",
-    "url": "https://www.producthunt.com/products/musicxml-singer",
-    "note": "Hear every choir part sung, by you or by your AI agent",
+    "title": "Fastdive",
+    "url": "https://www.producthunt.com/products/fastdive",
+    "note": "Talk to your Mac: it sees your screen and does the work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/skills",
-    "url": "https://github.com/google/skills",
-    "image": "https://opengraph.githubassets.com/1/google/skills",
-    "by": "★ 117 today",
-    "note": "Agent Skills for Google products and technologies",
+    "title": "solidjs/solid",
+    "url": "https://github.com/solidjs/solid",
+    "image": "https://opengraph.githubassets.com/1/solidjs/solid",
+    "note": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "n8n Werk",
+    "url": "https://www.producthunt.com/products/n8n-io",
+    "note": "Run coding agents and bots in one open-source workspace",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "sveltejs/svelte",
+    "url": "https://github.com/sveltejs/svelte",
+    "image": "https://opengraph.githubassets.com/1/sveltejs/svelte",
+    "by": "★ 24 today",
+    "note": "web development for the rest of us",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Stream My Drone",
+    "url": "https://www.producthunt.com/products/dji-live-bridge",
+    "note": "Live stream your DJI drone from your phone, no computer",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "golang/go",
+    "url": "https://github.com/golang/go",
+    "image": "https://opengraph.githubassets.com/1/golang/go",
+    "by": "★ 45 today",
+    "note": "The Go programming language",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
    {
-    "title": "The Aviator",
-    "url": "https://www.awwwards.com/sites/the-aviator",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
-    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
+    "title": "No Limit",
+    "url": "https://onepagelove.com/no-limit",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/no-limit-poker-bot-landing-page-preview.png",
+    "note": "No Limit is a pokerbot building tournament for university students and recent graduates, with regional competitions and a $100K grand prize. The page resembles a technical research dossier, combining ",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Railway Express",
+    "url": "https://www.producthunt.com/products/railway-2",
+    "note": "Give every coding agent its own copy of your cloud stack",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
    },
    {
     "title": "Dā Art Lab Identity",
@@ -117,19 +123,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Lelu",
-    "url": "https://www.producthunt.com/products/lelu-ai",
-    "note": "Guardrails for Claude Code, Codex and AI Agents",
+    "title": "Skylight",
+    "url": "https://www.producthunt.com/products/skylight-5",
+    "note": "An open source island for Windows, Mac and Linux",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Loopsii",
-    "url": "https://www.awwwards.com/sites/loopsii",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
-    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Ryodgie Barnatia",
@@ -140,19 +138,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Artefakte",
-    "url": "https://www.producthunt.com/products/artefakte",
-    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
+    "title": "PlainReq",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "note": "Local Git-native .http API client for VS Code & Cursor",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Autopilot",
-    "url": "https://www.awwwards.com/sites/autopilot",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae1b551f14ed836963350.jpg",
-    "note": "A brand world and website for Autopilot, the platform where anyone can launch an investment fund that followers mirror automatically.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Allo",
@@ -163,19 +153,11 @@
     "kind": "gallery"
    },
    {
-    "title": "TraceX",
-    "url": "https://www.producthunt.com/products/tracex",
-    "note": "Record a bug, get the root cause and the fix",
+    "title": "Fastdive",
+    "url": "https://www.producthunt.com/products/fastdive",
+    "note": "Talk to your Mac: it sees your screen and does the work",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Baseline Studio",
-    "url": "https://www.awwwards.com/sites/baseline-studio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ada1ce6bb27d476961761.png",
-    "note": "A studio site built on one idea: people decide what level you’re at before they understand what you do. Brand identity systems, designed and built in-house.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Texthyper",
@@ -186,107 +168,121 @@
     "kind": "gallery"
    },
    {
-    "title": "MusicXML Singer",
-    "url": "https://www.producthunt.com/products/musicxml-singer",
-    "note": "Hear every choir part sung, by you or by your AI agent",
+    "title": "n8n Werk",
+    "url": "https://www.producthunt.com/products/n8n-io",
+    "note": "Run coding agents and bots in one open-source workspace",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Lio Studio",
+    "url": "https://onepagelove.com/lio-studio",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-lio-studio-1797346162174-desktop.jpg",
+    "note": "Lio Studio is an independent app studio that designs, builds, and operates its own applications. The website uses a full-screen blue environment, a persistent project index, restrained typography and ",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Stream My Drone",
+    "url": "https://www.producthunt.com/products/dji-live-bridge",
+    "note": "Live stream your DJI drone from your phone, no computer",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Lelu",
-    "url": "https://www.producthunt.com/products/lelu-ai",
-    "note": "Guardrails for Claude Code, Codex and AI Agents",
+    "title": "Railway Express",
+    "url": "https://www.producthunt.com/products/railway-2",
+    "note": "Give every coding agent its own copy of your cloud stack",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
-    "by": "★ 2,518 today",
-    "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "title": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "image": "https://opengraph.githubassets.com/1/mlflow/mlflow",
+    "by": "★ 14 today",
+    "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Artefakte",
-    "url": "https://www.producthunt.com/products/artefakte",
-    "note": "Claude artifacts as Home Screen apps on iPhone and Android",
+    "title": "Skylight",
+    "url": "https://www.producthunt.com/products/skylight-5",
+    "note": "An open source island for Windows, Mac and Linux",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "image": "https://opengraph.githubassets.com/1/google/GNM",
-    "by": "★ 2,312 today",
-    "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "title": "pydantic/pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "image": "https://opengraph.githubassets.com/1/pydantic/pydantic",
+    "by": "★ 34 today",
+    "note": "Data validation using Python type hints",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "TraceX",
-    "url": "https://www.producthunt.com/products/tracex",
-    "note": "Record a bug, get the root cause and the fix",
+    "title": "PlainReq",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "note": "Local Git-native .http API client for VS Code & Cursor",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "deepseek-ai/3FS",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
-    "by": "★ 568 today",
-    "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "title": "apache/kafka",
+    "url": "https://github.com/apache/kafka",
+    "image": "https://opengraph.githubassets.com/1/apache/kafka",
+    "by": "★ 17 today",
+    "note": "Apache Kafka - A distributed event streaming platform",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "MusicXML Singer",
-    "url": "https://www.producthunt.com/products/musicxml-singer",
-    "note": "Hear every choir part sung, by you or by your AI agent",
+    "title": "Fastdive",
+    "url": "https://www.producthunt.com/products/fastdive",
+    "note": "Talk to your Mac: it sees your screen and does the work",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/skills",
-    "url": "https://github.com/google/skills",
-    "image": "https://opengraph.githubassets.com/1/google/skills",
-    "by": "★ 117 today",
-    "note": "Agent Skills for Google products and technologies",
+    "title": "solidjs/solid",
+    "url": "https://github.com/solidjs/solid",
+    "image": "https://opengraph.githubassets.com/1/solidjs/solid",
+    "note": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Osaurus for iPhone and iPad",
-    "url": "https://www.producthunt.com/products/osaurus",
-    "note": "Companion app for the AI agents on your Mac or PC",
+    "title": "n8n Werk",
+    "url": "https://www.producthunt.com/products/n8n-io",
+    "note": "Run coding agents and bots in one open-source workspace",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-    "by": "★ 828 today",
-    "note": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "title": "sveltejs/svelte",
+    "url": "https://github.com/sveltejs/svelte",
+    "image": "https://opengraph.githubassets.com/1/sveltejs/svelte",
+    "by": "★ 24 today",
+    "note": "web development for the rest of us",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Snugward",
-    "url": "https://www.producthunt.com/products/snugward",
-    "note": "Find leaked API keys on your Mac and clear out the junk",
+    "title": "Stream My Drone",
+    "url": "https://www.producthunt.com/products/dji-live-bridge",
+    "note": "Live stream your DJI drone from your phone, no computer",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "image": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
-    "by": "★ 838 today",
-    "note": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "title": "golang/go",
+    "url": "https://github.com/golang/go",
+    "image": "https://opengraph.githubassets.com/1/golang/go",
+    "by": "★ 45 today",
+    "note": "The Go programming language",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,22 +293,22 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "5.6M views",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "LOUIS I. KING OF the SHEEP",
-    "url": "https://vimeo.com/channels/staffpicks/1254212411",
-    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
-    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
+    "title": "A DERAILMENT directed by Nathan Truesdell",
+    "url": "https://vimeo.com/channels/staffpicks/1257643144",
+    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
+    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Characters!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
-    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -325,6 +321,29 @@
     "kind": "performance"
    },
    {
+    "title": "LOUIS I. KING OF the SHEEP",
+    "url": "https://vimeo.com/channels/staffpicks/1254212411",
+    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
+    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Brand Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
+    "note": "Often blurring the line between art and message, studios and marketers continue to expand their use of brand films (produced primarily for online, social, and out-of-home viewing), taking full advanta",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+    "by": "107K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Immature | 我不是一個形狀",
     "url": "https://vimeo.com/channels/staffpicks/1256892216",
     "image": "https://i.vimeocdn.com/video/2240914234-178bac3e053cf18e67fc4beaf4ae0372fb42015fd05c78e08548f847c4936ff9-d_960?region=us",
@@ -333,17 +352,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
-    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
-    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
     "source": "STASH",
     "kind": "gallery"
    },
    {
-    "title": "Sneaky Sasquatch: Now play with friends",
-    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
-    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "102K views",
+    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
+    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
+    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
+    "by": "47K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -356,48 +375,26 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: 3D Style!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
-    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
-    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
-    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "46K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Round And Round",
-    "url": "https://vimeo.com/channels/staffpicks/1231490967",
-    "image": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_960?region=us",
-    "note": "I have been drawn to water for many years, especially ice. I&rsquo;m interested in the way it looks, but also in how quickly it can change. Through photography,&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "1.4 Awards for Global Short Form Films is Open for 2027",
-    "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
-    "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
+    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "motion": [
    {
-    "title": "We Built You a Time Machine",
-    "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
-    "note": "A new way to explore twenty years of Motion Design, twenty days of Motion Awards winners, and a little holiday assignment.",
+    "title": "Alireza Moradpour | Nourison “Holiday Mess”",
+    "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg",
+    "note": "Santa comes in from the snow, leaves a mess on the living room rug and has to clean it up before anyone notices.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Characters!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
-    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -410,17 +407,16 @@
     "kind": "gallery"
    },
    {
-    "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp",
-    "note": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand",
+    "title": "We Built You a Time Machine",
+    "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
+    "note": "A new way to explore twenty years of Motion Design, twenty days of Motion Awards winners, and a little holiday assignment.",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
-    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
-    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
+    "title": "Best of Stash 2026: Brand Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
+    "note": "Often blurring the line between art and message, studios and marketers continue to expand their use of brand films (produced primarily for online, social, and out-of-home viewing), taking full advanta",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -433,16 +429,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Keny Chan | Time",
-    "url": "https://motionographer.com/quickie/keny-chan-time/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg",
+    "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp",
+    "note": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: 3D Style!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
-    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -455,17 +452,16 @@
     "kind": "gallery"
    },
    {
-    "title": "1984 London | Humanity in War",
-    "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg",
-    "note": "For the International Committee of the Red Cross, 1984 London follows a single 3D ribbon through eighty years of war footage.",
+    "title": "Keny Chan | Time",
+    "url": "https://motionographer.com/quickie/keny-chan-time/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg",
     "source": "Motionographer",
     "kind": "gallery"
    },
    {
-    "title": "1.4 Awards for Global Short Form Films is Open for 2027",
-    "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
-    "note": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking, which this year welcomes work across its widest range of categories yet, including a specific category for Animation an",
+    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -488,6 +484,37 @@
     "kind": "performance"
    },
    {
+    "title": "A DERAILMENT directed by Nathan Truesdell",
+    "url": "https://vimeo.com/channels/staffpicks/1257643144",
+    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
+    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Alireza Moradpour | Nourison “Holiday Mess”",
+    "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
+    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg",
+    "note": "Santa comes in from the snow, leaves a mess on the living room rug and has to clean it up before anyone notices.",
+    "source": "Motionographer",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "The Most Terrifying Virus on Earth",
+    "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+    "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+    "by": "9.3M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "LOUIS I. KING OF the SHEEP",
     "url": "https://vimeo.com/channels/staffpicks/1254212411",
     "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
@@ -503,9 +530,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Characters!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
-    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
+    "title": "Best of Stash 2026: Brand Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
+    "note": "Often blurring the line between art and message, studios and marketers continue to expand their use of brand films (produced primarily for online, social, and out-of-home viewing), taking full advanta",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -534,52 +561,14 @@
     "kind": "gallery"
    },
    {
-    "title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
-    "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
-    "note": "From the release: Design and technology studio Black Math has filled two key leadership roles with internal talent, setting the stage for its next chapter of growth.  [Watch]\nThe post Black Math Promo",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "The Most Terrifying Virus on Earth",
-    "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
-    "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-    "by": "9M views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Arc'teryx: Yang Xiaohua",
-    "url": "https://vimeo.com/channels/staffpicks/1187494142",
-    "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
-    "note": "她 顺流而上｜杨小华 Client: Arc'teryx China Release: March 2026 Director's Note: The second installment of the Arc'teryx International Women&rsquo;s Day campaign&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Keny Chan | Time",
-    "url": "https://motionographer.com/quickie/keny-chan-time/",
-    "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg",
-    "source": "Motionographer",
-    "kind": "gallery"
-   },
-   {
-    "title": "Best of Stash 2026: 3D Style!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
-    "note": "A perennial favorite of Stash fans, the sub-genre of motion design we classify as 3D Style continues to expand beyond its bread and butter of shiny product renders to become its own, transportive form",
+    "title": "Best of Stash 2026: Characters!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+    "note": "2026 was another stellar year for character-driven design and animation projects with an extraordinary range of styles and production techniques all focused on a singular goal: ensuring the narrative ",
     "source": "STASH",
     "kind": "gallery"
    }
   ],
   "social": [
-   {
-    "title": "if you were born in 2067, you can skip your lesson today 👁️🫦👁️",
-    "url": "https://www.youtube.com/watch?v=ljQbJOdVOYI",
-    "image": "https://i.ytimg.com/vi/ljQbJOdVOYI/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
    {
     "title": "you’ve unlocked my ultimate form😍song by: @thatbaldgirl00 on IG 🎨: @pandaToonzChannel",
     "url": "https://www.youtube.com/watch?v=JfBEr11YdpE",
@@ -616,6 +605,14 @@
     "title": "did you win your 50/50??",
     "url": "https://www.youtube.com/watch?v=_Z8OLTTpFNE",
     "image": "https://i.ytimg.com/vi/_Z8OLTTpFNE/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "these holiday suits are contagious",
+    "url": "https://www.youtube.com/watch?v=Su9s0YnyV4s",
+    "image": "https://i.ytimg.com/vi/Su9s0YnyV4s/hqdefault.jpg",
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
@@ -671,74 +668,74 @@
   ],
   "post": [
    {
-    "title": "Clint Eastwood has died",
-    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "The Blood programming language",
-    "url": "https://github.com/anomalyco/blood",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Starship Caught",
-    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "url": "https://news.ycombinator.com/item?id=51010756",
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Claude Opus 5.6 requires data retention by default",
-    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Tell HN: Upvote interesting stories on /newest",
-    "url": "https://news.ycombinator.com/item?id=51008888",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "url": "https://www.intechopen.com/chapters/1241764",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Linux on Apple Silicon M1-M6",
-    "url": "https://aurorasilicon.org/",
+    "title": "Tell HN: Claude is stopping my everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "url": "https://news.ycombinator.com/item?id=51004044",
+    "title": "Baldur's Gate II",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "I'm canceling my Anthropic Max subscription",
-    "url": "https://news.ycombinator.com/item?id=51002983",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -753,10 +750,10 @@
     "kind": "performance"
    },
    {
-    "title": "We Make the Coffee. You Make It Starbucks",
-    "url": "https://www.adsoftheworld.com/campaigns/we-make-the-coffee-you-make-it-starbucks",
-    "image": "https://aor-images-prod.s3.amazonaws.com/d162356fymvrg7hohg1nshi9s2y2",
-    "by": "Starbucks",
+    "title": "Simple Humanity",
+    "url": "https://www.adsoftheworld.com/campaigns/simple-humanity",
+    "image": "https://image.adsoftheworld.com/d4reaik244y794wp1c8i7yh67zx3",
+    "by": "O2 Slovakia",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -769,10 +766,10 @@
     "kind": "performance"
    },
    {
-    "title": "Artificial Exuberance",
-    "url": "https://www.adsoftheworld.com/campaigns/artificial-exuberance",
-    "image": "https://image.adsoftheworld.com/f5fi3dzaaspdkp9bpz6nykhjjfcp",
-    "by": "Cathay Pacific",
+    "title": "We Make the Coffee. You Make It Starbucks",
+    "url": "https://www.adsoftheworld.com/campaigns/we-make-the-coffee-you-make-it-starbucks",
+    "image": "https://aor-images-prod.s3.amazonaws.com/d162356fymvrg7hohg1nshi9s2y2",
+    "by": "Starbucks",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -780,15 +777,15 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "715K views",
+    "by": "721K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Bag",
-    "url": "https://www.adsoftheworld.com/campaigns/the-bag-75ba2f3a-bd2f-41e4-b744-48553de36b2e",
-    "image": "https://image.adsoftheworld.com/1wbcur5bloxxay4fi2xnqx2jff1s",
-    "by": "Wong",
+    "title": "Artificial Exuberance",
+    "url": "https://www.adsoftheworld.com/campaigns/artificial-exuberance",
+    "image": "https://image.adsoftheworld.com/f5fi3dzaaspdkp9bpz6nykhjjfcp",
+    "by": "Cathay Pacific",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -801,6 +798,22 @@
     "kind": "performance"
    },
    {
+    "title": "The Bag",
+    "url": "https://www.adsoftheworld.com/campaigns/the-bag-75ba2f3a-bd2f-41e4-b744-48553de36b2e",
+    "image": "https://image.adsoftheworld.com/1wbcur5bloxxay4fi2xnqx2jff1s",
+    "by": "Wong",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "2026 Wrapped: The Great Reveal",
+    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
+    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "by": "292K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "Steal of the Season",
     "url": "https://www.adsoftheworld.com/campaigns/steal-of-the-season",
     "image": "https://image.adsoftheworld.com/70tauli1720lkcqztd1wjqggolz6",
@@ -809,26 +822,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: The Great Reveal",
-    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
-    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "290K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Tastes Like Christmas",
-    "url": "https://www.adsoftheworld.com/campaigns/tastes-like-christmas",
-    "image": "https://image.adsoftheworld.com/r227hwl3wqgpkxxns0j01n3v4vxb",
-    "by": "Woolworths",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "135K views",
+    "by": "138K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
