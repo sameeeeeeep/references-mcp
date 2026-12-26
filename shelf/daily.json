@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T10:42:37.848Z",
+ "updated": "2026-12-26T10:11:08.602Z",
  "media": {
   "ui": [
+   {
+    "title": "Fitosauna",
+    "url": "https://www.awwwards.com/sites/fitosauna",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6abf44a6bff53321409410.jpg",
+    "note": "Fitosauna is a sleek website for indoor saunas. It bridges the trust gap through product-driven UI, dynamic multi-layered hero motion, warm visuals, and conversion-focused UX",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "ThinkRail",
+    "url": "https://www.producthunt.com/products/thinkrail",
+    "note": "the agentic IDE that gets better every time you use it",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "ccch1mneyyy/dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "image": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
+    "by": "★ 2,375 today",
+    "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Oui Will",
     "url": "https://www.awwwards.com/sites/oui-will-2",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Comilla",
-    "url": "https://www.producthunt.com/products/comilla",
-    "note": "Type on your Mac by moving your lips, no microphone",
+    "title": "Google Flow Agent",
+    "url": "https://www.producthunt.com/products/google",
+    "note": "Make a 60-second video with voice and music in one chat",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 361 today",
-    "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "title": "google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "image": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+    "by": "★ 870 today",
+    "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Apps in ElevenCreative",
-    "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-    "note": "Turn the creative work you repeat into a one-click tool",
+    "title": "Vercel Racing Club",
+    "url": "https://www.producthunt.com/products/vercel",
+    "note": "Race against drivers trained by leading AI models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "ccch1mneyyy/dsh-Go",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "image": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
-    "by": "★ 2,386 today",
-    "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "title": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
+    "by": "★ 469 today",
+    "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,52 +83,28 @@
     "kind": "award"
    },
    {
-    "title": "Diffkind",
-    "url": "https://www.producthunt.com/products/diffkind",
-    "note": "Catch broken API calls and get draft PRs when APIs change",
+    "title": "Figma for ChatGPT",
+    "url": "https://www.producthunt.com/products/figma",
+    "note": "Design, spec and hand off to code without leaving ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google-gemini/demolab",
-    "url": "https://github.com/google-gemini/demolab",
-    "image": "https://opengraph.githubassets.com/1/google-gemini/demolab",
-    "by": "★ 560 today",
-    "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Loopsii",
-    "url": "https://www.awwwards.com/sites/loopsii",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
-    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Hunted Space 3",
-    "url": "https://www.producthunt.com/products/hunted-space",
-    "note": "Your Product Hunt HQ: early stats, insights and dashboards",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
-    "by": "★ 444 today",
-    "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+    "title": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "image": "https://opengraph.githubassets.com/1/mlflow/mlflow",
+    "by": "★ 69 today",
+    "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
    {
-    "title": "Oui Will",
-    "url": "https://www.awwwards.com/sites/oui-will-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
-    "note": "Global Brand & Digital Experience Agency",
+    "title": "Fitosauna",
+    "url": "https://www.awwwards.com/sites/fitosauna",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6abf44a6bff53321409410.jpg",
+    "note": "Fitosauna is a sleek website for indoor saunas. It bridges the trust gap through product-driven UI, dynamic multi-layered hero motion, warm visuals, and conversion-focused UX",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -117,17 +117,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Comilla",
-    "url": "https://www.producthunt.com/products/comilla",
-    "note": "Type on your Mac by moving your lips, no microphone",
+    "title": "ThinkRail",
+    "url": "https://www.producthunt.com/products/thinkrail",
+    "note": "the agentic IDE that gets better every time you use it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Surya Aditya",
-    "url": "https://www.awwwards.com/sites/surya-aditya-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3482c7d9ee012949098.jpg",
-    "note": "Surya is a web developer who born in Bali, Indonesia.",
+    "title": "Oui Will",
+    "url": "https://www.awwwards.com/sites/oui-will-2",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
+    "note": "Global Brand & Digital Experience Agency",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -140,17 +140,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Apps in ElevenCreative",
-    "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-    "note": "Turn the creative work you repeat into a one-click tool",
+    "title": "Google Flow Agent",
+    "url": "https://www.producthunt.com/products/google",
+    "note": "Make a 60-second video with voice and music in one chat",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "The Aviator",
-    "url": "https://www.awwwards.com/sites/the-aviator",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
-    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
+    "title": "Surya Aditya",
+    "url": "https://www.awwwards.com/sites/surya-aditya-2",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3482c7d9ee012949098.jpg",
+    "note": "Surya is a web developer who born in Bali, Indonesia.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -163,17 +163,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Diffkind",
-    "url": "https://www.producthunt.com/products/diffkind",
-    "note": "Catch broken API calls and get draft PRs when APIs change",
+    "title": "Vercel Racing Club",
+    "url": "https://www.producthunt.com/products/vercel",
+    "note": "Race against drivers trained by leading AI models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Loopsii",
-    "url": "https://www.awwwards.com/sites/loopsii",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6af6149de4c47892788195.png",
-    "note": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
+    "title": "The Aviator",
+    "url": "https://www.awwwards.com/sites/the-aviator",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae08e7b7348e959671689.jpg",
+    "note": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -186,34 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Hunted Space 3",
-    "url": "https://www.producthunt.com/products/hunted-space",
-    "note": "Your Product Hunt HQ: early stats, insights and dashboards",
+    "title": "Figma for ChatGPT",
+    "url": "https://www.producthunt.com/products/figma",
+    "note": "Design, spec and hand off to code without leaving ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Comilla",
-    "url": "https://www.producthunt.com/products/comilla",
-    "note": "Type on your Mac by moving your lips, no microphone",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 361 today",
-    "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Apps in ElevenCreative",
-    "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-    "note": "Turn the creative work you repeat into a one-click tool",
+    "title": "ThinkRail",
+    "url": "https://www.producthunt.com/products/thinkrail",
+    "note": "the agentic IDE that gets better every time you use it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +205,15 @@
     "title": "ccch1mneyyy/dsh-Go",
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "image": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
-    "by": "★ 2,386 today",
+    "by": "★ 2,375 today",
     "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Diffkind",
-    "url": "https://www.producthunt.com/products/diffkind",
-    "note": "Catch broken API calls and get draft PRs when APIs change",
+    "title": "Google Flow Agent",
+    "url": "https://www.producthunt.com/products/google",
+    "note": "Make a 60-second video with voice and music in one chat",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,15 +221,15 @@
     "title": "google-gemini/demolab",
     "url": "https://github.com/google-gemini/demolab",
     "image": "https://opengraph.githubassets.com/1/google-gemini/demolab",
-    "by": "★ 560 today",
+    "by": "★ 870 today",
     "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Hunted Space 3",
-    "url": "https://www.producthunt.com/products/hunted-space",
-    "note": "Your Product Hunt HQ: early stats, insights and dashboards",
+    "title": "Vercel Racing Club",
+    "url": "https://www.producthunt.com/products/vercel",
+    "note": "Race against drivers trained by leading AI models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,15 +237,15 @@
     "title": "alibaba/open-code-review",
     "url": "https://github.com/alibaba/open-code-review",
     "image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
-    "by": "★ 444 today",
+    "by": "★ 469 today",
     "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Pushary",
-    "url": "https://www.producthunt.com/products/pushary",
-    "note": "Bring users back when your AI agent needs their OK",
+    "title": "Figma for ChatGPT",
+    "url": "https://www.producthunt.com/products/figma",
+    "note": "Design, spec and hand off to code without leaving ChatGPT",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +253,15 @@
     "title": "mlflow/mlflow",
     "url": "https://github.com/mlflow/mlflow",
     "image": "https://opengraph.githubassets.com/1/mlflow/mlflow",
-    "by": "★ 95 today",
+    "by": "★ 69 today",
     "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Bun 1.5",
-    "url": "https://www.producthunt.com/products/bun-4",
-    "note": "Compile TypeScript and JavaScript to native executables",
+    "title": "Loglane",
+    "url": "https://www.producthunt.com/products/polylane",
+    "note": "Free Open Source observability for you and your agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,8 +269,24 @@
     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "image": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
-    "by": "★ 1,251 today",
+    "by": "★ 1,962 today",
     "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Google Stitch Skills",
+    "url": "https://www.producthunt.com/products/stitch-by-google",
+    "note": "Give AI coding agents the power of Google Stitch",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+    "by": "★ 1,504 today",
+    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,7 +297,30 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "6.1M views",
+    "by": "6.4M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "The Jillon",
+    "url": "https://vimeo.com/channels/staffpicks/1241551115",
+    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
+    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Product Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Watch Series 12: Keep your fitness goals going",
+    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
+    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+    "by": "5.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -310,9 +333,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -320,7 +343,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "114K views",
+    "by": "121K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -329,29 +352,6 @@
     "url": "https://vimeo.com/channels/staffpicks/1257643144",
     "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
     "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
-    "source": "STASH",
-    "kind": "gallery"
-   },
-   {
-    "title": "Apple Watch Series 12: Keep your fitness goals going",
-    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
-    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
-    "by": "86K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "LOUIS I. KING OF the SHEEP",
-    "url": "https://vimeo.com/channels/staffpicks/1254212411",
-    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
-    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -366,15 +366,15 @@
     "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
     "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
     "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "49K views",
+    "by": "50K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Immature | 我不是一個形狀",
-    "url": "https://vimeo.com/channels/staffpicks/1256892216",
-    "image": "https://i.vimeocdn.com/video/2240914234-178bac3e053cf18e67fc4beaf4ae0372fb42015fd05c78e08548f847c4936ff9-d_960?region=us",
-    "note": "An intimate dialogue within the body. Through a continuous process of dissolving, fragmenting, and reforming, we trace an ongoing exploration of gender, sexuality,&hellip;",
+    "title": "LOUIS I. KING OF the SHEEP",
+    "url": "https://vimeo.com/channels/staffpicks/1254212411",
+    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
+    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -488,10 +488,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Undying Pain Of Existence (2025)",
-    "url": "https://vimeo.com/channels/staffpicks/1234009463",
-    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
-    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
+    "title": "The Jillon",
+    "url": "https://vimeo.com/channels/staffpicks/1241551115",
+    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
+    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -514,15 +514,15 @@
     "title": "The Most Terrifying Virus on Earth",
     "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
     "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-    "by": "9.6M views",
+    "by": "9.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "A DERAILMENT directed by Nathan Truesdell",
-    "url": "https://vimeo.com/channels/staffpicks/1257643144",
-    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
-    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
+    "title": "The Undying Pain Of Existence (2025)",
+    "url": "https://vimeo.com/channels/staffpicks/1234009463",
+    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
+    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -544,15 +544,15 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.3M views",
+    "by": "9.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "LOUIS I. KING OF the SHEEP",
-    "url": "https://vimeo.com/channels/staffpicks/1254212411",
-    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
-    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
+    "title": "A DERAILMENT directed by Nathan Truesdell",
+    "url": "https://vimeo.com/channels/staffpicks/1257643144",
+    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
+    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -670,13 +670,86 @@
     "kind": "performance"
    }
   ],
-  "post": [],
+  "post": [
+   {
+    "title": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Coinbase Hack – $80M+ Stolen",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Opus disagreed with my decisions changed my project and lied about it",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+    "url": "https://yle.fi/a/74-20264001",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   },
+   {
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "source": "Hacker News · Best",
+    "kind": "performance"
+   }
+  ],
   "ad": [
    {
-    "title": "2026 Wrapped: Breaking News | UK & Ireland",
-    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
-    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
-    "by": "2.9M views",
+    "title": "Apple Watch Series 12: Keep your fitness goals going",
+    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
+    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+    "by": "5.7M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -689,10 +762,10 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "728K views",
+    "title": "2026 Wrapped: Breaking News | UK & Ireland",
+    "url": "https://www.youtube.com/watch?v=HVYsfOB83ks",
+    "image": "https://i.ytimg.com/vi/HVYsfOB83ks/hqdefault.jpg",
+    "by": "2.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -705,10 +778,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: The Great Reveal",
-    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
-    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "294K views",
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "733K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -721,10 +794,10 @@
     "kind": "gallery"
    },
    {
-    "title": "The Chase | Swoosh TC: Provo | Nike",
-    "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
-    "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "139K views",
+    "title": "2026 Wrapped: The Great Reveal",
+    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
+    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "by": "295K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -737,10 +810,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Why We Redesigned Our Sikh Character",
-    "url": "https://www.youtube.com/watch?v=o28neCIiS6k",
-    "image": "https://i.ytimg.com/vi/o28neCIiS6k/hqdefault.jpg",
-    "by": "119K views",
+    "title": "The Chase | Swoosh TC: Provo | Nike",
+    "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
+    "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
+    "by": "141K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -756,15 +829,15 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "114K views",
+    "by": "121K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "LeBron XXIV | Lightest. LeBron. Ever.",
-    "url": "https://www.youtube.com/watch?v=DTqs0_3h-xs",
-    "image": "https://i.ytimg.com/vi/DTqs0_3h-xs/hqdefault.jpg",
-    "by": "114K views",
+    "title": "Why We Redesigned Our Sikh Character",
+    "url": "https://www.youtube.com/watch?v=o28neCIiS6k",
+    "image": "https://i.ytimg.com/vi/o28neCIiS6k/hqdefault.jpg",
+    "by": "119K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
