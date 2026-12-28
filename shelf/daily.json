@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-27T10:25:26.244Z",
+ "updated": "2026-12-28T11:42:28.850Z",
  "media": {
   "ui": [
+   {
+    "title": "VONDER",
+    "url": "https://www.awwwards.com/sites/vonder",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
+    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Claude Saved Logins",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Let Claude sign in to websites and keep working for you",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+    "by": "★ 1,490 today",
+    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Adam Perlis",
     "url": "https://www.awwwards.com/sites/adam-perlis",
@@ -11,9 +35,9 @@
     "kind": "award"
    },
    {
-    "title": "Reverse API Engineer",
-    "url": "https://www.producthunt.com/products/reverse-api-engineer",
-    "note": "Turn websites into typed API clients",
+    "title": "NotClass",
+    "url": "https://www.producthunt.com/products/notclass",
+    "note": "A whiteboard with an AI teacher that won’t think for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -21,8 +45,8 @@
     "title": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,276 today",
-    "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "by": "★ 1,851 today",
+    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "T3 Code v0.1.18",
-    "url": "https://www.producthunt.com/products/t3-code",
-    "note": "Run all your coding agents from one open source app",
+    "title": "Conjuro",
+    "url": "https://www.producthunt.com/products/conjuro",
+    "note": "Client calls to tasks to invoices, nothing goes unbilled",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 512 today",
-    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "title": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+    "by": "★ 1,183 today",
+    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,47 +83,46 @@
     "kind": "award"
    },
    {
-    "title": "KineForge Walker",
-    "url": "https://www.producthunt.com/products/kineforge-walker",
-    "note": "Watch a small robot learn to walk, live in your browser",
+    "title": "World Model for Agentic Commerce",
+    "url": "https://www.producthunt.com/products/gordon-world-model",
+    "note": "Stress-test your store checkout with AI agents before launch",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "image": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
-    "by": "★ 1,299 today",
-    "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Surya Aditya",
-    "url": "https://www.awwwards.com/sites/surya-aditya-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3482c7d9ee012949098.jpg",
-    "note": "Surya is a web developer who born in Bali, Indonesia.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Learning Loop Lab",
-    "url": "https://www.producthunt.com/products/learning-loop-lab",
-    "note": "AI with moving diagrams",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "google/or-tools",
-    "url": "https://github.com/google/or-tools",
-    "image": "https://opengraph.githubassets.com/1/google/or-tools",
-    "by": "★ 207 today",
-    "note": "Google's Operations Research tools:",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 1,547 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "VONDER",
+    "url": "https://www.awwwards.com/sites/vonder",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
+    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Lorenzo Dossi",
+    "url": "https://onepagelove.com/lorenzo-dossi",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-lorenzo-dossi-1798327144962-desktop.jpg",
+    "note": "Lorenzo Dossi showcases his work as an independent design engineer and motion designer, with case studies that break down how each site moves and responds. A spare white layout pairs large project pre",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Claude Saved Logins",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Let Claude sign in to websites and keep working for you",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Adam Perlis",
     "url": "https://www.awwwards.com/sites/adam-perlis",
@@ -109,17 +132,17 @@
     "kind": "award"
    },
    {
-    "title": "Don",
-    "url": "https://onepagelove.com/don",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/dont-do-drugs-portfolio.png",
-    "note": "Don’s portfolio uses its homepage as a playful showcase for the studio’s motion and web design. Oversized black “STAY WEIRD” lettering races across overlapping yellow ribbons; the intro gives way to a",
+    "title": "Andika Dwi Saputra",
+    "url": "https://onepagelove.com/andika-dwi-saputra",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-andika-dwi-1798319705908-desktop.jpg",
+    "note": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, whi",
     "source": "One Page Love",
     "kind": "gallery"
    },
    {
-    "title": "Reverse API Engineer",
-    "url": "https://www.producthunt.com/products/reverse-api-engineer",
-    "note": "Turn websites into typed API clients",
+    "title": "NotClass",
+    "url": "https://www.producthunt.com/products/notclass",
+    "note": "A whiteboard with an AI teacher that won’t think for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -128,6 +151,29 @@
     "url": "https://www.awwwards.com/sites/fitosauna",
     "image": "https://www.awwwards.com/awards/submissions/2026/10/6abf44a6bff53321409410.jpg",
     "note": "Fitosauna is a sleek website for indoor saunas. It bridges the trust gap through product-driven UI, dynamic multi-layered hero motion, warm visuals, and conversion-focused UX",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Don’t Do Drugs Studio",
+    "url": "https://onepagelove.com/dont-do-drugs-studio",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/dont-do-drugs-portfolio.png",
+    "note": "Don’s portfolio uses its homepage as a playful showcase for the studio’s motion and web design. Oversized black “STAY WEIRD” lettering races across overlapping yellow ribbons; the intro gives way to a",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Conjuro",
+    "url": "https://www.producthunt.com/products/conjuro",
+    "note": "Client calls to tasks to invoices, nothing goes unbilled",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Oui Will",
+    "url": "https://www.awwwards.com/sites/oui-will-2",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
+    "note": "Global Brand & Digital Experience Agency",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -140,80 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "T3 Code v0.1.18",
-    "url": "https://www.producthunt.com/products/t3-code",
-    "note": "Run all your coding agents from one open source app",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Oui Will",
-    "url": "https://www.awwwards.com/sites/oui-will-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
-    "note": "Global Brand & Digital Experience Agency",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "No Limit",
-    "url": "https://onepagelove.com/no-limit",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/no-limit-poker-bot-landing-page-preview.png",
-    "note": "No Limit is a pokerbot building tournament for university students and recent graduates, with regional competitions and a $100K grand prize. The page resembles a technical research dossier, combining ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "KineForge Walker",
-    "url": "https://www.producthunt.com/products/kineforge-walker",
-    "note": "Watch a small robot learn to walk, live in your browser",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Surya Aditya",
-    "url": "https://www.awwwards.com/sites/surya-aditya-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae3482c7d9ee012949098.jpg",
-    "note": "Surya is a web developer who born in Bali, Indonesia.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Dā Art Lab Identity",
-    "url": "https://onepagelove.com/da-art-lab-identity",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/da-art-lab.png",
-    "note": "Dā Art Lab’s identity page presents its complete brand system through color, typography, motion and sound, with interactive tools for manipulating the logo and creating custom graphics. The design is ",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Learning Loop Lab",
-    "url": "https://www.producthunt.com/products/learning-loop-lab",
-    "note": "AI with moving diagrams",
+    "title": "World Model for Agentic Commerce",
+    "url": "https://www.producthunt.com/products/gordon-world-model",
+    "note": "Stress-test your store checkout with AI agents before launch",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Reverse API Engineer",
-    "url": "https://www.producthunt.com/products/reverse-api-engineer",
-    "note": "Turn websites into typed API clients",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,276 today",
-    "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "T3 Code v0.1.18",
-    "url": "https://www.producthunt.com/products/t3-code",
-    "note": "Run all your coding agents from one open source app",
+    "title": "Claude Saved Logins",
+    "url": "https://www.producthunt.com/products/claude",
+    "note": "Let Claude sign in to websites and keep working for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,71 +205,88 @@
     "title": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 512 today",
+    "by": "★ 1,490 today",
     "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "KineForge Walker",
-    "url": "https://www.producthunt.com/products/kineforge-walker",
-    "note": "Watch a small robot learn to walk, live in your browser",
+    "title": "NotClass",
+    "url": "https://www.producthunt.com/products/notclass",
+    "note": "A whiteboard with an AI teacher that won’t think for you",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "image": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
-    "by": "★ 1,299 today",
-    "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "title": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
+    "by": "★ 1,851 today",
+    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Learning Loop Lab",
-    "url": "https://www.producthunt.com/products/learning-loop-lab",
-    "note": "AI with moving diagrams",
+    "title": "Conjuro",
+    "url": "https://www.producthunt.com/products/conjuro",
+    "note": "Client calls to tasks to invoices, nothing goes unbilled",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "google/or-tools",
-    "url": "https://github.com/google/or-tools",
-    "image": "https://opengraph.githubassets.com/1/google/or-tools",
-    "by": "★ 207 today",
-    "note": "Google's Operations Research tools:",
+    "title": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+    "by": "★ 1,183 today",
+    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Blood Browser",
-    "url": "https://www.producthunt.com/products/blood-browser",
-    "note": "A 26 MB headless browser written from scratch in Blood",
+    "title": "World Model for Agentic Commerce",
+    "url": "https://www.producthunt.com/products/gordon-world-model",
+    "note": "Stress-test your store checkout with AI agents before launch",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
-    "by": "★ 1,380 today",
-    "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 1,547 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Tower of HN",
-    "url": "https://www.producthunt.com/products/tower-of-hn",
-    "note": "Walk into Hacker News and hear the comments out loud",
+    "title": "AI Engineering from Scratch",
+    "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+    "note": "From neural nets to production AI in 542 free lessons",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "anthropics/claude-code-action",
-    "url": "https://github.com/anthropics/claude-code-action",
-    "image": "https://opengraph.githubassets.com/1/anthropics/claude-code-action",
-    "by": "★ 253 today",
+    "title": "NVIDIA/warp",
+    "url": "https://github.com/NVIDIA/warp",
+    "image": "https://opengraph.githubassets.com/1/NVIDIA/warp",
+    "by": "★ 680 today",
+    "note": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Lanes by Polylane",
+    "url": "https://www.producthunt.com/products/polylane",
+    "note": "Autonomous agents that continually improve your software",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor",
+    "image": "https://opengraph.githubassets.com/1/lusor-ai/lusor",
+    "by": "★ 922 today",
+    "note": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -296,7 +297,7 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "6.6M views",
+    "by": "6.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -309,9 +310,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Advertising!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
-    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
+    "title": "Best of Stash 2026: Passion Projects!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -319,7 +320,7 @@
     "title": "Apple Watch Series 12: Keep your fitness goals going",
     "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
     "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
-    "by": "5.7M views",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -332,9 +333,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Advertising!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -342,7 +343,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "126K views",
+    "by": "128K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -355,9 +356,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
+    "title": "Best of Stash 2026: Product Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -378,9 +379,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Brand Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
-    "note": "Often blurring the line between art and message, studios and marketers continue to expand their use of brand films (produced primarily for online, social, and out-of-home viewing), taking full advanta",
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -395,9 +396,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Advertising!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
-    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
+    "title": "Best of Stash 2026: Passion Projects!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -417,9 +418,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Advertising!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -440,9 +441,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
+    "title": "Best of Stash 2026: Product Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -462,9 +463,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Brand Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
-    "note": "Often blurring the line between art and message, studios and marketers continue to expand their use of brand films (produced primarily for online, social, and out-of-home viewing), taking full advanta",
+    "title": "Best of Stash 2026: Short Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -503,9 +504,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Advertising!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
-    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
+    "title": "Best of Stash 2026: Passion Projects!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -533,9 +534,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Advertising!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -543,7 +544,7 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.4M views",
+    "by": "9.5M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -564,9 +565,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
+    "title": "Best of Stash 2026: Product Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -671,74 +672,74 @@
   ],
   "post": [
    {
-    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "title": "US Launches Strike on Cuba",
+    "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
+    "title": "I'm Exhausted",
+    "url": "https://news.ycombinator.com/item?id=51083345",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Writing Leads to Thinking",
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "url": "https://news.ycombinator.com/item?id=51061881",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "The bitter lesson of biology: Compute doesn’t always win",
-    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Simpler, Faster, Alternative to Nix",
-    "url": "https://namios.dev/#",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "title": "Pulling up the ladder, locking down the future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "url": "https://tinyapps.org/",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -748,7 +749,7 @@
     "title": "Apple Watch Series 12: Keep your fitness goals going",
     "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
     "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
-    "by": "5.7M views",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -780,7 +781,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "738K views",
+    "by": "744K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -796,7 +797,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "296K views",
+    "by": "297K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -812,7 +813,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "143K views",
+    "by": "146K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -828,7 +829,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "126K views",
+    "by": "128K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
