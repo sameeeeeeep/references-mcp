@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-28T11:42:28.850Z",
+ "updated": "2026-12-29T11:11:43.830Z",
  "media": {
   "ui": [
+   {
+    "title": "Route 66 - Centennial",
+    "url": "https://www.awwwards.com/sites/route-66-centennial",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
+    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Neuralis",
+    "url": "https://www.producthunt.com/products/neuralis",
+    "note": "Self-hosted AI operating system for your team and agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+    "by": "★ 2,028 today",
+    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "VONDER",
     "url": "https://www.awwwards.com/sites/vonder",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "Claude Saved Logins",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Let Claude sign in to websites and keep working for you",
+    "title": "MiniArtisan",
+    "url": "https://www.producthunt.com/products/miniartisan",
+    "note": "Design laser cut book nooks & wooden models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 1,490 today",
-    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+    "by": "★ 2,514 today",
+    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,9 +59,9 @@
     "kind": "award"
    },
    {
-    "title": "NotClass",
-    "url": "https://www.producthunt.com/products/notclass",
-    "note": "A whiteboard with an AI teacher that won’t think for you",
+    "title": "Latte",
+    "url": "https://www.producthunt.com/products/latte",
+    "note": "Queue up Claude Code, close your laptop, go to bed",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -45,7 +69,7 @@
     "title": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,851 today",
+    "by": "★ 1,223 today",
     "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -59,9 +83,9 @@
     "kind": "award"
    },
    {
-    "title": "Conjuro",
-    "url": "https://www.producthunt.com/products/conjuro",
-    "note": "Client calls to tasks to invoices, nothing goes unbilled",
+    "title": "Perplexity Guardian 1 Decider",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "note": "A fast security model that scores threats in one pass",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -69,37 +93,36 @@
     "title": "thisnick/agent-wechat",
     "url": "https://github.com/thisnick/agent-wechat",
     "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
-    "by": "★ 1,183 today",
+    "by": "★ 1,875 today",
     "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Oui Will",
-    "url": "https://www.awwwards.com/sites/oui-will-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
-    "note": "Global Brand & Digital Experience Agency",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "World Model for Agentic Commerce",
-    "url": "https://www.producthunt.com/products/gordon-world-model",
-    "note": "Stress-test your store checkout with AI agents before launch",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 1,547 today",
-    "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Route 66 - Centennial",
+    "url": "https://www.awwwards.com/sites/route-66-centennial",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
+    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "laurent del rey",
+    "url": "https://onepagelove.com/laurent-del-rey",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-laurent-del-1798328840795-desktop.jpg",
+    "note": "Laurent Del Rey shares his personal journey through writing and creative projects as a rotating 3D collage. Screenshots overlap in a sphere against a pale gray backdrop, with understated controls for ",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Neuralis",
+    "url": "https://www.producthunt.com/products/neuralis",
+    "note": "Self-hosted AI operating system for your team and agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "VONDER",
     "url": "https://www.awwwards.com/sites/vonder",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Claude Saved Logins",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Let Claude sign in to websites and keep working for you",
+    "title": "MiniArtisan",
+    "url": "https://www.producthunt.com/products/miniartisan",
+    "note": "Design laser cut book nooks & wooden models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "NotClass",
-    "url": "https://www.producthunt.com/products/notclass",
-    "note": "A whiteboard with an AI teacher that won’t think for you",
+    "title": "Latte",
+    "url": "https://www.producthunt.com/products/latte",
+    "note": "Queue up Claude Code, close your laptop, go to bed",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Conjuro",
-    "url": "https://www.producthunt.com/products/conjuro",
-    "note": "Client calls to tasks to invoices, nothing goes unbilled",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Oui Will",
-    "url": "https://www.awwwards.com/sites/oui-will-2",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae0fc2d07724075809874.jpg",
-    "note": "Global Brand & Digital Experience Agency",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Aren",
-    "url": "https://onepagelove.com/aren",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-aren-powering-1797954397571-desktop.jpg",
-    "note": "Aren is a HIPAA-compliant AI platform that assists nurses with managing their daily shifts. The website balances an enterprise-grade tone with a warmer editorial aesthetic, combining soft blue gradien",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "World Model for Agentic Commerce",
-    "url": "https://www.producthunt.com/products/gordon-world-model",
-    "note": "Stress-test your store checkout with AI agents before launch",
+    "title": "Perplexity Guardian 1 Decider",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "note": "A fast security model that scores threats in one pass",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Claude Saved Logins",
-    "url": "https://www.producthunt.com/products/claude",
-    "note": "Let Claude sign in to websites and keep working for you",
+    "title": "Neuralis",
+    "url": "https://www.producthunt.com/products/neuralis",
+    "note": "Self-hosted AI operating system for your team and agents",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,47 +205,15 @@
     "title": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 1,490 today",
+    "by": "★ 2,028 today",
     "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "NotClass",
-    "url": "https://www.producthunt.com/products/notclass",
-    "note": "A whiteboard with an AI teacher that won’t think for you",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,851 today",
-    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Conjuro",
-    "url": "https://www.producthunt.com/products/conjuro",
-    "note": "Client calls to tasks to invoices, nothing goes unbilled",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "thisnick/agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
-    "by": "★ 1,183 today",
-    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "World Model for Agentic Commerce",
-    "url": "https://www.producthunt.com/products/gordon-world-model",
-    "note": "Stress-test your store checkout with AI agents before launch",
+    "title": "MiniArtisan",
+    "url": "https://www.producthunt.com/products/miniartisan",
+    "note": "Design laser cut book nooks & wooden models",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,40 +221,72 @@
     "title": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 1,547 today",
+    "by": "★ 2,514 today",
     "note": "Autonomous Hacking Agent for Red Team",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "AI Engineering from Scratch",
-    "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-    "note": "From neural nets to production AI in 542 free lessons",
+    "title": "Latte",
+    "url": "https://www.producthunt.com/products/latte",
+    "note": "Queue up Claude Code, close your laptop, go to bed",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "NVIDIA/warp",
-    "url": "https://github.com/NVIDIA/warp",
-    "image": "https://opengraph.githubassets.com/1/NVIDIA/warp",
-    "by": "★ 680 today",
-    "note": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "title": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
+    "by": "★ 1,223 today",
+    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Lanes by Polylane",
-    "url": "https://www.producthunt.com/products/polylane",
-    "note": "Autonomous agents that continually improve your software",
+    "title": "Perplexity Guardian 1 Decider",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "note": "A fast security model that scores threats in one pass",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "lusor-ai/lusor",
-    "url": "https://github.com/lusor-ai/lusor",
-    "image": "https://opengraph.githubassets.com/1/lusor-ai/lusor",
-    "by": "★ 922 today",
-    "note": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "title": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+    "by": "★ 1,875 today",
+    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Ask by AllthingsPM",
+    "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+    "note": "Ask a product question, see who said it and where",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "image": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+    "by": "★ 222 today",
+    "note": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Nuko",
+    "url": "https://www.producthunt.com/products/nuko",
+    "note": "AI-friendly browser-based motion design tool",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "image": "https://opengraph.githubassets.com/1/infiniflow/ragflow",
+    "by": "★ 273 today",
+    "note": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,7 +297,30 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "6.9M views",
+    "by": "7.2M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Microphone Man",
+    "url": "https://vimeo.com/channels/staffpicks/1256597058",
+    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
+    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Best of Stash 2026: Title Design!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
+    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Watch Series 12: Keep your fitness goals going",
+    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
+    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -317,10 +340,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Watch Series 12: Keep your fitness goals going",
-    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
-    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
-    "by": "5.8M views",
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+    "by": "130K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -340,10 +363,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Sneaky Sasquatch: Now play with friends",
-    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
-    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "128K views",
+    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
+    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
+    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
+    "by": "52K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -361,29 +384,6 @@
     "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
-    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
-    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "51K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "LOUIS I. KING OF the SHEEP",
-    "url": "https://vimeo.com/channels/staffpicks/1254212411",
-    "image": "https://i.vimeocdn.com/video/2236059115-a7788b3e9e8c3a1e2d0c59f21f34e1f98c015b05b4bdbef20109320c006645a8-d_960?region=us",
-    "note": "The wind blows a paper crown over the pasture. One of the sheep tries it on. And that is how Louis the sheep becomes Louis I. King of the Sheep. His subjects keep&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "motion": [
@@ -396,9 +396,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Passion Projects!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
-    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
+    "title": "Best of Stash 2026: Title Design!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
+    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -418,9 +418,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Advertising!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
-    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
+    "title": "Best of Stash 2026: Passion Projects!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -441,9 +441,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Advertising!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -463,9 +463,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Short Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-    "note": "Whether as a way to bolster the reel or as relief from briefs and budgets, personal short films provide a welcome outlet for self-expression and experimentation with 2026 delivering a wonderfully dive",
+    "title": "Best of Stash 2026: Product Films!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -483,15 +483,15 @@
     "title": "This AI Company Has No Shame",
     "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
     "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-    "by": "12M views",
+    "by": "13M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Jillon",
-    "url": "https://vimeo.com/channels/staffpicks/1241551115",
-    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
-    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
+    "title": "Microphone Man",
+    "url": "https://vimeo.com/channels/staffpicks/1256597058",
+    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
+    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -504,9 +504,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Passion Projects!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
-    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
+    "title": "Best of Stash 2026: Title Design!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
+    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -519,10 +519,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Undying Pain Of Existence (2025)",
-    "url": "https://vimeo.com/channels/staffpicks/1234009463",
-    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
-    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
+    "title": "The Jillon",
+    "url": "https://vimeo.com/channels/staffpicks/1241551115",
+    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
+    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -534,9 +534,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Advertising!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
-    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
+    "title": "Best of Stash 2026: Passion Projects!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -549,10 +549,10 @@
     "kind": "performance"
    },
    {
-    "title": "A DERAILMENT directed by Nathan Truesdell",
-    "url": "https://vimeo.com/channels/staffpicks/1257643144",
-    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
-    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
+    "title": "The Undying Pain Of Existence (2025)",
+    "url": "https://vimeo.com/channels/staffpicks/1234009463",
+    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
+    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -565,9 +565,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Product Films!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-    "note": "To break out of the noise and chaos of the consumer marketing complex, brands need to elevate their products with outstanding creative and confident execution that grabs attention, ramps up desire, an",
+    "title": "Best of Stash 2026: Advertising!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+    "note": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and rema",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -622,6 +622,22 @@
     "kind": "performance"
    },
    {
+    "title": "To stan or not to stan? That is the question 🎤",
+    "url": "https://www.youtube.com/watch?v=HFu-HRsFYfE",
+    "image": "https://i.ytimg.com/vi/HFu-HRsFYfE/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Counting down to 2027 with the K-pop podcasts that made our year 🎙️💚",
+    "url": "https://www.youtube.com/watch?v=y3OuWYm6qcc",
+    "image": "https://i.ytimg.com/vi/y3OuWYm6qcc/hqdefault.jpg",
+    "by": "0 views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "R&B fans, it’s your time to shine ✨",
     "url": "https://www.youtube.com/watch?v=jsa3eyprHaw",
     "image": "https://i.ytimg.com/vi/jsa3eyprHaw/hqdefault.jpg",
@@ -652,94 +668,78 @@
     "by": "0 views",
     "source": "Latest from brands",
     "kind": "performance"
-   },
-   {
-    "title": "Mi gente Latina, this one’s for you ✊",
-    "url": "https://www.youtube.com/watch?v=dTQfMzQXo-k",
-    "image": "https://i.ytimg.com/vi/dTQfMzQXo-k/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "His favorite songs, his sweetest fan moments, and a few unexpected artists in his listening rotation",
-    "url": "https://www.youtube.com/watch?v=mkVqPTNlY1g",
-    "image": "https://i.ytimg.com/vi/mkVqPTNlY1g/hqdefault.jpg",
-    "by": "0 views",
-    "source": "Latest from brands",
-    "kind": "performance"
    }
   ],
   "post": [
    {
-    "title": "US Launches Strike on Cuba",
-    "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "I'm Exhausted",
-    "url": "https://news.ycombinator.com/item?id=51083345",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Writing Leads to Thinking",
-    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "url": "https://news.ycombinator.com/item?id=51080871",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "M4 Max on Linux: up to 2.8× the battery life",
-    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "title": "What will enter the public domain in 2027?",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "New stool test detects 90% of colorectal cancer cases",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "title": "Major breach of Ansible's official registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Model_Citizens: 40th Chaos Communication Congress",
-    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "title": "OpenSSH 10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Pulling up the ladder, locking down the future",
-    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "url": "https://tinyapps.org/",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -781,7 +781,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "744K views",
+    "by": "749K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -797,7 +797,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "297K views",
+    "by": "298K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -813,7 +813,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "146K views",
+    "by": "148K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -829,7 +829,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "128K views",
+    "by": "130K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
