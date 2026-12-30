@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-29T11:11:43.830Z",
+ "updated": "2026-12-30T10:51:59.126Z",
  "media": {
   "ui": [
    {
-    "title": "Route 66 - Centennial",
-    "url": "https://www.awwwards.com/sites/route-66-centennial",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
-    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
+    "title": "Bloodmotion",
+    "url": "https://www.producthunt.com/products/bloodmotion",
+    "note": "Open-source software to turn HTML to video without a browser",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
    },
    {
-    "title": "Neuralis",
-    "url": "https://www.producthunt.com/products/neuralis",
-    "note": "Self-hosted AI operating system for your team and agents",
+    "title": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "image": "https://opengraph.githubassets.com/1/cursor/plugins",
+    "by": "★ 2,631 today",
+    "note": "Cursor plugin specification and official plugins",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "TapeREC - Cassette Memo",
+    "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+    "note": "A tactile analog cassette voice recorder for iPhone",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -21,23 +29,63 @@
     "title": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 2,028 today",
+    "by": "★ 2,086 today",
     "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "VONDER",
-    "url": "https://www.awwwards.com/sites/vonder",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
-    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
+    "title": "Tesser",
+    "url": "https://www.producthunt.com/products/tesser-2",
+    "note": "A cloud machine for every coding agent and worktree",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
    },
    {
-    "title": "MiniArtisan",
-    "url": "https://www.producthunt.com/products/miniartisan",
-    "note": "Design laser cut book nooks & wooden models",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,134 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Left on README",
+    "url": "https://www.producthunt.com/products/left-on-readme",
+    "note": "See how you treat your coding agents, and what they cost",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "OpenBMB/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "image": "https://opengraph.githubassets.com/1/OpenBMB/VoxCPM",
+    "by": "★ 864 today",
+    "note": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Dingbat",
+    "url": "https://www.producthunt.com/products/dingbat",
+    "note": "A free Mac widget that tells you which app just dinged",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "image": "https://opengraph.githubassets.com/1/pbakaus/impeccable",
+    "by": "★ 561 today",
+    "note": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Remote for Aware Sessions",
+    "url": "https://www.producthunt.com/products/aware-10",
+    "note": "Share a live coding agent session with a link",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -45,69 +93,13 @@
     "title": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 2,514 today",
+    "by": "★ 2,508 today",
     "note": "Autonomous Hacking Agent for Red Team",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Adam Perlis",
-    "url": "https://www.awwwards.com/sites/adam-perlis",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6adb7e67a4b2b657769175.jpg",
-    "note": "Adam Perlis's portfolio opens as a terminal over liquid metal: run it and it installs him. Out of the metal comes Buddy, a 3D chrome head who talks you through the work.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Latte",
-    "url": "https://www.producthunt.com/products/latte",
-    "note": "Queue up Claude Code, close your laptop, go to bed",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,223 today",
-    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Fitosauna",
-    "url": "https://www.awwwards.com/sites/fitosauna",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6abf44a6bff53321409410.jpg",
-    "note": "Fitosauna is a sleek website for indoor saunas. It bridges the trust gap through product-driven UI, dynamic multi-layered hero motion, warm visuals, and conversion-focused UX",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Perplexity Guardian 1 Decider",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "A fast security model that scores threats in one pass",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "thisnick/agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
-    "by": "★ 1,875 today",
-    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
-   {
-    "title": "Route 66 - Centennial",
-    "url": "https://www.awwwards.com/sites/route-66-centennial",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
-    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
    {
     "title": "laurent del rey",
     "url": "https://onepagelove.com/laurent-del-rey",
@@ -117,19 +109,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Neuralis",
-    "url": "https://www.producthunt.com/products/neuralis",
-    "note": "Self-hosted AI operating system for your team and agents",
+    "title": "Bloodmotion",
+    "url": "https://www.producthunt.com/products/bloodmotion",
+    "note": "Open-source software to turn HTML to video without a browser",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "VONDER",
-    "url": "https://www.awwwards.com/sites/vonder",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
-    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Lorenzo Dossi",
@@ -140,19 +124,11 @@
     "kind": "gallery"
    },
    {
-    "title": "MiniArtisan",
-    "url": "https://www.producthunt.com/products/miniartisan",
-    "note": "Design laser cut book nooks & wooden models",
+    "title": "TapeREC - Cassette Memo",
+    "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+    "note": "A tactile analog cassette voice recorder for iPhone",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Adam Perlis",
-    "url": "https://www.awwwards.com/sites/adam-perlis",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6adb7e67a4b2b657769175.jpg",
-    "note": "Adam Perlis's portfolio opens as a terminal over liquid metal: run it and it installs him. Out of the metal comes Buddy, a 3D chrome head who talks you through the work.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Andika Dwi Saputra",
@@ -163,19 +139,11 @@
     "kind": "gallery"
    },
    {
-    "title": "Latte",
-    "url": "https://www.producthunt.com/products/latte",
-    "note": "Queue up Claude Code, close your laptop, go to bed",
+    "title": "Tesser",
+    "url": "https://www.producthunt.com/products/tesser-2",
+    "note": "A cloud machine for every coding agent and worktree",
     "source": "Product Hunt · Today",
     "kind": "trending"
-   },
-   {
-    "title": "Fitosauna",
-    "url": "https://www.awwwards.com/sites/fitosauna",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6abf44a6bff53321409410.jpg",
-    "note": "Fitosauna is a sleek website for indoor saunas. It bridges the trust gap through product-driven UI, dynamic multi-layered hero motion, warm visuals, and conversion-focused UX",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
    },
    {
     "title": "Don’t Do Drugs Studio",
@@ -186,18 +154,64 @@
     "kind": "gallery"
    },
    {
-    "title": "Perplexity Guardian 1 Decider",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "A fast security model that scores threats in one pass",
+    "title": "Left on README",
+    "url": "https://www.producthunt.com/products/left-on-readme",
+    "note": "See how you treat your coding agents, and what they cost",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "Aren",
+    "url": "https://onepagelove.com/aren",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-aren-powering-1797954397571-desktop.jpg",
+    "note": "Aren is a HIPAA-compliant AI platform that assists nurses with managing their daily shifts. The website balances an enterprise-grade tone with a warmer editorial aesthetic, combining soft blue gradien",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Dingbat",
+    "url": "https://www.producthunt.com/products/dingbat",
+    "note": "A free Mac widget that tells you which app just dinged",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "No Limit",
+    "url": "https://onepagelove.com/no-limit",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/no-limit-poker-bot-landing-page-preview.png",
+    "note": "No Limit is a pokerbot building tournament for university students and recent graduates, with regional competitions and a $100K grand prize. The page resembles a technical research dossier, combining ",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Remote for Aware Sessions",
+    "url": "https://www.producthunt.com/products/aware-10",
+    "note": "Share a live coding agent session with a link",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "Neuralis",
-    "url": "https://www.producthunt.com/products/neuralis",
-    "note": "Self-hosted AI operating system for your team and agents",
+    "title": "Bloodmotion",
+    "url": "https://www.producthunt.com/products/bloodmotion",
+    "note": "Open-source software to turn HTML to video without a browser",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "image": "https://opengraph.githubassets.com/1/cursor/plugins",
+    "by": "★ 2,631 today",
+    "note": "Cursor plugin specification and official plugins",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "TapeREC - Cassette Memo",
+    "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+    "note": "A tactile analog cassette voice recorder for iPhone",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +219,63 @@
     "title": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 2,028 today",
+    "by": "★ 2,086 today",
     "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "MiniArtisan",
-    "url": "https://www.producthunt.com/products/miniartisan",
-    "note": "Design laser cut book nooks & wooden models",
+    "title": "Tesser",
+    "url": "https://www.producthunt.com/products/tesser-2",
+    "note": "A cloud machine for every coding agent and worktree",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,134 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Left on README",
+    "url": "https://www.producthunt.com/products/left-on-readme",
+    "note": "See how you treat your coding agents, and what they cost",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "OpenBMB/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "image": "https://opengraph.githubassets.com/1/OpenBMB/VoxCPM",
+    "by": "★ 864 today",
+    "note": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Dingbat",
+    "url": "https://www.producthunt.com/products/dingbat",
+    "note": "A free Mac widget that tells you which app just dinged",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "image": "https://opengraph.githubassets.com/1/pbakaus/impeccable",
+    "by": "★ 561 today",
+    "note": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Remote for Aware Sessions",
+    "url": "https://www.producthunt.com/products/aware-10",
+    "note": "Share a live coding agent session with a link",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,72 +283,8 @@
     "title": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
-    "by": "★ 2,514 today",
+    "by": "★ 2,508 today",
     "note": "Autonomous Hacking Agent for Red Team",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Latte",
-    "url": "https://www.producthunt.com/products/latte",
-    "note": "Queue up Claude Code, close your laptop, go to bed",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "image": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
-    "by": "★ 1,223 today",
-    "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Perplexity Guardian 1 Decider",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "note": "A fast security model that scores threats in one pass",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "thisnick/agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
-    "by": "★ 1,875 today",
-    "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Ask by AllthingsPM",
-    "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
-    "note": "Ask a product question, see who said it and where",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "shinyobjectz/raea",
-    "url": "https://github.com/shinyobjectz/raea",
-    "image": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
-    "by": "★ 222 today",
-    "note": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Nuko",
-    "url": "https://www.producthunt.com/products/nuko",
-    "note": "AI-friendly browser-based motion design tool",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "infiniflow/ragflow",
-    "url": "https://github.com/infiniflow/ragflow",
-    "image": "https://opengraph.githubassets.com/1/infiniflow/ragflow",
-    "by": "★ 273 today",
-    "note": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,15 +295,15 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "7.2M views",
+    "by": "7.4M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Microphone Man",
-    "url": "https://vimeo.com/channels/staffpicks/1256597058",
-    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
-    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
+    "title": "The Pitch",
+    "url": "https://vimeo.com/channels/staffpicks/1257685567",
+    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
+    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -325,10 +323,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Jillon",
-    "url": "https://vimeo.com/channels/staffpicks/1241551115",
-    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
-    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
+    "title": "Microphone Man",
+    "url": "https://vimeo.com/channels/staffpicks/1256597058",
+    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
+    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -343,15 +341,15 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "130K views",
+    "by": "133K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Undying Pain Of Existence (2025)",
-    "url": "https://vimeo.com/channels/staffpicks/1234009463",
-    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
-    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
+    "title": "The Jillon",
+    "url": "https://vimeo.com/channels/staffpicks/1241551115",
+    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
+    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -371,10 +369,10 @@
     "kind": "performance"
    },
    {
-    "title": "A DERAILMENT directed by Nathan Truesdell",
-    "url": "https://vimeo.com/channels/staffpicks/1257643144",
-    "image": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_960?region=us",
-    "note": "Directed and Edited by Nathan Truesdell  Produced by Kat Nguyen Will Lennon  Music by Longmont Potion Castle  Executive Producers John Wilson  Consulting Producer LOREN&hellip;",
+    "title": "The Undying Pain Of Existence (2025)",
+    "url": "https://vimeo.com/channels/staffpicks/1234009463",
+    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
+    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -488,10 +486,10 @@
     "kind": "performance"
    },
    {
-    "title": "Microphone Man",
-    "url": "https://vimeo.com/channels/staffpicks/1256597058",
-    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
-    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
+    "title": "The Pitch",
+    "url": "https://vimeo.com/channels/staffpicks/1257685567",
+    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
+    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -514,15 +512,15 @@
     "title": "The Most Terrifying Virus on Earth",
     "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
     "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-    "by": "10M views",
+    "by": "11M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Jillon",
-    "url": "https://vimeo.com/channels/staffpicks/1241551115",
-    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
-    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
+    "title": "Microphone Man",
+    "url": "https://vimeo.com/channels/staffpicks/1256597058",
+    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
+    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -544,15 +542,15 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.5M views",
+    "by": "9.6M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Undying Pain Of Existence (2025)",
-    "url": "https://vimeo.com/channels/staffpicks/1234009463",
-    "image": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
-    "note": "A nude model is posing with statuesque stillness for an elite drawing class &ndash; until an unfortunate mosquito bite challenges his self-control. Driven to madness&hellip;",
+    "title": "The Jillon",
+    "url": "https://vimeo.com/channels/staffpicks/1241551115",
+    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
+    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -672,74 +670,74 @@
   ],
   "post": [
    {
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Fraude – Anthropic Wall of Shame",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Time to DeClaude",
-    "url": "https://de-claude.net/",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "The Mind of a DeepSeek Engineer",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "What will enter the public domain in 2027?",
-    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Major breach of Ansible's official registry",
-    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Claymation with Three.js",
-    "url": "https://github.com/fournarin/claymation",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "OpenSSH 10.7",
-    "url": "https://www.openssh.org/releasenotes.html",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "SomebodyGPT – Humans Replace AI",
-    "url": "https://somebodygpt.com/",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -754,10 +752,10 @@
     "kind": "performance"
    },
    {
-    "title": "Simple Humanity",
-    "url": "https://www.adsoftheworld.com/campaigns/simple-humanity",
-    "image": "https://image.adsoftheworld.com/d4reaik244y794wp1c8i7yh67zx3",
-    "by": "O2 Slovakia",
+    "title": "Big gifts. A little secret.",
+    "url": "https://www.adsoftheworld.com/campaigns/big-gifts-a-little-secret",
+    "image": "https://image.adsoftheworld.com/kpqrhg2gos2n54euqn381dxqsavj",
+    "by": "Kiwi Post",
     "source": "Ads of the World",
     "kind": "gallery"
    },
@@ -770,6 +768,38 @@
     "kind": "performance"
    },
    {
+    "title": "On the Georgian road",
+    "url": "https://www.adsoftheworld.com/campaigns/on-the-georgian-road",
+    "image": "https://image.adsoftheworld.com/2fdg8jjc4fmnz5bk6c80rcvshzfy",
+    "by": "Mazda Center Tegeta",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
+    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
+    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
+    "by": "755K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Simple Humanity",
+    "url": "https://www.adsoftheworld.com/campaigns/simple-humanity",
+    "image": "https://image.adsoftheworld.com/d4reaik244y794wp1c8i7yh67zx3",
+    "by": "O2 Slovakia",
+    "source": "Ads of the World",
+    "kind": "gallery"
+   },
+   {
+    "title": "2026 Wrapped: The Great Reveal",
+    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
+    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "by": "299K views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
     "title": "We Make the Coffee. You Make It Starbucks",
     "url": "https://www.adsoftheworld.com/campaigns/we-make-the-coffee-you-make-it-starbucks",
     "image": "https://aor-images-prod.s3.amazonaws.com/d162356fymvrg7hohg1nshi9s2y2",
@@ -778,10 +808,10 @@
     "kind": "gallery"
    },
    {
-    "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
-    "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
-    "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "749K views",
+    "title": "The Chase | Swoosh TC: Provo | Nike",
+    "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
+    "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
+    "by": "151K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -794,42 +824,10 @@
     "kind": "gallery"
    },
    {
-    "title": "2026 Wrapped: The Great Reveal",
-    "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
-    "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "298K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "The Bag",
-    "url": "https://www.adsoftheworld.com/campaigns/the-bag-75ba2f3a-bd2f-41e4-b744-48553de36b2e",
-    "image": "https://image.adsoftheworld.com/1wbcur5bloxxay4fi2xnqx2jff1s",
-    "by": "Wong",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
-    "title": "The Chase | Swoosh TC: Provo | Nike",
-    "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
-    "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "148K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Steal of the Season",
-    "url": "https://www.adsoftheworld.com/campaigns/steal-of-the-season",
-    "image": "https://image.adsoftheworld.com/70tauli1720lkcqztd1wjqggolz6",
-    "by": "maurices",
-    "source": "Ads of the World",
-    "kind": "gallery"
-   },
-   {
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "130K views",
+    "by": "133K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
