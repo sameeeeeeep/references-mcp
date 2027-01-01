@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T11:09:00.437Z",
+ "updated": "2027-01-01T11:15:42.429Z",
  "media": {
   "ui": [
+   {
+    "title": "Orchestrated",
+    "url": "https://www.awwwards.com/sites/orchestrated",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae4c63408691400596851.jpg",
+    "note": "My motion-first portfolio. A WebGL world that lights up and responds, with blissful micro interactions and generative sound.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "VM Bridge",
+    "url": "https://www.producthunt.com/products/vm-bridge",
+    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
+    "by": "★ 1,568 today",
+    "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Andreas Portfolio",
     "url": "https://www.awwwards.com/sites/andreas-portfolio",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "0security",
-    "url": "https://www.producthunt.com/products/0security",
-    "note": "Open source AI agents that find and fix security holes",
+    "title": "Spotyum",
+    "url": "https://www.producthunt.com/products/spotyum",
+    "note": "See food in a video? Get its name, then order or cook it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 2,326 today",
-    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,052 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Notion Custom Blocks",
-    "url": "https://www.producthunt.com/products/notion",
-    "note": "Build your own tools inside Notion by describing them",
+    "title": "Grumbo",
+    "url": "https://www.producthunt.com/products/grumbo",
+    "note": "A goblin that forces you back to work when your agent’s done",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,689 today",
-    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
+    "by": "★ 912 today",
+    "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,52 +83,28 @@
     "kind": "award"
    },
    {
-    "title": "Firecrawl People Search",
-    "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-    "note": "Search 250M+ people directly in ChatGPT and Claude",
+    "title": "Lucebox",
+    "url": "https://www.producthunt.com/products/lucebox",
+    "note": "Run your coding agents on a box under your desk",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "KeygraphHQ/shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "image": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
-    "by": "★ 178 today",
-    "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "VONDER",
-    "url": "https://www.awwwards.com/sites/vonder",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
-    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "ActionMeshV2 by Meta",
-    "url": "https://www.producthunt.com/products/meta",
-    "note": "Turn a video into a moving 3D model",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "image": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
-    "by": "★ 403 today",
-    "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "title": "t8y2/motty",
+    "url": "https://github.com/t8y2/motty",
+    "image": "https://opengraph.githubassets.com/1/t8y2/motty",
+    "by": "★ 271 today",
+    "note": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
    {
-    "title": "Andreas Portfolio",
-    "url": "https://www.awwwards.com/sites/andreas-portfolio",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad4904396a37106908711.jpg",
-    "note": "Design engineer portfolio inspired by the sky, where texture, typography, layout, interactions and animation come together to create a precise yet playful experience with a feeling.",
+    "title": "Orchestrated",
+    "url": "https://www.awwwards.com/sites/orchestrated",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae4c63408691400596851.jpg",
+    "note": "My motion-first portfolio. A WebGL world that lights up and responds, with blissful micro interactions and generative sound.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -117,17 +117,17 @@
     "kind": "gallery"
    },
    {
-    "title": "0security",
-    "url": "https://www.producthunt.com/products/0security",
-    "note": "Open source AI agents that find and fix security holes",
+    "title": "VM Bridge",
+    "url": "https://www.producthunt.com/products/vm-bridge",
+    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Pyzhevsky",
-    "url": "https://www.awwwards.com/sites/pyzhevsky",
-    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf39284cbc5599469926.jpg",
-    "note": "Cutting-edge website for a luxury real estate project",
+    "title": "Andreas Portfolio",
+    "url": "https://www.awwwards.com/sites/andreas-portfolio",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ad4904396a37106908711.jpg",
+    "note": "Design engineer portfolio inspired by the sky, where texture, typography, layout, interactions and animation come together to create a precise yet playful experience with a feeling.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -140,17 +140,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Notion Custom Blocks",
-    "url": "https://www.producthunt.com/products/notion",
-    "note": "Build your own tools inside Notion by describing them",
+    "title": "Spotyum",
+    "url": "https://www.producthunt.com/products/spotyum",
+    "note": "See food in a video? Get its name, then order or cook it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "Route 66 - Centennial",
-    "url": "https://www.awwwards.com/sites/route-66-centennial",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
-    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
+    "title": "Pyzhevsky",
+    "url": "https://www.awwwards.com/sites/pyzhevsky",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6acf39284cbc5599469926.jpg",
+    "note": "Cutting-edge website for a luxury real estate project",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -163,17 +163,17 @@
     "kind": "gallery"
    },
    {
-    "title": "Firecrawl People Search",
-    "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-    "note": "Search 250M+ people directly in ChatGPT and Claude",
+    "title": "Grumbo",
+    "url": "https://www.producthunt.com/products/grumbo",
+    "note": "A goblin that forces you back to work when your agent’s done",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "VONDER",
-    "url": "https://www.awwwards.com/sites/vonder",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8ad4cbfb74801504121.png",
-    "note": "An intelligent eyewear company built around presence, elegance, and privacy.",
+    "title": "Route 66 - Centennial",
+    "url": "https://www.awwwards.com/sites/route-66-centennial",
+    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
+    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
     "source": "Awwwards · Sites of the Day",
     "kind": "award"
    },
@@ -186,34 +186,34 @@
     "kind": "gallery"
    },
    {
-    "title": "ActionMeshV2 by Meta",
-    "url": "https://www.producthunt.com/products/meta",
-    "note": "Turn a video into a moving 3D model",
+    "title": "Lucebox",
+    "url": "https://www.producthunt.com/products/lucebox",
+    "note": "Run your coding agents on a box under your desk",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "0security",
-    "url": "https://www.producthunt.com/products/0security",
-    "note": "Open source AI agents that find and fix security holes",
+    "title": "VM Bridge",
+    "url": "https://www.producthunt.com/products/vm-bridge",
+    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "image": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
-    "by": "★ 2,326 today",
-    "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
+    "by": "★ 1,568 today",
+    "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Notion Custom Blocks",
-    "url": "https://www.producthunt.com/products/notion",
-    "note": "Build your own tools inside Notion by describing them",
+    "title": "Spotyum",
+    "url": "https://www.producthunt.com/products/spotyum",
+    "note": "See food in a video? Get its name, then order or cook it",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,63 +221,15 @@
     "title": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,689 today",
+    "by": "★ 1,052 today",
     "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Firecrawl People Search",
-    "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-    "note": "Search 250M+ people directly in ChatGPT and Claude",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "KeygraphHQ/shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "image": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
-    "by": "★ 178 today",
-    "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "ActionMeshV2 by Meta",
-    "url": "https://www.producthunt.com/products/meta",
-    "note": "Turn a video into a moving 3D model",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "image": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
-    "by": "★ 403 today",
-    "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Unsloth Creative Studio",
-    "url": "https://www.producthunt.com/products/unsloth",
-    "note": "Create images, video and audio with local AI",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "soxoj/maigret",
-    "url": "https://github.com/soxoj/maigret",
-    "image": "https://opengraph.githubassets.com/1/soxoj/maigret",
-    "by": "★ 134 today",
-    "note": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "blood-dav",
-    "url": "https://www.producthunt.com/products/blood-dav",
-    "note": "WebDAV in one binary. Written in Blood.",
+    "title": "Grumbo",
+    "url": "https://www.producthunt.com/products/grumbo",
+    "note": "A goblin that forces you back to work when your agent’s done",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,8 +237,56 @@
     "title": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 515 today",
+    "by": "★ 912 today",
     "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Lucebox",
+    "url": "https://www.producthunt.com/products/lucebox",
+    "note": "Run your coding agents on a box under your desk",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "t8y2/motty",
+    "url": "https://github.com/t8y2/motty",
+    "image": "https://opengraph.githubassets.com/1/t8y2/motty",
+    "by": "★ 271 today",
+    "note": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Graphify",
+    "url": "https://www.producthunt.com/products/graphify-4",
+    "note": "An open source map of your codebase for your coding agents",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "AlexsJones/llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "image": "https://opengraph.githubassets.com/1/AlexsJones/llmfit",
+    "by": "★ 37 today",
+    "note": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
+   {
+    "title": "Omi TeamUp",
+    "url": "https://www.producthunt.com/products/omi-teamup",
+    "note": "AI teammates with their own computer",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "OpenBMB/MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "image": "https://opengraph.githubassets.com/1/OpenBMB/MiniCPM-o",
+    "by": "★ 365 today",
+    "note": "See, listen, and speak while thinking and acting.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
@@ -297,15 +297,15 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "7.7M views",
+    "by": "8.1M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
-    "url": "https://vimeo.com/channels/staffpicks/1170851093",
-    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
-    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
+    "title": "BABY BROTHER by Berthold Wahjudi",
+    "url": "https://vimeo.com/channels/staffpicks/1258799605",
+    "image": "https://i.vimeocdn.com/video/2243129178-bc604a4f95e7870a51642fff86aad8bfc7e25516ce820996028b269e9bce5cf1-d_960?region=us",
+    "note": "Eleven-year-old BENNI always has to take crap from his older brother PASCAL. But when Pascal has a moment of weakness on New Year's Eve, Benni senses his chance&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -326,10 +326,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Pitch",
-    "url": "https://vimeo.com/channels/staffpicks/1257685567",
-    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
-    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
+    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
+    "url": "https://vimeo.com/channels/staffpicks/1170851093",
+    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
+    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -344,15 +344,15 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "135K views",
+    "by": "137K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Microphone Man",
-    "url": "https://vimeo.com/channels/staffpicks/1256597058",
-    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
-    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
+    "title": "The Pitch",
+    "url": "https://vimeo.com/channels/staffpicks/1257685567",
+    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
+    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -367,15 +367,15 @@
     "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
     "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
     "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "52K views",
+    "by": "53K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Jillon",
-    "url": "https://vimeo.com/channels/staffpicks/1241551115",
-    "image": "https://i.vimeocdn.com/video/2219602471-08166bfdb4a21f259ef92d32daf91670bfe528848eee1738f755cb33a6a737ab-d_960?region=us",
-    "note": "jill - flip webster john - richard syms narrator - richard ayoade jillon - cosmo wellings  priest - kevin eldon   director - arthur studholme writer - harry hill director&hellip;",
+    "title": "Microphone Man",
+    "url": "https://vimeo.com/channels/staffpicks/1256597058",
+    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
+    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -490,10 +490,10 @@
     "kind": "performance"
    },
    {
-    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
-    "url": "https://vimeo.com/channels/staffpicks/1170851093",
-    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
-    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
+    "title": "BABY BROTHER by Berthold Wahjudi",
+    "url": "https://vimeo.com/channels/staffpicks/1258799605",
+    "image": "https://i.vimeocdn.com/video/2243129178-bc604a4f95e7870a51642fff86aad8bfc7e25516ce820996028b269e9bce5cf1-d_960?region=us",
+    "note": "Eleven-year-old BENNI always has to take crap from his older brother PASCAL. But when Pascal has a moment of weakness on New Year's Eve, Benni senses his chance&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -522,10 +522,10 @@
     "kind": "performance"
    },
    {
-    "title": "The Pitch",
-    "url": "https://vimeo.com/channels/staffpicks/1257685567",
-    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
-    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
+    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
+    "url": "https://vimeo.com/channels/staffpicks/1170851093",
+    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
+    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -547,15 +547,15 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.7M views",
+    "by": "9.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "Microphone Man",
-    "url": "https://vimeo.com/channels/staffpicks/1256597058",
-    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
-    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
+    "title": "The Pitch",
+    "url": "https://vimeo.com/channels/staffpicks/1257685567",
+    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
+    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -675,74 +675,74 @@
   ],
   "post": [
    {
-    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "title": "What do people do all day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Cryptographic Algorithm Transitions",
-    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "RSS is the modern web at a more sensible pace",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "title": "Ask HN: Good alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "SpaceX used Anthropic AI to train Grok",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Down the USB-C rabbit hole",
-    "url": "https://chuck.is/usb-c/",
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Ladybird is now available for Windows",
-    "url": "https://ladybird.org/posts/windows-alpha/",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Vegetables are now half as nutritious than 60 years ago?",
-    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "title": "Most frontier labs are tracking you, and you cannot stop them",
+    "url": "https://awfulaitools.com/blog",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "How LLMs work, an intuitive and visual guide",
-    "url": "https://www.jonathanlhuang.com/llms/",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "Shrooms.md – recreational drugs for your agent",
-    "url": "https://github.com/xraymemory/shrooms.md",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-    "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
     "source": "Hacker News · Best",
     "kind": "performance"
    },
    {
-    "title": "A list of websites that are closed for the holidays",
-    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "title": "4chan has now banned real pornography site-wide",
+    "url": "https://news.ycombinator.com/item?id=51131916",
     "source": "Hacker News · Best",
     "kind": "performance"
    }
@@ -784,7 +784,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "760K views",
+    "by": "767K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -800,7 +800,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "300K views",
+    "by": "301K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -816,7 +816,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "153K views",
+    "by": "156K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -832,7 +832,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "135K views",
+    "by": "137K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
