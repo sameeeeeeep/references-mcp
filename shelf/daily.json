@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T11:15:42.429Z",
+ "updated": "2027-01-02T10:30:10.338Z",
  "media": {
   "ui": [
+   {
+    "title": "Studio PLATO",
+    "url": "https://www.awwwards.com/sites/studio-plato",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae229f145f16695075500.jpg",
+    "note": "A website for Studio PLATO that translates their contemporary taste into a considered digital experience, highlighting the quality, detail, and expertise behind their interiors.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Pastry",
+    "url": "https://www.producthunt.com/products/pastry-2",
+    "note": "A Mac design app you share with Claude, Codex and Cursor",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
+   {
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
+    "by": "★ 1,564 today",
+    "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
+    "source": "GitHub Trending",
+    "kind": "trending"
+   },
    {
     "title": "Orchestrated",
     "url": "https://www.awwwards.com/sites/orchestrated",
@@ -11,18 +35,18 @@
     "kind": "award"
    },
    {
-    "title": "VM Bridge",
-    "url": "https://www.producthunt.com/products/vm-bridge",
-    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
+    "title": "Agent Doctor",
+    "url": "https://www.producthunt.com/products/agent-doctor",
+    "note": "Your AI agent got it wrong. Let a domain expert fix it.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "physicsdolphin/nv-uefi-unlocker",
-    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
-    "by": "★ 1,568 today",
-    "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
+    "by": "★ 1,051 today",
+    "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -35,18 +59,18 @@
     "kind": "award"
    },
    {
-    "title": "Spotyum",
-    "url": "https://www.producthunt.com/products/spotyum",
-    "note": "See food in a video? Get its name, then order or cook it",
+    "title": "iClare Mail",
+    "url": "https://www.producthunt.com/products/iclare-mail",
+    "note": "Open-source email client with an AI agent you control",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
    {
-    "title": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,052 today",
-    "note": "Skills for Real Engineers. Straight from my .agents directory.",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
+    "by": "★ 909 today",
+    "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
@@ -59,33 +83,9 @@
     "kind": "award"
    },
    {
-    "title": "Grumbo",
-    "url": "https://www.producthunt.com/products/grumbo",
-    "note": "A goblin that forces you back to work when your agent’s done",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 912 today",
-    "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "source": "GitHub Trending",
-    "kind": "trending"
-   },
-   {
-    "title": "Route 66 - Centennial",
-    "url": "https://www.awwwards.com/sites/route-66-centennial",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
-    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Lucebox",
-    "url": "https://www.producthunt.com/products/lucebox",
-    "note": "Run your coding agents on a box under your desk",
+    "title": "Repertoire",
+    "url": "https://www.producthunt.com/products/repertoire-2",
+    "note": "Find and reuse your Claude Code, Codex and Cursor prompts",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -93,13 +93,36 @@
     "title": "t8y2/motty",
     "url": "https://github.com/t8y2/motty",
     "image": "https://opengraph.githubassets.com/1/t8y2/motty",
-    "by": "★ 271 today",
+    "by": "★ 124 today",
     "note": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
     "source": "GitHub Trending",
     "kind": "trending"
    }
   ],
   "landing": [
+   {
+    "title": "Studio PLATO",
+    "url": "https://www.awwwards.com/sites/studio-plato",
+    "image": "https://www.awwwards.com/awards/submissions/2026/10/6ae229f145f16695075500.jpg",
+    "note": "A website for Studio PLATO that translates their contemporary taste into a considered digital experience, highlighting the quality, detail, and expertise behind their interiors.",
+    "source": "Awwwards · Sites of the Day",
+    "kind": "award"
+   },
+   {
+    "title": "Supah",
+    "url": "https://onepagelove.com/supah",
+    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/supah-funk-portfolio-preview.png",
+    "note": "Supah is creative developer Fabio Ottaviani’s portfolio, showcasing selected client work and personal projects. Oversized black type on a grainy off-white background gives the page a poster-like feel,",
+    "source": "One Page Love",
+    "kind": "gallery"
+   },
+   {
+    "title": "Pastry",
+    "url": "https://www.producthunt.com/products/pastry-2",
+    "note": "A Mac design app you share with Claude, Codex and Cursor",
+    "source": "Product Hunt · Today",
+    "kind": "trending"
+   },
    {
     "title": "Orchestrated",
     "url": "https://www.awwwards.com/sites/orchestrated",
@@ -117,9 +140,9 @@
     "kind": "gallery"
    },
    {
-    "title": "VM Bridge",
-    "url": "https://www.producthunt.com/products/vm-bridge",
-    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
+    "title": "Agent Doctor",
+    "url": "https://www.producthunt.com/products/agent-doctor",
+    "note": "Your AI agent got it wrong. Let a domain expert fix it.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -140,9 +163,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Spotyum",
-    "url": "https://www.producthunt.com/products/spotyum",
-    "note": "See food in a video? Get its name, then order or cook it",
+    "title": "iClare Mail",
+    "url": "https://www.producthunt.com/products/iclare-mail",
+    "note": "Open-source email client with an AI agent you control",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -163,41 +186,18 @@
     "kind": "gallery"
    },
    {
-    "title": "Grumbo",
-    "url": "https://www.producthunt.com/products/grumbo",
-    "note": "A goblin that forces you back to work when your agent’s done",
-    "source": "Product Hunt · Today",
-    "kind": "trending"
-   },
-   {
-    "title": "Route 66 - Centennial",
-    "url": "https://www.awwwards.com/sites/route-66-centennial",
-    "image": "https://www.awwwards.com/awards/submissions/2026/11/6ae8e79f531ed469374470.jpg",
-    "note": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
-    "source": "Awwwards · Sites of the Day",
-    "kind": "award"
-   },
-   {
-    "title": "Andika Dwi Saputra",
-    "url": "https://onepagelove.com/andika-dwi-saputra",
-    "image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=1200,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-andika-dwi-1798319705908-desktop.jpg",
-    "note": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, whi",
-    "source": "One Page Love",
-    "kind": "gallery"
-   },
-   {
-    "title": "Lucebox",
-    "url": "https://www.producthunt.com/products/lucebox",
-    "note": "Run your coding agents on a box under your desk",
+    "title": "Repertoire",
+    "url": "https://www.producthunt.com/products/repertoire-2",
+    "note": "Find and reuse your Claude Code, Codex and Cursor prompts",
     "source": "Product Hunt · Today",
     "kind": "trending"
    }
   ],
   "app": [
    {
-    "title": "VM Bridge",
-    "url": "https://www.producthunt.com/products/vm-bridge",
-    "note": "Run Google Antigravity on cloud VMs that sleep when idle",
+    "title": "Pastry",
+    "url": "https://www.producthunt.com/products/pastry-2",
+    "note": "A Mac design app you share with Claude, Codex and Cursor",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -205,15 +205,15 @@
     "title": "physicsdolphin/nv-uefi-unlocker",
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
-    "by": "★ 1,568 today",
+    "by": "★ 1,564 today",
     "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Spotyum",
-    "url": "https://www.producthunt.com/products/spotyum",
-    "note": "See food in a video? Get its name, then order or cook it",
+    "title": "Agent Doctor",
+    "url": "https://www.producthunt.com/products/agent-doctor",
+    "note": "Your AI agent got it wrong. Let a domain expert fix it.",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -221,15 +221,15 @@
     "title": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-    "by": "★ 1,052 today",
+    "by": "★ 1,051 today",
     "note": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Grumbo",
-    "url": "https://www.producthunt.com/products/grumbo",
-    "note": "A goblin that forces you back to work when your agent’s done",
+    "title": "iClare Mail",
+    "url": "https://www.producthunt.com/products/iclare-mail",
+    "note": "Open-source email client with an AI agent you control",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -237,15 +237,15 @@
     "title": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
-    "by": "★ 912 today",
+    "by": "★ 909 today",
     "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Lucebox",
-    "url": "https://www.producthunt.com/products/lucebox",
-    "note": "Run your coding agents on a box under your desk",
+    "title": "Repertoire",
+    "url": "https://www.producthunt.com/products/repertoire-2",
+    "note": "Find and reuse your Claude Code, Codex and Cursor prompts",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -253,15 +253,15 @@
     "title": "t8y2/motty",
     "url": "https://github.com/t8y2/motty",
     "image": "https://opengraph.githubassets.com/1/t8y2/motty",
-    "by": "★ 271 today",
+    "by": "★ 124 today",
     "note": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Graphify",
-    "url": "https://www.producthunt.com/products/graphify-4",
-    "note": "An open source map of your codebase for your coding agents",
+    "title": "Timbrel",
+    "url": "https://www.producthunt.com/products/timbrel",
+    "note": "Split any song into stems and play your part",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -269,15 +269,15 @@
     "title": "AlexsJones/llmfit",
     "url": "https://github.com/AlexsJones/llmfit",
     "image": "https://opengraph.githubassets.com/1/AlexsJones/llmfit",
-    "by": "★ 37 today",
+    "by": "★ 45 today",
     "note": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "source": "GitHub Trending",
     "kind": "trending"
    },
    {
-    "title": "Omi TeamUp",
-    "url": "https://www.producthunt.com/products/omi-teamup",
-    "note": "AI teammates with their own computer",
+    "title": "Spotter",
+    "url": "https://www.producthunt.com/products/spotter-7",
+    "note": "See every window on your Mac, and where it is",
     "source": "Product Hunt · Today",
     "kind": "trending"
    },
@@ -285,7 +285,7 @@
     "title": "OpenBMB/MiniCPM-o",
     "url": "https://github.com/OpenBMB/MiniCPM-o",
     "image": "https://opengraph.githubassets.com/1/OpenBMB/MiniCPM-o",
-    "by": "★ 365 today",
+    "by": "★ 362 today",
     "note": "See, listen, and speak while thinking and acting.",
     "source": "GitHub Trending",
     "kind": "trending"
@@ -297,7 +297,31 @@
     "title": "Introducing Notion Notetaker",
     "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
     "image": "https://i.ytimg.com/vi/cpGUz4a8W1A/hqdefault.jpg",
-    "by": "8.1M views",
+    "by": "8.6M views",
+    "source": "Latest from brands",
+    "kind": "performance"
+   },
+   {
+    "title": "Phantasmagoric",
+    "url": "https://vimeo.com/channels/staffpicks/1245187922",
+    "image": "https://i.vimeocdn.com/video/2225652715-28e7e00c40842da7c5586847f84209e83ef3d717f1265a282b7500e8661cc4df-d_960?region=us",
+    "note": "Phantasmagoric is a visually immersive short film that reimagines physical activity through the lens of video feedback and analog distortion. Merging footage with&hellip;",
+    "source": "Vimeo Staff Picks",
+    "kind": "gallery"
+   },
+   {
+    "title": "Writer Felipe Valério Discovers He’s Also a Filmmaker",
+    "url": "https://www.stashmedia.tv/writer-felipe-valerio-discovers-hes-also-a-filmmaker/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/GASP-Short-Film-by-Felipe-Valerio-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Brazilian writer and verbal branding veteran Felipe Valério recently made the leap from words to motion with two standout short films created with generative AI — a creative shift that uncovered his l",
+    "source": "STASH",
+    "kind": "gallery"
+   },
+   {
+    "title": "Apple Watch Series 12: Keep your fitness goals going",
+    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
+    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+    "by": "5.8M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -318,10 +342,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Apple Watch Series 12: Keep your fitness goals going",
-    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
-    "image": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
-    "by": "5.8M views",
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+    "by": "138K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -341,10 +365,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Sneaky Sasquatch: Now play with friends",
-    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
-    "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "137K views",
+    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
+    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
+    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
+    "by": "53K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -362,29 +386,6 @@
     "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
     "source": "STASH",
     "kind": "gallery"
-   },
-   {
-    "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
-    "url": "https://www.youtube.com/watch?v=TAf-SamWKWI",
-    "image": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
-    "by": "53K views",
-    "source": "Latest from brands",
-    "kind": "performance"
-   },
-   {
-    "title": "Microphone Man",
-    "url": "https://vimeo.com/channels/staffpicks/1256597058",
-    "image": "https://i.vimeocdn.com/video/2239622613-5af874ae58ed7e6d6e9c97e405af2afcd269e3bb210f5341addda4585c7f8039-d_960?region=us",
-    "note": "A film about a guy with a microphone.  Starring- Jackie Green Directed by- Chadrick Preuss Director of Photography- Patrick Krum Produced by Patrick Krum &amp; Chadrick&hellip;",
-    "source": "Vimeo Staff Picks",
-    "kind": "gallery"
-   },
-   {
-    "title": "Best of Stash 2026: Passion Projects!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
-    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
-    "source": "STASH",
-    "kind": "gallery"
    }
   ],
   "motion": [
@@ -397,10 +398,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Between Calm and Chaos: Stance Fashions Fever Dream Around Mercedes-Benz CLK GTR",
-    "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/ORAGE-short-film-by-Stance-Studio-featuring-the-Mercedes-Benz-CLK-GTR-STASH-MAGAZINE6-1438x1080.jpg",
-    "note": "Director/CG artist Alexander Protsyuk (aka Blvckstance) and his team at Stance Studio in Miami just dropped us their latest in-house motion experiment – a full-CG, fashion-forward \"exploration of the ",
+    "title": "Writer Felipe Valério Discovers He’s Also a Filmmaker",
+    "url": "https://www.stashmedia.tv/writer-felipe-valerio-discovers-hes-also-a-filmmaker/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/GASP-Short-Film-by-Felipe-Valerio-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Brazilian writer and verbal branding veteran Felipe Valério recently made the leap from words to motion with two standout short films created with generative AI — a creative shift that uncovered his l",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -420,9 +421,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Music Videos!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-music-videos/",
-    "note": "What music videos lack in budget they repay in creative freedom, and as these seven outstanding motion projects demonstrate, in 2026 that freedom translated into a dizzying array of styles, techniques",
+    "title": "Between Calm and Chaos: Stance Fashions Fever Dream Around Mercedes-Benz CLK GTR",
+    "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/ORAGE-short-film-by-Stance-Studio-featuring-the-Mercedes-Benz-CLK-GTR-STASH-MAGAZINE6-1438x1080.jpg",
+    "note": "Director/CG artist Alexander Protsyuk (aka Blvckstance) and his team at Stance Studio in Miami just dropped us their latest in-house motion experiment – a full-CG, fashion-forward \"exploration of the ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -443,9 +445,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Title Design!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
-    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
+    "title": "Best of Stash 2026: Music Videos!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-music-videos/",
+    "note": "What music videos lack in budget they repay in creative freedom, and as these seven outstanding motion projects demonstrate, in 2026 that freedom translated into a dizzying array of styles, techniques",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -465,9 +467,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Passion Projects!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
-    "note": "Whether created to bolster your portfolio, explore new tools/techniques, or simply as an escape from the restraints of client work, personal projects and spec work provide a crucial outlet for motion ",
+    "title": "Best of Stash 2026: Title Design!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
+    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -490,10 +492,10 @@
     "kind": "performance"
    },
    {
-    "title": "BABY BROTHER by Berthold Wahjudi",
-    "url": "https://vimeo.com/channels/staffpicks/1258799605",
-    "image": "https://i.vimeocdn.com/video/2243129178-bc604a4f95e7870a51642fff86aad8bfc7e25516ce820996028b269e9bce5cf1-d_960?region=us",
-    "note": "Eleven-year-old BENNI always has to take crap from his older brother PASCAL. But when Pascal has a moment of weakness on New Year's Eve, Benni senses his chance&hellip;",
+    "title": "Phantasmagoric",
+    "url": "https://vimeo.com/channels/staffpicks/1245187922",
+    "image": "https://i.vimeocdn.com/video/2225652715-28e7e00c40842da7c5586847f84209e83ef3d717f1265a282b7500e8661cc4df-d_960?region=us",
+    "note": "Phantasmagoric is a visually immersive short film that reimagines physical activity through the lens of video feedback and analog distortion. Merging footage with&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -506,10 +508,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Between Calm and Chaos: Stance Fashions Fever Dream Around Mercedes-Benz CLK GTR",
-    "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
-    "image": "http://www.stashmedia.tv/wp-content/uploads/ORAGE-short-film-by-Stance-Studio-featuring-the-Mercedes-Benz-CLK-GTR-STASH-MAGAZINE6-1438x1080.jpg",
-    "note": "Director/CG artist Alexander Protsyuk (aka Blvckstance) and his team at Stance Studio in Miami just dropped us their latest in-house motion experiment – a full-CG, fashion-forward \"exploration of the ",
+    "title": "Writer Felipe Valério Discovers He’s Also a Filmmaker",
+    "url": "https://www.stashmedia.tv/writer-felipe-valerio-discovers-hes-also-a-filmmaker/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/GASP-Short-Film-by-Felipe-Valerio-STASH-MAGAZINE4-1920x1080.jpg",
+    "note": "Brazilian writer and verbal branding veteran Felipe Valério recently made the leap from words to motion with two standout short films created with generative AI — a creative shift that uncovered his l",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -522,10 +524,10 @@
     "kind": "performance"
    },
    {
-    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
-    "url": "https://vimeo.com/channels/staffpicks/1170851093",
-    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
-    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
+    "title": "BABY BROTHER by Berthold Wahjudi",
+    "url": "https://vimeo.com/channels/staffpicks/1258799605",
+    "image": "https://i.vimeocdn.com/video/2243129178-bc604a4f95e7870a51642fff86aad8bfc7e25516ce820996028b269e9bce5cf1-d_960?region=us",
+    "note": "Eleven-year-old BENNI always has to take crap from his older brother PASCAL. But when Pascal has a moment of weakness on New Year's Eve, Benni senses his chance&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -537,9 +539,10 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Music Videos!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-music-videos/",
-    "note": "What music videos lack in budget they repay in creative freedom, and as these seven outstanding motion projects demonstrate, in 2026 that freedom translated into a dizzying array of styles, techniques",
+    "title": "Between Calm and Chaos: Stance Fashions Fever Dream Around Mercedes-Benz CLK GTR",
+    "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
+    "image": "http://www.stashmedia.tv/wp-content/uploads/ORAGE-short-film-by-Stance-Studio-featuring-the-Mercedes-Benz-CLK-GTR-STASH-MAGAZINE6-1438x1080.jpg",
+    "note": "Director/CG artist Alexander Protsyuk (aka Blvckstance) and his team at Stance Studio in Miami just dropped us their latest in-house motion experiment – a full-CG, fashion-forward \"exploration of the ",
     "source": "STASH",
     "kind": "gallery"
    },
@@ -547,15 +550,15 @@
     "title": "How I Survived Late-Stage Cancer (A Fun Story)",
     "url": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
     "image": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg",
-    "by": "9.8M views",
+    "by": "9.9M views",
     "source": "Latest from brands",
     "kind": "performance"
    },
    {
-    "title": "The Pitch",
-    "url": "https://vimeo.com/channels/staffpicks/1257685567",
-    "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
-    "note": "Two of the world's most brilliant creative directors pitch Pepsi executives on a new ad campaign.  A dark comedy about the pitch itself, what it costs to dredge&hellip;",
+    "title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
+    "url": "https://vimeo.com/channels/staffpicks/1170851093",
+    "image": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
+    "note": "Hidden In Pieces is a dream-state concert film featuring the Yeah Yeah Yeahs, performing live in the historic Orpheum Theatre, downtown Los Angeles in 2025.  Given&hellip;",
     "source": "Vimeo Staff Picks",
     "kind": "gallery"
    },
@@ -568,9 +571,9 @@
     "kind": "gallery"
    },
    {
-    "title": "Best of Stash 2026: Title Design!",
-    "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
-    "note": "Crafting a title sequence to ramp up anticipation and set the tone for audiences is a serious (some would say nerve-racking) responsibility where playing it safe is not an option if you hope to punch ",
+    "title": "Best of Stash 2026: Music Videos!",
+    "url": "https://www.stashmedia.tv/best-of-stash-2026-music-videos/",
+    "note": "What music videos lack in budget they repay in creative freedom, and as these seven outstanding motion projects demonstrate, in 2026 that freedom translated into a dizzying array of styles, techniques",
     "source": "STASH",
     "kind": "gallery"
    }
@@ -673,80 +676,7 @@
     "kind": "performance"
    }
   ],
-  "post": [
-   {
-    "title": "What do people do all day?",
-    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-    "url": "https://news.ycombinator.com/item?id=51139671",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Ask HN: Good alternatives to Claude?",
-    "url": "https://news.ycombinator.com/item?id=51139409",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-    "url": "https://twitter.com/thdxr/status/2138493207973376212",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Grok 5",
-    "url": "https://spacexsi.com/news/grok-5",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-    "url": "https://thelastshelf.org/",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "River-1-Base: 2.66T-parameter open-weight model",
-    "url": "https://river.ai/river-1-base",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Most frontier labs are tracking you, and you cannot stop them",
-    "url": "https://awfulaitools.com/blog",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   },
-   {
-    "title": "4chan has now banned real pornography site-wide",
-    "url": "https://news.ycombinator.com/item?id=51131916",
-    "source": "Hacker News · Best",
-    "kind": "performance"
-   }
-  ],
+  "post": [],
   "ad": [
    {
     "title": "Apple Watch Series 12: Keep your fitness goals going",
@@ -784,7 +714,7 @@
     "title": "What's going on at DuoMart!?! | DuoTV (Full Series)",
     "url": "https://www.youtube.com/watch?v=YP2KYQZUkWY",
     "image": "https://i.ytimg.com/vi/YP2KYQZUkWY/hqdefault.jpg",
-    "by": "767K views",
+    "by": "772K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -800,7 +730,7 @@
     "title": "2026 Wrapped: The Great Reveal",
     "url": "https://www.youtube.com/watch?v=K3s3l3LMP68",
     "image": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
-    "by": "301K views",
+    "by": "302K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -816,7 +746,7 @@
     "title": "The Chase | Swoosh TC: Provo | Nike",
     "url": "https://www.youtube.com/watch?v=zurD9zQXhek",
     "image": "https://i.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
-    "by": "156K views",
+    "by": "160K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -832,7 +762,7 @@
     "title": "Sneaky Sasquatch: Now play with friends",
     "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
     "image": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
-    "by": "137K views",
+    "by": "138K views",
     "source": "Latest from brands",
     "kind": "performance"
    },
@@ -840,7 +770,7 @@
     "title": "Why We Redesigned Our Sikh Character",
     "url": "https://www.youtube.com/watch?v=o28neCIiS6k",
     "image": "https://i.ytimg.com/vi/o28neCIiS6k/hqdefault.jpg",
-    "by": "119K views",
+    "by": "120K views",
     "source": "Latest from brands",
     "kind": "performance"
    }
